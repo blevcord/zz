@@ -1,0 +1,15 @@
+{
+  "id": "jersey-001",
+  "expectedSessions": 0,
+  "skill": "Textiles",
+  "title": "Understanding Jersey",
+  "practical": true,
+  "steps": [
+    "Wähle ein vorhandenes Kleidungsstück aus Jersey und lies das Materialetikett.",
+    "Recherchiere, wie Jersey konstruiert wird und weshalb Jersey keine Faserbezeichnung ist.",
+    "Untersuche Vorder- und Rückseite, Oberflächenstruktur, Dehnbarkeit und Fall.",
+    "Erstelle eine Obsidian-Notiz zu Jersey mit Definition, Construction, Properties, Identification, Applications und eigenem Foto.",
+    "Erkläre in eigenen Worten den Unterschied zwischen Faserzusammensetzung und Stoffkonstruktion."
+  ],
+  "rationale": "Grundlegendes Textilwissen anhand eines realen Kleidungsstücks aufbauen."
+}
