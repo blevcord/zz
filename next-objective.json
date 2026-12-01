@@ -1,15 +1,15 @@
 {
-  "id": "jersey-001-theory",
-  "expectedSessions": 0,
-  "skill": "Textiles",
-  "title": "Understanding Jersey",
+  "id": "silhouette-002-proportions",
+  "expectedSessions": 1,
+  "skill": "Silhouette",
+  "title": "Full Look Analysis – Proportions & Visual Weight",
   "practical": false,
   "steps": [
-    "Recherchiere online, wie Single Jersey konstruiert wird und weshalb Jersey keine Faserbezeichnung ist.",
-    "Suche eine beschriftete Abbildung der Maschenstruktur und untersuche daran Vorder- und Rückseite.",
-    "Recherchiere typische Eigenschaften, Einsatzbereiche und den Einfluss der Faserzusammensetzung.",
-    "Erstelle eine Obsidian-Notiz mit Definition, Construction, Properties, Identification, Applications und einer verlinkten Bildquelle.",
-    "Erkläre in eigenen Worten den Unterschied zwischen Faserzusammensetzung und Stoffkonstruktion."
+    "Wähle mit dem Runway-Generator eine Kollektion und daraus einen vollständigen Look, auf dem Oberkörper, Beine und Schuhe gut sichtbar sind.",
+    "Erstelle eine Runway-Analysis-Notiz in Obsidian mit deinem bestehenden Template. Beschreibe alle sichtbaren Kleidungsstücke, ihre Passformen und die gesamte Silhouette.",
+    "Untersuche die Proportionen: Oberkörper zu Unterkörper, Saumlängen, Taillenposition, Volumenverteilung und Verhältnis von Kleidung zu Schuhen.",
+    "Bestimme, welche Bereiche durch Volumen, Farbe, Kontrast oder sichtbare Details besonders viel visuelles Gewicht erhalten. Beschreibe auch Layering, Materialien und Design Language; kennzeichne unsichere Materialannahmen.",
+    "Erkläre in eigenen Worten, wie die Proportionen den Gesamteindruck beeinflussen und welche einzelne Styling-Änderung diesen verändern würde. Notiere maximal fünf neue Fachbegriffe."
   ],
-  "rationale": "Textilgrundlagen durch Online-Recherche erarbeiten, ohne eigene Stoffe oder Werkzeuge."
+  "rationale": "Nach einer unterstützten Textileinheit einen anderen Grundskill anhand eines vollständigen Runway-Looks trainieren. Single Jersey bleibt ein späteres Wiederholungsthema."
 }
