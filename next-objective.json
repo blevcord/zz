@@ -1,15 +1,15 @@
 {
-  "id": "silhouette-002-proportions",
-  "expectedSessions": 1,
-  "skill": "Silhouette",
-  "title": "Full Look Analysis – Proportions & Visual Weight",
+  "id": "construction-003-basic-seams",
+  "expectedSessions": 2,
+  "skill": "Construction",
+  "title": "Understanding Basic Seams",
   "practical": false,
   "steps": [
-    "Wähle mit dem Runway-Generator eine Kollektion und daraus einen vollständigen Look, auf dem Oberkörper, Beine und Schuhe gut sichtbar sind.",
-    "Erstelle eine Runway-Analysis-Notiz in Obsidian mit deinem bestehenden Template. Beschreibe alle sichtbaren Kleidungsstücke, ihre Passformen und die gesamte Silhouette.",
-    "Untersuche die Proportionen: Oberkörper zu Unterkörper, Saumlängen, Taillenposition, Volumenverteilung und Verhältnis von Kleidung zu Schuhen.",
-    "Bestimme, welche Bereiche durch Volumen, Farbe, Kontrast oder sichtbare Details besonders viel visuelles Gewicht erhalten. Beschreibe auch Layering, Materialien und Design Language; kennzeichne unsichere Materialannahmen.",
-    "Erkläre in eigenen Worten, wie die Proportionen den Gesamteindruck beeinflussen und welche einzelne Styling-Änderung diesen verändern würde. Notiere maximal fünf neue Fachbegriffe."
+    "Recherchiere den Unterschied zwischen Stitch, Seam und Seam Allowance.",
+    "Untersuche drei grundlegende Nahtarten: Plain Seam, French Seam und Flat-Felled Seam.",
+    "Suche zu jeder Nahtart eine beschriftete Querschnittszeichnung.",
+    "Lerne ihre Konstruktion, Eigenschaften und typischen Einsatzbereiche.",
+    "Erstelle eine Obsidian-Notiz und erkläre, wann du welche Nahtart verwenden würdest."
   ],
-  "rationale": "Nach einer unterstützten Textileinheit einen anderen Grundskill anhand eines vollständigen Runway-Looks trainieren. Single Jersey bleibt ein späteres Wiederholungsthema."
+  "rationale": "Nach Textiles und Silhouette einen weiteren Grundskill aufbauen: verstehen, wie Stoffteile verbunden werden. Theorie ohne Materialbedarf als Vorbereitung auf spätere praktische Nähübungen."
 }
