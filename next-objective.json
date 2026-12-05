@@ -1,15 +1,15 @@
 {
-  "id": "construction-003-basic-seams",
-  "expectedSessions": 2,
-  "skill": "Construction",
-  "title": "Understanding Basic Seams",
+  "id": "textiles-004-woven-fundamentals",
+  "expectedSessions": 3,
+  "skill": "Textiles",
+  "title": "Understanding Woven Fabrics",
   "practical": false,
   "steps": [
-    "Recherchiere den Unterschied zwischen Stitch, Seam und Seam Allowance.",
-    "Untersuche drei grundlegende Nahtarten: Plain Seam, French Seam und Flat-Felled Seam.",
-    "Suche zu jeder Nahtart eine beschriftete Querschnittszeichnung.",
-    "Lerne ihre Konstruktion, Eigenschaften und typischen Einsatzbereiche.",
-    "Erstelle eine Obsidian-Notiz und erkläre, wann du welche Nahtart verwenden würdest."
+    "Lerne den Unterschied zwischen Woven Fabric (Gewebe) und Knit Fabric (Maschenware).",
+    "Untersuche Warp (Kettfaden), Weft (Schussfaden) und Plain Weave (Leinwandbindung) anhand beschrifteter Online-Abbildungen.",
+    "Vergleiche Plain Weave mit Single Jersey hinsichtlich Konstruktion, Dehnbarkeit und Schnittkanten; berücksichtige den Einfluss von Fasern und Garnen.",
+    "Lies die gemeinsam vorbereitete Obsidian-Notiz mit maximal fünf neuen, zweisprachigen Fachbegriffen und verlinkten Quellen.",
+    "Beantworte ohne Nachschauen jeweils drei Fragen pro Runde; wiederhole gezielt die noch unsicheren Abschnitte."
   ],
-  "rationale": "Nach Textiles und Silhouette einen weiteren Grundskill aufbauen: verstehen, wie Stoffteile verbunden werden. Theorie ohne Materialbedarf als Vorbereitung auf spätere praktische Nähübungen."
+  "rationale": "Textiles ist zur Wiederholung fällig. Gewebe als grundlegende zweite Konstruktionsfamilie erweitert das Wissen über Single Jersey, ohne physische Stoffe vorauszusetzen."
 }
