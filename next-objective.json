@@ -1,15 +1,15 @@
 {
-  "id": "construction-004-hand-sewn-plain-seam",
-  "expectedSessions": 3,
+  "id": "construction-005-thread-tension",
+  "expectedSessions": 4,
   "skill": "Construction",
-  "title": "Hand-Sewn Plain Seam",
+  "title": "Understanding Thread Tension",
   "practical": true,
   "steps": [
-    "Verwende zwei kleine vorhandene Stoffreste, Nadel und Faden. Lege die rechten Stoffseiten aufeinander.",
-    "Markiere eine gerade Nahtlinie mit ungefähr 1 cm Seam Allowance (Nahtzugabe).",
-    "Verbinde die Stoffstücke entlang der Linie mit Backstitch (Rückstich). Achte auf gleichmässige Stichlängen und Fadenspannung.",
-    "Falte die Nahtzugaben auseinander und untersuche Vorderseite, Rückseite, Stabilität und Gleichmässigkeit der Naht.",
-    "Dokumentiere die Nahtprobe in deinem physischen Sample Book mit Datum, Technik und einer kurzen Reflexion darüber, was du verbessern würdest."
+    "Markiere auf einem vorhandenen Stoffrest drei kurze parallele Linien mit gleichen Stichabständen von ungefähr 3 mm. Verwende deine vorhandene Nadel und dein Nähgarn.",
+    "Nähe auf der ersten Linie Backstitches (Rückstiche) bewusst zu locker und auf der zweiten bewusst zu fest, ohne den Stoff zu beschädigen.",
+    "Nähe die dritte Linie mit kontrollierter Fadenspannung: Ziehe nach jedem Stich den Faden vollständig durch, kontrolliere die Rückseite auf Schlaufen und stoppe, sobald der Faden am Stoff anliegt, ohne ihn zusammenzuziehen.",
+    "Vergleiche Vorder- und Rückseiten aller drei Stichproben hinsichtlich Loose Loops (lockere Schlaufen), Puckering (Nahtkräuselung) und Gleichmässigkeit. Erkläre, woran du passende Spannung erkennst.",
+    "Dokumentiere die drei beschrifteten Proben im physischen Sample Book und notiere, welche Bewegung dir bei der Fadenkontrolle geholfen hat."
   ],
-  "rationale": "Die Theorie zu Basic Seams praktisch anwenden und den bereits ausprobierten Rückstich gezielt für eine funktionale Stoffverbindung nutzen. Keine Nähmaschine oder Neuanschaffung nötig."
+  "rationale": "Gezielte praktische Vertiefung nach der Plain-Seam-Übung: Nahtführung verbessert, Stabilität laut eigenem Test gut, aber sichtbare lockere Schlaufen und Unsicherheit bei der Fadenspannung. Vergleich unter möglichst gleichen Bedingungen, ohne Neuanschaffungen oder Zeitvorgaben."
 }
