@@ -1,15 +1,15 @@
 {
-  "id": "textiles-006-woven-fundamentals",
-  "expectedSessions": 5,
-  "skill": "Textiles",
-  "title": "Understanding Woven Fabrics",
+  "id": "styling-007-layering-full-look",
+  "expectedSessions": 6,
+  "skill": "Styling",
+  "title": "Full Look Analysis – Layering & Styling",
   "practical": false,
   "steps": [
-    "Lerne den Unterschied zwischen Woven Fabric (Gewebe) und Knit Fabric (Maschenware).",
-    "Untersuche Warp (Kettfaden), Weft (Schussfaden) und Plain Weave (Leinwandbindung) anhand beschrifteter Online-Abbildungen.",
-    "Vergleiche Plain Weave mit Single Jersey hinsichtlich Konstruktion, Dehnbarkeit und Schnittkanten; unterscheide Konstruktion und Faserzusammensetzung.",
-    "Lies die gemeinsam vorbereitete Obsidian-Notiz mit verlinkten Quellen und maximal fünf neuen zweisprachigen Fachbegriffen.",
-    "Beantworte jeweils drei Fragen pro Runde und wiederhole gezielt unsichere Abschnitte."
+    "Generiere eine Runway-Kollektion und wähle einen vollständigen Look mit mehreren sichtbaren Kleidungsstücken.",
+    "Analysiere den gesamten Look mit deinem bestehenden Obsidian-Template.",
+    "Untersuche besonders Layering (Schichtung), Materialkontraste, Farben und das Zusammenspiel der Kleidungsstücke. Kennzeichne unsichere Materialannahmen.",
+    "Erkläre, welche Funktion die einzelnen Pieces innerhalb des Gesamtlooks erfüllen und wie sich der Look verändern würde, wenn du ein Piece entfernst.",
+    "Formuliere ein persönliches Takeaway für zukünftige eigene Designs. Ergänze gemeinsam mit der KI maximal fünf neue Fachbegriffe."
   ],
-  "rationale": "Nach drei Construction-Sessions bewusst den Skill wechseln und die noch unsicheren Textilgrundlagen erweitern. Gewebe ergänzt die bisherige Single-Jersey-Einheit. Ausschliesslich Online-Theorie; Fadenspannung bleibt ein späteres Wiederholungsthema."
+  "rationale": "Nach Construction und Textiles einen bisher nicht gezielt trainierten Grundskill anhand eines vollständigen Runway-Looks aufbauen. Die bisherige Silhouettenanalyse ergänzen, ohne Beherrschung der Textil- oder Nähgrundlagen vorauszusetzen."
 }
