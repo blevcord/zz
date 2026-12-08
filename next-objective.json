@@ -1,15 +1,15 @@
 {
-  "id": "styling-007-layering-full-look",
-  "expectedSessions": 6,
-  "skill": "Styling",
-  "title": "Full Look Analysis – Layering & Styling",
+  "id": "garment-anatomy-008-shirts",
+  "expectedSessions": 7,
+  "skill": "Garment Anatomy",
+  "title": "Understanding Garment Anatomy: Shirts",
   "practical": false,
   "steps": [
-    "Generiere eine Runway-Kollektion und wähle einen vollständigen Look mit mehreren sichtbaren Kleidungsstücken.",
-    "Analysiere den gesamten Look mit deinem bestehenden Obsidian-Template.",
-    "Untersuche besonders Layering (Schichtung), Materialkontraste, Farben und das Zusammenspiel der Kleidungsstücke. Kennzeichne unsichere Materialannahmen.",
-    "Erkläre, welche Funktion die einzelnen Pieces innerhalb des Gesamtlooks erfüllen und wie sich der Look verändern würde, wenn du ein Piece entfernst.",
-    "Formuliere ein persönliches Takeaway für zukünftige eigene Designs. Ergänze gemeinsam mit der KI maximal fünf neue Fachbegriffe."
+    "Untersuche den Aufbau eines klassischen Long-Sleeve Button-up anhand beschrifteter Online-Abbildungen.",
+    "Lerne Collar (Kragen), Collar Stand (Kragensteg), Placket (Knopfleiste), Yoke (Schulterpasse) und Cuff (Manschette).",
+    "Verstehe die Position, Konstruktion und Funktion dieser Bestandteile.",
+    "Lies die gemeinsam vorbereitete Obsidian-Notiz mit Abbildungen und verlinkten Fachbegriffen.",
+    "Beantworte drei Fragen pro Runde und wiederhole unsichere Abschnitte."
   ],
-  "rationale": "Nach Construction und Textiles einen bisher nicht gezielt trainierten Grundskill anhand eines vollständigen Runway-Looks aufbauen. Die bisherige Silhouettenanalyse ergänzen, ohne Beherrschung der Textil- oder Nähgrundlagen vorauszusetzen."
+  "rationale": "Neue Grundlagenkategorie nach Runway Analysis. Präzisere Benennung von Kleidungsdetails unterstützt spätere Analysen, Construction und eigene Button-up-Upcycling-Projekte. Keine Anschaffungen oder praktische Produktion erforderlich."
 }
