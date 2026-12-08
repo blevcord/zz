@@ -1,15 +1,14 @@
 {
-  "id": "garment-anatomy-008-shirts",
-  "expectedSessions": 7,
-  "skill": "Garment Anatomy",
-  "title": "Understanding Garment Anatomy: Shirts",
+  "id": "vocabulary-009-first-review",
+  "expectedSessions": 8,
+  "skill": "Vocabulary Repetition",
+  "title": "Vocabulary Repetition I",
   "practical": false,
   "steps": [
-    "Untersuche den Aufbau eines klassischen Long-Sleeve Button-up anhand beschrifteter Online-Abbildungen.",
-    "Lerne Collar (Kragen), Collar Stand (Kragensteg), Placket (Knopfleiste), Yoke (Schulterpasse) und Cuff (Manschette).",
-    "Verstehe die Position, Konstruktion und Funktion dieser Bestandteile.",
-    "Lies die gemeinsam vorbereitete Obsidian-Notiz mit Abbildungen und verlinkten Fachbegriffen.",
-    "Beantworte drei Fragen pro Runde und wiederhole unsichere Abschnitte."
+    "Wiederhole bereits gelernte Begriffe aus Textiles, Garment Construction, Runway Analysis und Garment Anatomy anhand der vorhandenen Obsidian-Notizen.",
+    "Beantworte jeweils drei Fragen pro Runde ohne Notizen.",
+    "Erkläre Begriffe, erkenne sie anhand von Abbildungen und wende sie auf konkrete Kleidungsstücke an.",
+    "Wiederhole gezielt falsch oder unvollständig beantwortete Begriffe. Keine neuen Notizen erforderlich."
   ],
-  "rationale": "Neue Grundlagenkategorie nach Runway Analysis. Präzisere Benennung von Kleidungsdetails unterstützt spätere Analysen, Construction und eigene Button-up-Upcycling-Projekte. Keine Anschaffungen oder praktische Produktion erforderlich."
+  "rationale": "Erste adaptive Vocabulary-Wiederholung nach acht Sessions. Ältere Textil- und Konstruktionsbegriffe sowie unsichere Begriffe der Shirt Anatomy festigen, ohne neue Lerninhalte einzuführen."
 }
