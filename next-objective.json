@@ -1,13 +1,15 @@
 {
-  "id": "vocabulary-009-first-review",
-  "expectedSessions": 8,
-  "skill": "Vocabulary Repetition",
-  "title": "Vocabulary Repetition I",
+  "id": "color-theory-010-color-contrast",
+  "expectedSessions": 9,
+  "skill": "Color Theory",
+  "title": "Understanding Color Contrast",
   "practical": false,
   "steps": [
-    "Wiederhole diese fünf Begriffe in Obsidian: Wale (Maschenstäbchen), Course (Maschenreihe), Selvedge (Webkante), Seam Allowance (Nahtzugabe), Yoke (Schulterpasse).",
-    "Beantworte anschliessend drei Fragen pro Runde ohne Notizen.",
-    "Wiederhole gezielt unsichere Begriffe. Keine neuen Notizen erforderlich."
+    "Lerne Hue (Farbton), Value (Helligkeitswert) und Saturation (Sättigung) anhand visueller Beispiele kennen.",
+    "Untersuche Light-Dark Contrast (Hell-Dunkel-Kontrast) und Complementary Contrast (Komplementärkontrast).",
+    "Vergleiche anhand von Fashion- und Kunstbeispielen, wie diese Kontraste Aufmerksamkeit und visuelles Gewicht beeinflussen.",
+    "Lies die gemeinsam vorbereitete Obsidian-Notiz mit Abbildungen und fünf neuen Fachbegriffen.",
+    "Beantworte drei Fragen pro Runde und wiederhole unsichere Inhalte."
   ],
-  "rationale": "Erste adaptive Vocabulary-Wiederholung nach acht Sessions. Ältere Textil- und Konstruktionsbegriffe sowie unsichere Begriffe der Shirt Anatomy festigen, ohne neue Lerninhalte einzuführen."
+  "rationale": "Neue Grundlagenkategorie nach Vocabulary Repetition. Baut auf bisherigen Runway-Analysen und visuellem Gewicht auf und unterstützt Fashion, Mixed Media und Malerei. Keine Anschaffungen erforderlich."
 }
