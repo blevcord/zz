@@ -1,0 +1,15 @@
+{
+  "id": "side-runway-002-materials-construction",
+  "expectedSessions": 1,
+  "skill": "Runway Analysis",
+  "title": "Full Look Analysis: Materials & Construction",
+  "practical": false,
+  "steps": [
+    "Generiere eine Kollektion und wähle einen vollständigen Look.",
+    "Analysiere ihn mit deinem bestehenden Obsidian-Template.",
+    "Untersuche besonders Stoffoberflächen, Glanz, Transparenz, Drapierung, Nähte und Verschlüsse.",
+    "Unterscheide sichtbare Eigenschaften, vermutete Materialien und tatsächlich erkennbare Konstruktionen.",
+    "Besprich anschliessend deine Analyse mit der KI. Recherchiert Materialien und Designabsichten und ergänzt maximal fünf neue Fachbegriffe."
+  ],
+  "rationale": "Vertiefung der Materialbeobachtung nach Prada Look 15; vollständige Look-Analyse bleibt erhalten."
+}
