@@ -1,15 +1,15 @@
 {
-  "id": "surface-design-011-hand-sewn-patch",
-  "expectedSessions": 10,
-  "skill": "Surface Design",
-  "title": "Hand-Sewn Patch Application",
-  "practical": true,
+  "id": "textiles-012-twill-weave",
+  "expectedSessions": 11,
+  "skill": "Textiles",
+  "title": "Understanding Twill Weave",
+  "practical": false,
   "steps": [
-    "Verwende zwei vorhandene Stoffreste, Nadel und Faden.",
-    "Lege einen kleinen Stoffrest als Patch auf den anderen und markiere seine Position.",
-    "Befestige den Patch entlang seiner Kanten mit gleichmässigen Running Stitches (Vorstichen).",
-    "Kontrolliere die Fadenspannung, Stabilität und das Aussehen der Vorder- und Rückseite.",
-    "Dokumentiere die Probe in deinem Sample Book."
+    "Untersuche Twill Weave (Köperbindung) anhand beschrifteter Online-Abbildungen und erkenne den diagonalen Köpergrat.",
+    "Vergleiche Plain Weave (Leinwandbindung) mit einer 2/1- und 3/1-Köperbindung anhand der Verkreuzung von Warp (Kette) und Weft (Schuss).",
+    "Lerne den Unterschied zwischen Denim als Stoff und Twill als Bindungsart; unterscheide Konstruktion, Faserzusammensetzung und Eigenschaften.",
+    "Lies die gemeinsam vorbereitete Obsidian-Notiz mit überprüften Quellen und maximal fünf neuen zweisprachigen Fachbegriffen.",
+    "Beantworte drei Fragen pro Runde und wiederhole unsichere Abschnitte."
   ],
-  "rationale": "Nach drei theoretischen Objectives praktische Surface-Design-Grundlagen trainieren und Fadenspannung in einem gestalterischen Kontext erneut üben. Nur bereits vorhandene Materialien; keine Produktion eines fertigen Kleidungsstücks."
+  "rationale": "An das Denim-Patch-Objective anknüpfen und die Gewebegrundlagen vertiefen. Ausschliesslich Online-Theorie. Fadenspannung bleibt bei späteren praktischen Aufgaben ein gezielter Lernschwerpunkt."
 }
