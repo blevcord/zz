@@ -1,15 +1,15 @@
 {
-  "id": "textiles-012-twill-weave",
-  "expectedSessions": 11,
-  "skill": "Textiles",
-  "title": "Understanding Twill Weave",
+  "id": "garment-anatomy-013-trousers",
+  "expectedSessions": 12,
+  "skill": "Garment Anatomy",
+  "title": "Understanding Garment Anatomy: Trousers",
   "practical": false,
   "steps": [
-    "Untersuche Twill Weave (Köperbindung) anhand beschrifteter Online-Abbildungen und erkenne den diagonalen Köpergrat.",
-    "Vergleiche Plain Weave (Leinwandbindung) mit einer 2/1- und 3/1-Köperbindung anhand der Verkreuzung von Warp (Kette) und Weft (Schuss).",
-    "Lerne den Unterschied zwischen Denim als Stoff und Twill als Bindungsart; unterscheide Konstruktion, Faserzusammensetzung und Eigenschaften.",
-    "Lies die gemeinsam vorbereitete Obsidian-Notiz mit überprüften Quellen und maximal fünf neuen zweisprachigen Fachbegriffen.",
-    "Beantworte drei Fragen pro Runde und wiederhole unsichere Abschnitte."
+    "Untersuche den Aufbau einer klassischen Hose anhand beschrifteter Abbildungen.",
+    "Lerne Waistband (Bund), Fly (Hosenschlitz), Rise (Leibhöhe), Inseam (Innenbeinnaht) und Outseam (Aussenbeinnaht).",
+    "Unterscheide Position, Funktion und Konstruktion dieser Bestandteile; Rise ist ein Mass und keine einzelne Naht.",
+    "Lies die gemeinsam vorbereitete Obsidian-Notiz mit überprüften Quellen und fünf verlinkten Fachbegriffen.",
+    "Beantworte drei Fragen pro Runde zu Identifikation, Funktion und Anwendung."
   ],
-  "rationale": "An das Denim-Patch-Objective anknüpfen und die Gewebegrundlagen vertiefen. Ausschliesslich Online-Theorie. Fadenspannung bleibt bei späteren praktischen Aufgaben ein gezielter Lernschwerpunkt."
+  "rationale": "Garment Anatomy nach der Hemdeneinheit vertiefen und Grundlagen für Hosenanalysen, Upcycling und späteres Pattern Making schaffen. Nach der schwierigen Textileinheit bewusst die Kategorie wechseln; keine Anschaffungen oder Deadline."
 }
