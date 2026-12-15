@@ -1,15 +1,15 @@
 {
-  "id": "garment-anatomy-013-trousers",
-  "expectedSessions": 12,
-  "skill": "Garment Anatomy",
-  "title": "Understanding Garment Anatomy: Trousers",
-  "practical": false,
+  "id": "visual-art-014-composition",
+  "expectedSessions": 13,
+  "skill": "Visual Art",
+  "title": "Understanding Visual Composition",
+  "practical": true,
   "steps": [
-    "Untersuche den Aufbau einer klassischen Hose anhand beschrifteter Abbildungen.",
-    "Lerne Waistband (Bund), Fly (Hosenschlitz), Rise (Leibhöhe), Inseam (Innenbeinnaht) und Outseam (Aussenbeinnaht).",
-    "Unterscheide Position, Funktion und Konstruktion dieser Bestandteile; Rise ist ein Mass und keine einzelne Naht.",
-    "Lies die gemeinsam vorbereitete Obsidian-Notiz mit überprüften Quellen und fünf verlinkten Fachbegriffen.",
-    "Beantworte drei Fragen pro Runde zu Identifikation, Funktion und Anwendung."
+    "Verwende vorhandenes Papier und einen Stift. Zeichne drei gleich grosse rechteckige Bildfelder.",
+    "Verwende in jedem Feld dieselben drei einfachen Formen in derselben Grösse. Verändere ausschliesslich ihre Position und Abstände.",
+    "Erzeuge eine ausgewogene, eine bewusst asymmetrische und eine stark auf einen Bereich konzentrierte Komposition.",
+    "Vergleiche Focal Point (Blickfang), Visual Weight (visuelles Gewicht) und Negative Space (Negativraum). Erkläre, wie die Anordnung deine Wahrnehmung verändert.",
+    "Fotografiere die drei Studien und halte fest, welche Komposition du bevorzugst und weshalb. Kein fertiges Artwork erforderlich."
   ],
-  "rationale": "Garment Anatomy nach der Hemdeneinheit vertiefen und Grundlagen für Hosenanalysen, Upcycling und späteres Pattern Making schaffen. Nach der schwierigen Textileinheit bewusst die Kategorie wechseln; keine Anschaffungen oder Deadline."
+  "rationale": "Erste eigenständige Visual-Art-Grundlage nach zwei theoretischen Fashion-Einheiten. Überträgt vorhandenes Wissen über visuelles Gewicht auf eigene Kunst; nur vorhandenes Papier und Stift. Textiles und Fadenspannung bleiben spätere Wiederholungsthemen."
 }
