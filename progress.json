@@ -35,7 +35,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "resume_needed",
+    "status": "study_restart",
     "configuredObjective": {
       "id": "visual-art-014-composition",
       "title": "Understanding Visual Composition",
@@ -43,13 +43,28 @@
       "status": "configured_in_next_objective_json; completion not verified"
     },
     "lastReportedStudy": {
-      "title": "Raf Simons — Deconstructable Vest",
-      "type": "theory question rounds",
-      "status": "in progress according to learner; exact previous questions and answers unavailable",
-      "relationshipToConfiguredObjective": "unconfirmed; do not assume either is completed or start a new objective"
+      "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
+      "type": "full collection study; theoretical question rounds",
+      "status": "restart from beginning using prior knowledge, as requested; Deconstructable Vest was an individual piece within the earlier study",
+      "relationshipToConfiguredObjective": "unconfirmed; configured objective remains unchanged"
     },
-    "continuationPoint": "Resume the Deconstructable Vest theoretical question rounds. Establish what has already been covered or start a brief diagnostic without pretending earlier answers are known. Confirm objective status before moving on.",
-    "rounds": []
+    "continuationPoint": "Round 1 — collection overview: await learner's answers to the five open-ended questions; give feedback and save the learning notes before moving on.",
+    "rounds": [
+      {
+        "number": 1,
+        "title": "Collection overview",
+        "status": "awaiting answers",
+        "questions": [
+          "Was ist das zentrale Thema von Riot! Riot! Riot!, und wie interpretierst du den Titel im Zusammenhang mit der Collection?",
+          "Welche Jugendkulturen, Subkulturen oder anderen Einflüsse erkennst du? Woran machst du das visuell fest?",
+          "Wie würdest du die allgemeine Silhouette und die Proportionen der Collection beschreiben?",
+          "Welche wiederkehrenden Gestaltungselemente verbinden die einzelnen Looks miteinander?",
+          "Welche Stimmung vermittelt die Collection insgesamt und wie unterscheidet sich diese von einer rein ästhetischen Beschreibung?"
+        ],
+        "answers": [],
+        "feedback": null
+      }
+    ]
   },
   "recoveredProgress": [
     {
@@ -123,6 +138,10 @@
     {
       "date": "2026-12-17",
       "event": "Initialized recovery checkpoint; existing objective file preserved; learner confirmed earlier Raf Simons Deconstructable Vest study used theoretical question rounds."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Learner clarified that the entire AW01/02 Riot! Riot! Riot! collection study should restart from its beginning to reconstruct previously learned knowledge in the checkpoint."
     }
   ]
 }
