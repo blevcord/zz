@@ -1,15 +1,17 @@
 {
-  "id": "visual-art-014-composition",
+  "id": "fashion-history-014-raf-simons-aw01-riot",
   "expectedSessions": 13,
-  "skill": "Visual Art",
-  "title": "Understanding Visual Composition",
-  "practical": true,
+  "skill": "Fashion History",
+  "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
+  "practical": false,
   "steps": [
-    "Verwende vorhandenes Papier und einen Stift. Zeichne drei gleich grosse rechteckige Bildfelder.",
-    "Verwende in jedem Feld dieselben drei einfachen Formen in derselben Grösse. Verändere ausschliesslich ihre Position und Abstände.",
-    "Erzeuge eine ausgewogene, eine bewusst asymmetrische und eine stark auf einen Bereich konzentrierte Komposition.",
-    "Vergleiche Focal Point (Blickfang), Visual Weight (visuelles Gewicht) und Negative Space (Negativraum). Erkläre, wie die Anordnung deine Wahrnehmung verändert.",
-    "Fotografiere die drei Studien und halte fest, welche Komposition du bevorzugst und weshalb. Kein fertiges Artwork erforderlich."
+    "Bearbeite die gesamte Collection in mehreren theoretischen Fragerunden: Überblick, Kontext, Jugend- und Subkulturen.",
+    "Analysiere Silhouetten, Proportionen, Styling, Materialien und wiederkehrende Gestaltungselemente anhand mehrerer Runway-Looks.",
+    "Vertiefe einzelne charakteristische Pieces, inklusive Deconstructable Vest: Konstruktion, Modularität, Funktion und Design Language.",
+    "Unterscheide beobachtbare Details von Interpretationen; ergänze relevante Fachbegriffe, Geschichte und Quellen im Dialog.",
+    "Rekonstruiere dein Vorwissen und dokumentiere jede beantwortete Fragerunde in progress.json; bewerte das Objective erst nach der gemeinsamen Abschlussreflexion."
   ],
-  "rationale": "Erste eigenständige Visual-Art-Grundlage nach zwei theoretischen Fashion-Einheiten. Überträgt vorhandenes Wissen über visuelles Gewicht auf eigene Kunst; nur vorhandenes Papier und Stift. Textiles und Fadenspannung bleiben spätere Wiederholungsthemen."
+  "rationale": "Bestätigter Neustart der bereits begonnenen vollständigen AW01/02-Collection-Analyse nach Verlust des alten Chats. Die praktische Visual-Composition-Aufgabe wird zurückgestellt, nicht als abgeschlossen gezählt.",
+  "replacesObjectiveId": "visual-art-014-composition",
+  "replacesObjectiveTitle": "Understanding Visual Composition"
 }
