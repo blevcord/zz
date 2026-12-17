@@ -35,18 +35,18 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "study_restart",
+    "status": "active",
     "configuredObjective": {
-      "id": "visual-art-014-composition",
-      "title": "Understanding Visual Composition",
-      "skill": "Visual Art",
-      "status": "configured_in_next_objective_json; completion not verified"
+      "id": "fashion-history-014-raf-simons-aw01-riot",
+      "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
+      "skill": "Fashion History",
+      "status": "published in next-objective.json; local website may require manual import"
     },
     "lastReportedStudy": {
       "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
       "type": "full collection study; theoretical question rounds",
       "status": "restart from beginning using prior knowledge, as requested; Deconstructable Vest was an individual piece within the earlier study",
-      "relationshipToConfiguredObjective": "unconfirmed; configured objective remains unchanged"
+      "relationshipToConfiguredObjective": "same as current published objective"
     },
     "continuationPoint": "Round 1 — collection overview: await learner's answers to the five open-ended questions; give feedback and save the learning notes before moving on.",
     "rounds": [
@@ -63,6 +63,24 @@
         ],
         "answers": [],
         "feedback": null
+      }
+    ],
+    "deferredObjectives": [
+      {
+        "id": "visual-art-014-composition",
+        "expectedSessions": 13,
+        "skill": "Visual Art",
+        "title": "Understanding Visual Composition",
+        "practical": true,
+        "steps": [
+          "Verwende vorhandenes Papier und einen Stift. Zeichne drei gleich grosse rechteckige Bildfelder.",
+          "Verwende in jedem Feld dieselben drei einfachen Formen in derselben Grösse. Verändere ausschliesslich ihre Position und Abstände.",
+          "Erzeuge eine ausgewogene, eine bewusst asymmetrische und eine stark auf einen Bereich konzentrierte Komposition.",
+          "Vergleiche Focal Point (Blickfang), Visual Weight (visuelles Gewicht) und Negative Space (Negativraum). Erkläre, wie die Anordnung deine Wahrnehmung verändert.",
+          "Fotografiere die drei Studien und halte fest, welche Komposition du bevorzugst und weshalb. Kein fertiges Artwork erforderlich."
+        ],
+        "rationale": "Erste eigenständige Visual-Art-Grundlage nach zwei theoretischen Fashion-Einheiten. Überträgt vorhandenes Wissen über visuelles Gewicht auf eigene Kunst; nur vorhandenes Papier und Stift. Textiles und Fadenspannung bleiben spätere Wiederholungsthemen.",
+        "status": "deferred without completion or rating"
       }
     ]
   },
@@ -142,6 +160,10 @@
     {
       "date": "2026-12-17",
       "event": "Learner clarified that the entire AW01/02 Riot! Riot! Riot! collection study should restart from its beginning to reconstruct previously learned knowledge in the checkpoint."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "User requested the website objective match the active collection study. Published full Raf Simons AW01/02 study as Objective 14 (13 prior sessions); Visual Composition preserved here as deferred, not completed."
     }
   ]
 }
