@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-17",
+  "purpose": "Portable Creative OS learning checkpoint. Read this file and next-objective.json before continuing in any new chat.",
+  "workflow": {
+    "activeObjectivesMax": 1,
+    "deadlines": false,
+    "chronologicalSkillProgression": true,
+    "spacedReview": true,
+    "allowLongMultiSessionObjectives": true,
+    "confirmBeforeNextObjective": true,
+    "materials": "Use existing materials and tools; textile fundamentals through online theory until hands-on materials are available.",
+    "focus": [
+      "Fashion fundamentals in depth",
+      "Silhouette",
+      "Textiles",
+      "Construction",
+      "Styling",
+      "Fashion history",
+      "Design language",
+      "Research",
+      "Visual art",
+      "Metalworking and jewellery/hardware",
+      "Woodworking",
+      "Sculpture",
+      "Creative theory"
+    ],
+    "exclude": [
+      "Business",
+      "Marketing",
+      "Networking"
+    ],
+    "theoryMethod": "Ask a short round of open-ended questions; learner answers independently; then give precise feedback, explanations and terminology before the next round. Avoid repeating already answered questions immediately.",
+    "checkpointMethod": "After each answered round or meaningful practical session, update this file with concise learning-only notes, questions, answers, feedback, review topics and the exact continuation point. Keep next-objective.json unchanged until an objective transition is confirmed. Never create a second active objective; resolve discrepancies with the learner first. This repository is public: omit sensitive, identifying or unrelated personal details."
+  },
+  "objectiveFile": "next-objective.json",
+  "currentState": {
+    "status": "resume_needed",
+    "configuredObjective": {
+      "id": "visual-art-014-composition",
+      "title": "Understanding Visual Composition",
+      "skill": "Visual Art",
+      "status": "configured_in_next_objective_json; completion not verified"
+    },
+    "lastReportedStudy": {
+      "title": "Raf Simons — Deconstructable Vest",
+      "type": "theory question rounds",
+      "status": "in progress according to learner; exact previous questions and answers unavailable",
+      "relationshipToConfiguredObjective": "unconfirmed; do not assume either is completed or start a new objective"
+    },
+    "continuationPoint": "Resume the Deconstructable Vest theoretical question rounds. Establish what has already been covered or start a brief diagnostic without pretending earlier answers are known. Confirm objective status before moving on.",
+    "rounds": []
+  },
+  "recoveredProgress": [
+    {
+      "topic": "Understanding Jersey",
+      "skill": "Textiles",
+      "status": "completed according to recovered context",
+      "selfRating": {
+        "value": 2,
+        "max": 5,
+        "description": "Mit viel Hilfe geschafft"
+      },
+      "covered": [
+        "Single Jersey vs Interlock",
+        "Wales and courses",
+        "Edge curling",
+        "Elastic recovery",
+        "Yarn thickness and machine gauge",
+        "Fibre selection and properties"
+      ],
+      "review": [
+        "Textile structures",
+        "Relationship between yarn thickness and gauge",
+        "Fibre properties"
+      ],
+      "note": "Recovered summary, not original verbatim answers."
+    },
+    {
+      "topic": "Junya Watanabe FW18 Mens Look 27",
+      "skill": "Silhouette / runway analysis",
+      "status": "previously studied",
+      "covered": [
+        "Shoes",
+        "Proportions"
+      ]
+    },
+    {
+      "topic": "Ann Demeulemeester FW17 Mens Look 19",
+      "skill": "Runway analysis",
+      "status": "previously studied"
+    },
+    {
+      "topic": "Running stitch and embroidery practice",
+      "skill": "Construction / hand sewing",
+      "status": "previously practised",
+      "covered": [
+        "Hand stitching along a marked line",
+        "Thread tension",
+        "Embroidered leaf",
+        "Small lighter pouch with added loop"
+      ],
+      "review": [
+        "Thread tension and stitch consistency"
+      ]
+    }
+  ],
+  "reviewQueue": [
+    {
+      "topic": "Textiles and jersey fundamentals",
+      "priority": "review later"
+    },
+    {
+      "topic": "Thread tension",
+      "priority": "review later"
+    }
+  ],
+  "limitations": [
+    "This checkpoint was initialized after loss of an earlier chat. Historical study summaries are partial; missing answers, scores and objective IDs have not been invented.",
+    "The latest Raf Simons study is reported by the learner; the exact earlier conversation was unavailable."
+  ],
+  "sessionLog": [
+    {
+      "date": "2026-12-17",
+      "event": "Initialized recovery checkpoint; existing objective file preserved; learner confirmed earlier Raf Simons Deconstructable Vest study used theoretical question rounds."
+    }
+  ]
+}
