@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-19",
   "purpose": "Portable Creative OS learning checkpoint. Read this file and next-objective.json before continuing in any new chat.",
   "workflow": {
     "activeObjectivesMax": 1,
@@ -45,21 +45,72 @@
     "lastReportedStudy": {
       "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
       "type": "full collection study; theoretical question rounds",
-      "status": "restart from beginning using prior knowledge, as requested; Deconstructable Vest was an individual piece within the earlier study",
+      "status": "in progress; round 1 reviewed, round 2 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Round 1 — collection overview: await learner's answers to the five open-ended questions; give feedback and save the learning notes before moving on.",
+    "continuationPoint": "Round 2 — await learner answers; distinguish documented references from interpretations and build links between cultural context, styling and garment choices.",
     "rounds": [
       {
         "number": 1,
-        "title": "Collection overview",
+        "title": "Vorwissen / Collection Overview",
+        "status": "answered and reviewed",
+        "questions": [
+          "Was ist das zentrale Thema der Collection und wofür steht ihr Titel?",
+          "Welche kulturellen und musikalischen Einflüsse hatte die Collection?",
+          "Inwiefern unterschied sich ihre Silhouette von Raf Simons' früheren Kollektionen?",
+          "Welche wiederkehrenden Designelemente sind dir in Erinnerung geblieben?",
+          "Welche gesellschaftliche oder emotionale Aussage interpretierst du in die Collection hinein?"
+        ],
+        "answers": [
+          "Erinnert sich an Edwards, Christiane F. und Joy Division, Thema und Titel unklar.",
+          "Rock, Punk, Drogen.",
+          "Oversized statt slim.",
+          "Patches, Sicherheitsnadeln und Löcher.",
+          "Keine Antwort."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "partial",
+            "learning": "Richey Edwards (Manic Street Preachers): his disappearance in 1995 is a documented reference. Title expresses youth rebellion and a challenge to conventions."
+          },
+          {
+            "q": 2,
+            "assessment": "partial",
+            "learning": "Distinguish musical references (punk, alternative rock, post-punk; Manic Street Preachers, Sonic Youth, Joy Division) from social themes (Christiane F., youth alienation and addiction)."
+          },
+          {
+            "q": 3,
+            "assessment": "correct",
+            "learning": "Slim to oversized, bulky layered silhouettes; Vienna flea-market youth layering against cold informed the shift."
+          },
+          {
+            "q": 4,
+            "assessment": "partial",
+            "learning": "Patches and distressed garments supported; safety pins as recurring motif not yet verified. Further examine layering, military-inspired outerwear, concealment, concert graphics and photographic patches."
+          },
+          {
+            "q": 5,
+            "assessment": "unanswered",
+            "learning": "Possible interpretations: youth rebellion, identity, belonging, protection and alienation; distinguish interpretation from designer-attested intent."
+          }
+        ],
+        "sources": [
+          "https://i-d.co/article/raf-simons-matthieu-blazy-pieter-mulier-interview/",
+          "https://www.anothermag.com/fashion-beauty/8283/the-nightmares-and-dreams-of-raf-simons",
+          "https://www.lepetitarchive.com/garments-raf-simons-aw01-riot-riot-riot/",
+          "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
+          "https://la-nausee.com/Raf-Simons-A-W-2001-02-Riot-Riot-Riot-Distressed-Raglan-Sweater"
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Kultureller Kontext und Design Intention",
         "status": "awaiting answers",
         "questions": [
-          "Was ist das zentrale Thema von Riot! Riot! Riot!, und wie interpretierst du den Titel im Zusammenhang mit der Collection?",
-          "Welche Jugendkulturen, Subkulturen oder anderen Einflüsse erkennst du? Woran machst du das visuell fest?",
-          "Wie würdest du die allgemeine Silhouette und die Proportionen der Collection beschreiben?",
-          "Welche wiederkehrenden Gestaltungselemente verbinden die einzelnen Looks miteinander?",
-          "Welche Stimmung vermittelt die Collection insgesamt und wie unterscheidet sich diese von einer rein ästhetischen Beschreibung?"
+          "Warum ist es ein Unterschied, ob Raf Simons einfach ein Kleidungsstück mit einer Band bedruckt oder Fotos, Konzertflyer und eine Vermisstenmeldung als Patches verwendet?",
+          "Wie hängen die Beobachtungen am Wiener Flohmarkt mit Layering, Volumen und der neuen Silhouette der Collection zusammen?",
+          "Wie können Oversizing und teilweise verdeckte Gesichter gleichzeitig Zugehörigkeit, Schutz und Rebellion vermitteln?"
         ],
         "answers": [],
         "feedback": null
@@ -164,6 +215,10 @@
     {
       "date": "2026-12-17",
       "event": "User requested the website objective match the active collection study. Published full Raf Simons AW01/02 study as Objective 14 (13 prior sessions); Visual Composition preserved here as deferred, not completed."
+    },
+    {
+      "date": "2026-12-19",
+      "event": "Completed prior-knowledge diagnostic (round 1). Recorded learning-only summaries, sourced feedback, gaps and next questions."
     }
   ]
 }
