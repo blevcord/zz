@@ -49,10 +49,10 @@
     "lastReportedStudy": {
       "title": "Understanding Grainline & Bias",
       "type": "theoretical pattern making",
-      "status": "bias consolidation answered correctly; round 4 application awaiting answers",
+      "status": "round 4 reviewed; round 5 final knowledge check awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 16 — round 4 application: check alignment, design intention and patch orientation; await learner responses.",
+    "continuationPoint": "Objective 16 — final knowledge check; review answers, recommend assessment, finish existing Obsidian note, ask confirmation and mode for next objective.",
     "rounds": [
       {
         "number": 1,
@@ -163,11 +163,48 @@
       {
         "number": 4,
         "title": "Anwendung — Fadenlauf und Schnittmuster",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Bei einem Schnittmuster für ein Hosenbein ist das obere Ende des Grainline-Pfeils 12 cm von der Webkante entfernt, das untere 15 cm. Was musst du vor dem Zuschneiden ändern?",
           "Du willst eine Jacke mit möglichst stabiler, klarer Silhouette aus einem gewebten Stoff nähen. Würdest du eher Straight Grain oder Bias wählen und warum?",
           "Was könnte passieren, wenn du einen Patch aus gewebtem Stoff diagonal zuschneidest und ihn auf eine Jeans nähst, deren Stoff im geraden Fadenlauf liegt?"
+        ],
+        "answers": [
+          "Align both ends so the arrow is parallel to the selvage; equal distance.",
+          "Straight grain to retain the shape.",
+          "The patch may stretch as the jeans stretch."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct principle",
+            "learning": "Both ends must have equal distance, e.g. 12 cm or 15 cm; adjust the differing end."
+          },
+          {
+            "q": 2,
+            "assessment": "correct",
+            "learning": "Straight grain often supports a stable, structured silhouette in woven fabrics; material and construction matter too."
+          },
+          {
+            "q": 3,
+            "assessment": "partial",
+            "learning": "The patch and base fabric may deform differently; stitching limits independent movement, potentially causing puckering, distortion or seam strain. Relates to differential stretch in the AW01 knitwear study."
+          }
+        ],
+        "additionalLearning": [
+          "Woven fabric uses warp and weft; knitwear uses loops organized as wales and courses.",
+          "Diagonal pattern placement can require more fabric depending on fabric width and layout."
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Final Knowledge Check",
+        "status": "awaiting answers",
+        "questions": [
+          "Erkläre Warp, Weft und Selvedge und wie sie zueinander verlaufen.",
+          "Was ist ein True Bias und warum kann ein gewebter Stoff auf dieser Richtung nachgeben, obwohl er kein Elastan enthält?",
+          "Was ist die Funktion des Grainline-Pfeils auf einem Schnittmuster?",
+          "Warum kann ein Kleidungsstück aus demselben Stoff je nach Zuschnittrichtung anders aussehen und fallen? Nenne ein konkretes Beispiel."
         ],
         "answers": [],
         "feedback": null
@@ -191,7 +228,7 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/Grainline and Bias.md",
-      "status": "running note updated with grainline checking and shear; local sync not verified"
+      "status": "running note updated with patchwork and fabric direction applications; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -362,6 +399,10 @@
     {
       "date": "2026-12-27",
       "event": "Consolidation established correct understanding of bias shear and design effect. Explained parallel grainline alignment and initiated applied scenarios; extended Obsidian note."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed alignment, structured silhouette and patch orientation; connected woven/knit structures and layout efficiency. Began final grainline knowledge check."
     }
   ],
   "completedObjectives": [
