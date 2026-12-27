@@ -45,10 +45,10 @@
     "lastReportedStudy": {
       "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
       "type": "full collection study; theoretical question rounds",
-      "status": "in progress; rounds 1–4 reviewed, round 5 awaiting answers",
+      "status": "in progress; rounds 1–5 reviewed, round 6 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Round 5 — await modular garment analysis; focus on removable sleeve construction, silhouette and layering, and distinguish modularity from deconstruction.",
+    "continuationPoint": "Round 6 — await runway styling and collection cohesion analysis. Next consolidate cultural context, design language, garment construction and transferable vocabulary.",
     "rounds": [
       {
         "number": 1,
@@ -214,16 +214,49 @@
       {
         "number": 5,
         "title": "Piece Analysis — Zip-Off Bomber / Deconstructable Vest",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Welche konstruktiven Details ermöglichen den Wechsel zwischen Jacke und Weste, und wie verändern sie die Garment Anatomy?",
           "Wie verändert das vollständige oder teilweise Entfernen der Ärmel die Silhouette, das Visual Weight und die Möglichkeiten fürs Layering?",
           "Was ist der Unterschied zwischen Modularität und Dekonstruktion bei diesem Piece? Kann beides gleichzeitig stattfinden?"
         ],
-        "answers": [],
-        "feedback": null,
+        "answers": [
+          "Zippers.",
+          "Reduced visual weight; permits visible long-sleeved layer beneath vest.",
+          "Modularity means removable/separable components. Deconstruction example: divide a trouser back pocket and reattach its halves asymmetrically."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct",
+            "learning": "Zippers at the armhole enable reversible transformation between jacket and vest."
+          },
+          {
+            "q": 2,
+            "assessment": "strong",
+            "learning": "Removing sleeves reduces visual mass in arm/shoulder region and exposes underlayers, permitting different layering relationships."
+          },
+          {
+            "q": 3,
+            "assessment": "strong with clarification",
+            "learning": "Modularity concerns detachable/interchangeable/reconfigurable components. Deconstruction challenges conventional construction or garment structure and need not literally disassemble an existing piece. Reconstruction reassembles or rearranges components; asymmetrically relocated split pocket is an example of deconstruction/reconstruction. Modularity and deconstruction can coexist but are not synonyms."
+          }
+        ],
         "reference": "https://groupie.store/products/aw01-zip-off-bomber",
         "referenceCaveat": "Using the AW01 removable-sleeve bomber as the reference for the previously mentioned vest; exact prior reference not recovered."
+      },
+      {
+        "number": 6,
+        "title": "Runway Styling & Collection Cohesion",
+        "status": "awaiting answers",
+        "questions": [
+          "Welche gestalterischen Merkmale verbinden die Looks zu einer Collection, selbst wenn ein einzelnes Piece keine Patches hat?",
+          "Welche Wirkung haben die Schals, Hoodies und verdeckten Gesichter auf die Präsentation der Models als Gruppe statt als einzelne Individuen?",
+          "Wie würde sich die Aussage der Collection verändern, wenn dieselben Kleidungsstücke mit gewöhnlichen slim-fit Hosen und ohne ausgeprägtes Layering gestylt würden?"
+        ],
+        "answers": [],
+        "feedback": null,
+        "reference": "https://www.vogue.fr/vogue-hommes/article/defile-raf-simons-youtube"
       }
     ],
     "deferredObjectives": [
@@ -341,6 +374,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed knitwear contrast, focal point and differential stretch. Revisit puckering, restricted stretch and stress concentration in garment construction. Returned to AW01 removable-sleeve piece."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed reversible sleeve construction, layering and distinction between modularity, deconstruction and reconstruction. Moving from individual garments to full runway styling."
     }
   ]
 }
