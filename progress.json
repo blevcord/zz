@@ -38,7 +38,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "awaiting_completion_confirmation",
     "configuredObjective": {
       "id": "pattern-making-016-grainline-bias",
       "title": "Understanding Grainline & Bias",
@@ -49,10 +49,10 @@
     "lastReportedStudy": {
       "title": "Understanding Grainline & Bias",
       "type": "theoretical pattern making",
-      "status": "round 4 reviewed; round 5 final knowledge check awaiting answers",
+      "status": "all five question rounds reviewed; awaiting completion and next mode choice",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 16 — final knowledge check; review answers, recommend assessment, finish existing Obsidian note, ask confirmation and mode for next objective.",
+    "continuationPoint": "Await learner confirmation of Objective 16 assessment and preferred practical/theoretical mode for next objective before publishing.",
     "rounds": [
       {
         "number": 1,
@@ -199,15 +199,41 @@
       {
         "number": 5,
         "title": "Final Knowledge Check",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Erkläre Warp, Weft und Selvedge und wie sie zueinander verlaufen.",
           "Was ist ein True Bias und warum kann ein gewebter Stoff auf dieser Richtung nachgeben, obwohl er kein Elastan enthält?",
           "Was ist die Funktion des Grainline-Pfeils auf einem Schnittmuster?",
           "Warum kann ein Kleidungsstück aus demselben Stoff je nach Zuschnittrichtung anders aussehen und fallen? Nenne ein konkretes Beispiel."
         ],
-        "answers": [],
-        "feedback": null
+        "answers": [
+          "Warp runs lengthwise along the selvage, weft crosswise; selvage is the woven edge formed during weaving. Blended the German terms for warp and weft.",
+          "Yarn angles change; thought true bias was a cutting method.",
+          "Used to measure distance to selvage and indicate cutting orientation/grainline.",
+          "Could not recall or formulate an example during final check."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct with terminology correction",
+            "learning": "Warp = Kettfäden; weft = Schussfäden; directions and selvage correctly recalled."
+          },
+          {
+            "q": 2,
+            "assessment": "partial",
+            "learning": "Shear mechanism correctly retained. True bias is the direction at 45 degrees to warp and weft; bias cut is the cutting method."
+          },
+          {
+            "q": 3,
+            "assessment": "correct",
+            "learning": "Grainline arrow specifies orientation; equal distances to selvage are a method for checking straight lengthwise grain."
+          },
+          {
+            "q": 4,
+            "assessment": "unanswered in final check",
+            "learning": "Earlier correctly chose straight grain for a structured jacket; needs independent transfer example and retention."
+          }
+        ]
       }
     ],
     "deferredObjectives": [],
@@ -228,7 +254,23 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/Grainline and Bias.md",
-      "status": "running note updated with patchwork and fabric direction applications; local sync not verified"
+      "status": "finalized knowledge note committed to private vault; local sync not verified"
+    },
+    "assessment": {
+      "recommendedRating": 2,
+      "ratingLabel": "Mit viel Hilfe geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "recommendation only; learner has not confirmed rating or completion",
+      "strengths": [
+        "Improved recall of warp, weft, and selvage",
+        "Understood shear mechanism and parallel grainline alignment after stepwise explanations",
+        "Applied straight grain to a structured silhouette"
+      ],
+      "review": [
+        "True bias (45-degree direction) versus bias cut (cutting method)",
+        "Independent example of grain direction and garment behaviour",
+        "Repeat textile directions and compare actual fabric samples when practical"
+      ]
     }
   },
   "recoveredProgress": [
@@ -403,6 +445,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed alignment, structured silhouette and patch orientation; connected woven/knit structures and layout efficiency. Began final grainline knowledge check."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Final grainline knowledge check reviewed; demonstrated improved core understanding with substantial guidance. Recommended Mit viel Hilfe geschafft; finalized ongoing Obsidian note; await rating confirmation and next mode preference."
     }
   ],
   "completedObjectives": [
