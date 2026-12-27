@@ -35,340 +35,37 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "awaiting_completion_confirmation",
+    "status": "active",
     "configuredObjective": {
-      "id": "fashion-history-014-raf-simons-aw01-riot",
-      "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
-      "skill": "Fashion History",
-      "status": "published in next-objective.json; local website may require manual import"
+      "id": "visual-art-015-composition",
+      "title": "Understanding Visual Composition",
+      "skill": "Visual Art",
+      "status": "published in next-objective.json; website history records rating separately",
+      "expectedSessions": 14
     },
     "lastReportedStudy": {
-      "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
-      "type": "full collection study; theoretical question rounds",
-      "status": "all seven question rounds reviewed; awaiting completion and rating confirmation",
+      "title": "Understanding Visual Composition",
+      "type": "practical visual-art foundation",
+      "status": "ready to begin",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Await learner confirmation of completion and self-rating. Then archive completed objective, preserve review topics, and publish exactly one next objective with the proper expected session count.",
-    "rounds": [
-      {
-        "number": 1,
-        "title": "Vorwissen / Collection Overview",
-        "status": "answered and reviewed",
-        "questions": [
-          "Was ist das zentrale Thema der Collection und wofür steht ihr Titel?",
-          "Welche kulturellen und musikalischen Einflüsse hatte die Collection?",
-          "Inwiefern unterschied sich ihre Silhouette von Raf Simons' früheren Kollektionen?",
-          "Welche wiederkehrenden Designelemente sind dir in Erinnerung geblieben?",
-          "Welche gesellschaftliche oder emotionale Aussage interpretierst du in die Collection hinein?"
-        ],
-        "answers": [
-          "Erinnert sich an Edwards, Christiane F. und Joy Division, Thema und Titel unklar.",
-          "Rock, Punk, Drogen.",
-          "Oversized statt slim.",
-          "Patches, Sicherheitsnadeln und Löcher.",
-          "Keine Antwort."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "partial",
-            "learning": "Richey Edwards (Manic Street Preachers): his disappearance in 1995 is a documented reference. Title expresses youth rebellion and a challenge to conventions."
-          },
-          {
-            "q": 2,
-            "assessment": "partial",
-            "learning": "Distinguish musical references (punk, alternative rock, post-punk; Manic Street Preachers, Sonic Youth, Joy Division) from social themes (Christiane F., youth alienation and addiction)."
-          },
-          {
-            "q": 3,
-            "assessment": "correct",
-            "learning": "Slim to oversized, bulky layered silhouettes; Vienna flea-market youth layering against cold informed the shift."
-          },
-          {
-            "q": 4,
-            "assessment": "partial",
-            "learning": "Patches and distressed garments supported; safety pins as recurring motif not yet verified. Further examine layering, military-inspired outerwear, concealment, concert graphics and photographic patches."
-          },
-          {
-            "q": 5,
-            "assessment": "unanswered",
-            "learning": "Possible interpretations: youth rebellion, identity, belonging, protection and alienation; distinguish interpretation from designer-attested intent."
-          }
-        ],
-        "sources": [
-          "https://i-d.co/article/raf-simons-matthieu-blazy-pieter-mulier-interview/",
-          "https://www.anothermag.com/fashion-beauty/8283/the-nightmares-and-dreams-of-raf-simons",
-          "https://www.lepetitarchive.com/garments-raf-simons-aw01-riot-riot-riot/",
-          "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
-          "https://la-nausee.com/Raf-Simons-A-W-2001-02-Riot-Riot-Riot-Distressed-Raglan-Sweater"
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Kultureller Kontext und Design Intention",
-        "status": "answered and reviewed",
-        "questions": [
-          "Warum ist es ein Unterschied, ob Raf Simons einfach ein Kleidungsstück mit einer Band bedruckt oder Fotos, Konzertflyer und eine Vermisstenmeldung als Patches verwendet?",
-          "Wie hängen die Beobachtungen am Wiener Flohmarkt mit Layering, Volumen und der neuen Silhouette der Collection zusammen?",
-          "Wie können Oversizing und teilweise verdeckte Gesichter gleichzeitig Zugehörigkeit, Schutz und Rebellion vermitteln?"
-        ],
-        "answers": [
-          "Contrasts commercial band merchandise with a piece carrying artistic meaning.",
-          "Did not yet know the Vienna flea-market context.",
-          "Concealment expresses rebellion and anonymity; oversized volume suggests protection and a more imposing appearance; band references and meanings express belonging."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "partial",
-            "learning": "Merch can also carry meaning. Distinguish simple branding from the use of cultural references, documentary fragments and collage in a broader design narrative."
-          },
-          {
-            "q": 2,
-            "assessment": "unanswered",
-            "learning": "Simons observed Ukrainian and Romanian youth layering clothes for warmth at a Vienna flea market. Functional layering informed the collection's expanded volume and departure from earlier slim silhouettes."
-          },
-          {
-            "q": 3,
-            "assessment": "strong",
-            "learning": "Anonymity, perceived protection through volume, collective identity through shared cultural references. An imposing or intimidating effect is a plausible interpretation, not a verified sole intention."
-          }
-        ],
-        "sources": [
-          "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
-          "https://www.anothermag.com/fashion-beauty/8283/the-nightmares-and-dreams-of-raf-simons",
-          "https://i-d.co/article/raf-simons-matthieu-blazy-pieter-mulier-interview/"
-        ]
-      },
-      {
-        "number": 3,
-        "title": "Piece Analysis — Patched Camo MA-1 Bomber",
-        "status": "answered and reviewed",
-        "questions": [
-          "Welche Merkmale dieses Bombers erinnern dich an eine klassische Military Flight Jacket? Beschreibe sichtbare Details.",
-          "Wie verändert Raf die Proportionen und die Wirkung der ursprünglichen Bomber-Silhouette?",
-          "Wie beeinflussen die Position und die Kombination der Patches das Visual Weight und die Aussage des Pieces?"
-        ],
-        "answers": [
-          "Orange lining, sleeve pocket, bomber shape and military camouflage; camouflage is not inherent to every classic bomber.",
-          "Increased size, especially wider sleeves; patches move the piece away from a purely military aesthetic.",
-          "Chest attracts attention, particularly its left side; sleeve pocket creates a counterweight to the patch distribution."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "strong",
-            "learning": "MA-1 details: orange rescue lining, sleeve utility pocket, ribbed collar/cuffs/hem; camouflage is military-associated but not a required MA-1 feature."
-          },
-          {
-            "q": 2,
-            "assessment": "correct",
-            "learning": "Oversized proportions (especially sleeve volume) and personal/subcultural graphics reinterpret a military garment."
-          },
-          {
-            "q": 3,
-            "assessment": "strong",
-            "learning": "Chest-focused visual weight and a visual counterweight from sleeve pocket; distinguish literal symmetry from asymmetrical balance."
-          }
-        ],
-        "reference": "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
-        "sources": [
-          "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
-          "https://www.alphaindustries.com/blogs/alpha-stories/a-complete-history-of-the-bomber-jacket",
-          "https://www.alphaindustries.com/pages/fw26-heritage"
-        ]
-      },
-      {
-        "number": 4,
-        "title": "Piece Analysis — Striped Wool Patch Turtleneck",
-        "status": "answered and reviewed",
-        "questions": [
-          "Welche Wirkung erzielt das Knitwear-Material im Vergleich zum Camo-Bomber, obwohl beide Pieces ähnliche kulturelle Referenzen verwenden?",
-          "Wie beeinflussen die horizontalen Streifen und die Patches gemeinsam die visuelle Wahrnehmung des Oberkörpers?",
-          "Welche konstruktive Schwierigkeit könnte entstehen, wenn weniger dehnbare Stoffpatches auf ein elastisches gestricktes Material genäht werden?"
-        ],
-        "answers": [
-          "Knitwear feels softer, more comfortable and less overtly military, yet remains visually robust on the model.",
-          "Large patch attracts attention; grayscale contrasts black and red stripes. The patch visually resembles a hole in the model's torso to the learner.",
-          "Different material stretch could cause the knit to contract or tear."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "correct",
-            "learning": "Soft knit texture versus military outerwear; volume and graphics retain visual presence. This is visual interpretation, not a verified claim about physical handfeel."
-          },
-          {
-            "q": 2,
-            "assessment": "strong",
-            "learning": "Interruption of striped repetition and contrast create a focal point; subjective hole-like reading is a valid visual interpretation."
-          },
-          {
-            "q": 3,
-            "assessment": "correct",
-            "learning": "Differential stretch between a knit and a relatively stable patch can cause puckering, restricted stretch, and stress concentration around stitching, with potential thread or knit damage under strain."
-          }
-        ],
-        "reference": "https://la-nausee.com/Raf-Simons-A-W-2001-02-Riot-Riot-Riot-Striped-Wool-Patch-Turtleneck"
-      },
-      {
-        "number": 5,
-        "title": "Piece Analysis — Zip-Off Bomber / Deconstructable Vest",
-        "status": "answered and reviewed",
-        "questions": [
-          "Welche konstruktiven Details ermöglichen den Wechsel zwischen Jacke und Weste, und wie verändern sie die Garment Anatomy?",
-          "Wie verändert das vollständige oder teilweise Entfernen der Ärmel die Silhouette, das Visual Weight und die Möglichkeiten fürs Layering?",
-          "Was ist der Unterschied zwischen Modularität und Dekonstruktion bei diesem Piece? Kann beides gleichzeitig stattfinden?"
-        ],
-        "answers": [
-          "Zippers.",
-          "Reduced visual weight; permits visible long-sleeved layer beneath vest.",
-          "Modularity means removable/separable components. Deconstruction example: divide a trouser back pocket and reattach its halves asymmetrically."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "correct",
-            "learning": "Zippers at the armhole enable reversible transformation between jacket and vest."
-          },
-          {
-            "q": 2,
-            "assessment": "strong",
-            "learning": "Removing sleeves reduces visual mass in arm/shoulder region and exposes underlayers, permitting different layering relationships."
-          },
-          {
-            "q": 3,
-            "assessment": "strong with clarification",
-            "learning": "Modularity concerns detachable/interchangeable/reconfigurable components. Deconstruction challenges conventional construction or garment structure and need not literally disassemble an existing piece. Reconstruction reassembles or rearranges components; asymmetrically relocated split pocket is an example of deconstruction/reconstruction. Modularity and deconstruction can coexist but are not synonyms."
-          }
-        ],
-        "reference": "https://groupie.store/products/aw01-zip-off-bomber",
-        "referenceCaveat": "Using the AW01 removable-sleeve bomber as the reference for the previously mentioned vest; exact prior reference not recovered."
-      },
-      {
-        "number": 6,
-        "title": "Runway Styling & Collection Cohesion",
-        "status": "answered and reviewed",
-        "questions": [
-          "Welche gestalterischen Merkmale verbinden die Looks zu einer Collection, selbst wenn ein einzelnes Piece keine Patches hat?",
-          "Welche Wirkung haben die Schals, Hoodies und verdeckten Gesichter auf die Präsentation der Models als Gruppe statt als einzelne Individuen?",
-          "Wie würde sich die Aussage der Collection verändern, wenn dieselben Kleidungsstücke mit gewöhnlichen slim-fit Hosen und ohne ausgeprägtes Layering gestylt würden?"
-        ],
-        "answers": [
-          "Extreme oversizing and repetition of hoods and face coverings unify the looks.",
-          "Interprets covered faces as collective silence akin to a silent protest, linking the group to rebellion.",
-          "Without strong layering and with slimmer trousers the styling would feel less wild and perhaps more modern."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "correct",
-            "learning": "Collection cohesion: recurring silhouettes, volumes, and styling devices connect looks beyond shared graphics."
-          },
-          {
-            "q": 2,
-            "assessment": "strong",
-            "learning": "Collective silence or protest is a strong independently developed interpretation of concealment and group identity; distinguish it from documented designer intent."
-          },
-          {
-            "q": 3,
-            "assessment": "partial",
-            "learning": "Conventional is more precise than modern. Slim trousers would create upper/lower volume contrast rather than the original overall bulk; less layering would alter the visual force of the styling."
-          }
-        ],
-        "reference": "https://www.vogue.fr/vogue-hommes/article/defile-raf-simons-youtube"
-      },
-      {
-        "number": 7,
-        "title": "Abschliessende Wissensüberprüfung",
-        "status": "answered and reviewed",
-        "questions": [
-          "Wer war Richey Edwards, welche Band gehörte zu ihm und warum taucht er in der Collection auf?",
-          "Was beobachtete Raf Simons in Wien, und wie prägte das die Silhouette von AW01?",
-          "Was bedeutet das Thema Riot! Riot! Riot! für dich, und wie wird es durch mindestens drei Gestaltungselemente vermittelt?",
-          "Erkläre Asymmetrical Balance am Beispiel des Camo-Bombers und nenne den Unterschied zu Symmetrie.",
-          "Was kann bei einem wenig dehnbaren Patch auf elastischem Knitwear passieren und warum?",
-          "Erkläre anhand eines eigenen Beispiels den Unterschied zwischen Modularity, Deconstruction und Reconstruction."
-        ],
-        "answers": [
-          "Forgot band; remembered Edwards was associated with the collection, thought his death was the reference.",
-          "Recalled Romanian and Ukrainian youth in Vienna layering clothes to stay warm, inspiring Raf's layering.",
-          "Rebellion and protest; did not provide three design elements.",
-          "An element is visually counterbalanced by another.",
-          "Knit may tear, stitches/loops may loosen, or fabric may contract.",
-          "Modularity allows structural changes; thought deconstruction is irreversible; referred back to split back-pocket example for reconstruction."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "partial",
-            "learning": "Richey Edwards, guitarist and lyricist of Manic Street Preachers; disappearance in 1995, not established death as the original reference."
-          },
-          {
-            "q": 2,
-            "assessment": "correct",
-            "learning": "Retained Vienna youth layering context and relationship to volume."
-          },
-          {
-            "q": 3,
-            "assessment": "partial",
-            "learning": "Rebellion and protest fit; three requested design examples omitted. Oversizing, concealment and patches are examples."
-          },
-          {
-            "q": 4,
-            "assessment": "correct concept",
-            "learning": "Asymmetrical balance describes visual equilibrium without mirror symmetry; revisit specific camo bomber patch and pocket example."
-          },
-          {
-            "q": 5,
-            "assessment": "correct",
-            "learning": "Differential stretch can cause puckering, strain and possible material damage."
-          },
-          {
-            "q": 6,
-            "assessment": "partial",
-            "learning": "Modularity concerns detachable/interchangeable/reconfigurable components; deconstruction challenges conventions and is not defined by irreversibility; reconstruction involves reassembly/reconfiguration."
-          }
-        ]
-      }
-    ],
-    "deferredObjectives": [
-      {
-        "id": "visual-art-014-composition",
-        "expectedSessions": 13,
-        "skill": "Visual Art",
-        "title": "Understanding Visual Composition",
-        "practical": true,
-        "steps": [
-          "Verwende vorhandenes Papier und einen Stift. Zeichne drei gleich grosse rechteckige Bildfelder.",
-          "Verwende in jedem Feld dieselben drei einfachen Formen in derselben Grösse. Verändere ausschliesslich ihre Position und Abstände.",
-          "Erzeuge eine ausgewogene, eine bewusst asymmetrische und eine stark auf einen Bereich konzentrierte Komposition.",
-          "Vergleiche Focal Point (Blickfang), Visual Weight (visuelles Gewicht) und Negative Space (Negativraum). Erkläre, wie die Anordnung deine Wahrnehmung verändert.",
-          "Fotografiere die drei Studien und halte fest, welche Komposition du bevorzugst und weshalb. Kein fertiges Artwork erforderlich."
-        ],
-        "rationale": "Erste eigenständige Visual-Art-Grundlage nach zwei theoretischen Fashion-Einheiten. Überträgt vorhandenes Wissen über visuelles Gewicht auf eigene Kunst; nur vorhandenes Papier und Stift. Textiles und Fadenspannung bleiben spätere Wiederholungsthemen.",
-        "status": "deferred without completion or rating"
-      }
-    ],
-    "assessment": {
-      "recommendedRating": 3,
-      "ratingLabel": "Mit wenig Hilfe geschafft",
-      "ratingScale": "Creative OS website option index, zero-based",
-      "status": "recommendation only; learner has not confirmed rating or completion",
-      "strengths": [
-        "Visual analysis",
-        "Independent conceptual interpretation",
-        "Silhouette and visual weight",
-        "Application of construction concepts"
+    "continuationPoint": "Complete the three paper-and-pen composition studies, then share comparison or photos for feedback. One active objective.",
+    "rounds": [],
+    "deferredObjectives": [],
+    "objective": {
+      "id": "visual-art-015-composition",
+      "expectedSessions": 14,
+      "skill": "Visual Art",
+      "title": "Understanding Visual Composition",
+      "practical": true,
+      "steps": [
+        "Verwende vorhandenes Papier und einen Stift. Zeichne drei gleich grosse rechteckige Bildfelder.",
+        "Verwende in jedem Feld dieselben drei einfachen Formen in derselben Grösse. Verändere ausschliesslich ihre Position und Abstände.",
+        "Erzeuge eine ausgewogene, eine bewusst asymmetrische und eine stark auf einen Bereich konzentrierte Komposition.",
+        "Vergleiche Focal Point (Blickfang), Visual Weight (visuelles Gewicht) und Negative Space (Negativraum). Erkläre, wie die Anordnung deine Wahrnehmung verändert.",
+        "Fotografiere die drei Studien und halte fest, welche Komposition du bevorzugst und weshalb. Kein fertiges Artwork erforderlich."
       ],
-      "review": [
-        "Richey Edwards and Manic Street Preachers",
-        "Grounding interpretations in visual evidence",
-        "Asymmetrical balance in specific examples",
-        "Modularity vs deconstruction vs reconstruction",
-        "Differential stretch terminology"
-      ],
-      "note": "Seven rounds answered and reviewed; no new objective published until learner confirms."
+      "rationale": "Wiederaufnahme der zurückgestellten Visual-Art-Grundlage nach der abgeschlossenen Raf-Simons-Collection-Study. Übertrage Visual Weight, Asymmetrical Balance, Focal Point und Negative Space aus Fashion auf eigene Kompositionsstudien. Nur Papier und Stift erforderlich."
     }
   },
   "recoveredProgress": [
@@ -487,6 +184,340 @@
     {
       "date": "2026-12-27",
       "event": "Final closed-notes knowledge check reviewed. Recommended Mit wenig Hilfe geschafft; objective completion not yet confirmed."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Learner confirmed completion of Objective 14 with Mit wenig Hilfe geschafft. Archived all seven rounds and activated deferred Visual Composition exercise as Objective 15; expectedSessions 14."
+    }
+  ],
+  "completedObjectives": [
+    {
+      "objective": {
+        "id": "fashion-history-014-raf-simons-aw01-riot",
+        "expectedSessions": 13,
+        "skill": "Fashion History",
+        "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
+        "practical": false,
+        "steps": [
+          "Bearbeite die gesamte Collection in mehreren theoretischen Fragerunden: Überblick, Kontext, Jugend- und Subkulturen.",
+          "Analysiere Silhouetten, Proportionen, Styling, Materialien und wiederkehrende Gestaltungselemente anhand mehrerer Runway-Looks.",
+          "Vertiefe einzelne charakteristische Pieces, inklusive Deconstructable Vest: Konstruktion, Modularität, Funktion und Design Language.",
+          "Unterscheide beobachtbare Details von Interpretationen; ergänze relevante Fachbegriffe, Geschichte und Quellen im Dialog.",
+          "Rekonstruiere dein Vorwissen und dokumentiere jede beantwortete Fragerunde in progress.json; bewerte das Objective erst nach der gemeinsamen Abschlussreflexion."
+        ],
+        "rationale": "Bestätigter Neustart der bereits begonnenen vollständigen AW01/02-Collection-Analyse nach Verlust des alten Chats. Die praktische Visual-Composition-Aufgabe wird zurückgestellt, nicht als abgeschlossen gezählt.",
+        "replacesObjectiveId": "visual-art-014-composition",
+        "replacesObjectiveTitle": "Understanding Visual Composition"
+      },
+      "number": 14,
+      "completedAt": "2026-12-27",
+      "rating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "rounds": [
+        {
+          "number": 1,
+          "title": "Vorwissen / Collection Overview",
+          "status": "answered and reviewed",
+          "questions": [
+            "Was ist das zentrale Thema der Collection und wofür steht ihr Titel?",
+            "Welche kulturellen und musikalischen Einflüsse hatte die Collection?",
+            "Inwiefern unterschied sich ihre Silhouette von Raf Simons' früheren Kollektionen?",
+            "Welche wiederkehrenden Designelemente sind dir in Erinnerung geblieben?",
+            "Welche gesellschaftliche oder emotionale Aussage interpretierst du in die Collection hinein?"
+          ],
+          "answers": [
+            "Erinnert sich an Edwards, Christiane F. und Joy Division, Thema und Titel unklar.",
+            "Rock, Punk, Drogen.",
+            "Oversized statt slim.",
+            "Patches, Sicherheitsnadeln und Löcher.",
+            "Keine Antwort."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "partial",
+              "learning": "Richey Edwards (Manic Street Preachers): his disappearance in 1995 is a documented reference. Title expresses youth rebellion and a challenge to conventions."
+            },
+            {
+              "q": 2,
+              "assessment": "partial",
+              "learning": "Distinguish musical references (punk, alternative rock, post-punk; Manic Street Preachers, Sonic Youth, Joy Division) from social themes (Christiane F., youth alienation and addiction)."
+            },
+            {
+              "q": 3,
+              "assessment": "correct",
+              "learning": "Slim to oversized, bulky layered silhouettes; Vienna flea-market youth layering against cold informed the shift."
+            },
+            {
+              "q": 4,
+              "assessment": "partial",
+              "learning": "Patches and distressed garments supported; safety pins as recurring motif not yet verified. Further examine layering, military-inspired outerwear, concealment, concert graphics and photographic patches."
+            },
+            {
+              "q": 5,
+              "assessment": "unanswered",
+              "learning": "Possible interpretations: youth rebellion, identity, belonging, protection and alienation; distinguish interpretation from designer-attested intent."
+            }
+          ],
+          "sources": [
+            "https://i-d.co/article/raf-simons-matthieu-blazy-pieter-mulier-interview/",
+            "https://www.anothermag.com/fashion-beauty/8283/the-nightmares-and-dreams-of-raf-simons",
+            "https://www.lepetitarchive.com/garments-raf-simons-aw01-riot-riot-riot/",
+            "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
+            "https://la-nausee.com/Raf-Simons-A-W-2001-02-Riot-Riot-Riot-Distressed-Raglan-Sweater"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Kultureller Kontext und Design Intention",
+          "status": "answered and reviewed",
+          "questions": [
+            "Warum ist es ein Unterschied, ob Raf Simons einfach ein Kleidungsstück mit einer Band bedruckt oder Fotos, Konzertflyer und eine Vermisstenmeldung als Patches verwendet?",
+            "Wie hängen die Beobachtungen am Wiener Flohmarkt mit Layering, Volumen und der neuen Silhouette der Collection zusammen?",
+            "Wie können Oversizing und teilweise verdeckte Gesichter gleichzeitig Zugehörigkeit, Schutz und Rebellion vermitteln?"
+          ],
+          "answers": [
+            "Contrasts commercial band merchandise with a piece carrying artistic meaning.",
+            "Did not yet know the Vienna flea-market context.",
+            "Concealment expresses rebellion and anonymity; oversized volume suggests protection and a more imposing appearance; band references and meanings express belonging."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "partial",
+              "learning": "Merch can also carry meaning. Distinguish simple branding from the use of cultural references, documentary fragments and collage in a broader design narrative."
+            },
+            {
+              "q": 2,
+              "assessment": "unanswered",
+              "learning": "Simons observed Ukrainian and Romanian youth layering clothes for warmth at a Vienna flea market. Functional layering informed the collection's expanded volume and departure from earlier slim silhouettes."
+            },
+            {
+              "q": 3,
+              "assessment": "strong",
+              "learning": "Anonymity, perceived protection through volume, collective identity through shared cultural references. An imposing or intimidating effect is a plausible interpretation, not a verified sole intention."
+            }
+          ],
+          "sources": [
+            "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
+            "https://www.anothermag.com/fashion-beauty/8283/the-nightmares-and-dreams-of-raf-simons",
+            "https://i-d.co/article/raf-simons-matthieu-blazy-pieter-mulier-interview/"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Piece Analysis — Patched Camo MA-1 Bomber",
+          "status": "answered and reviewed",
+          "questions": [
+            "Welche Merkmale dieses Bombers erinnern dich an eine klassische Military Flight Jacket? Beschreibe sichtbare Details.",
+            "Wie verändert Raf die Proportionen und die Wirkung der ursprünglichen Bomber-Silhouette?",
+            "Wie beeinflussen die Position und die Kombination der Patches das Visual Weight und die Aussage des Pieces?"
+          ],
+          "answers": [
+            "Orange lining, sleeve pocket, bomber shape and military camouflage; camouflage is not inherent to every classic bomber.",
+            "Increased size, especially wider sleeves; patches move the piece away from a purely military aesthetic.",
+            "Chest attracts attention, particularly its left side; sleeve pocket creates a counterweight to the patch distribution."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "strong",
+              "learning": "MA-1 details: orange rescue lining, sleeve utility pocket, ribbed collar/cuffs/hem; camouflage is military-associated but not a required MA-1 feature."
+            },
+            {
+              "q": 2,
+              "assessment": "correct",
+              "learning": "Oversized proportions (especially sleeve volume) and personal/subcultural graphics reinterpret a military garment."
+            },
+            {
+              "q": 3,
+              "assessment": "strong",
+              "learning": "Chest-focused visual weight and a visual counterweight from sleeve pocket; distinguish literal symmetry from asymmetrical balance."
+            }
+          ],
+          "reference": "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
+          "sources": [
+            "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
+            "https://www.alphaindustries.com/blogs/alpha-stories/a-complete-history-of-the-bomber-jacket",
+            "https://www.alphaindustries.com/pages/fw26-heritage"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Piece Analysis — Striped Wool Patch Turtleneck",
+          "status": "answered and reviewed",
+          "questions": [
+            "Welche Wirkung erzielt das Knitwear-Material im Vergleich zum Camo-Bomber, obwohl beide Pieces ähnliche kulturelle Referenzen verwenden?",
+            "Wie beeinflussen die horizontalen Streifen und die Patches gemeinsam die visuelle Wahrnehmung des Oberkörpers?",
+            "Welche konstruktive Schwierigkeit könnte entstehen, wenn weniger dehnbare Stoffpatches auf ein elastisches gestricktes Material genäht werden?"
+          ],
+          "answers": [
+            "Knitwear feels softer, more comfortable and less overtly military, yet remains visually robust on the model.",
+            "Large patch attracts attention; grayscale contrasts black and red stripes. The patch visually resembles a hole in the model's torso to the learner.",
+            "Different material stretch could cause the knit to contract or tear."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "correct",
+              "learning": "Soft knit texture versus military outerwear; volume and graphics retain visual presence. This is visual interpretation, not a verified claim about physical handfeel."
+            },
+            {
+              "q": 2,
+              "assessment": "strong",
+              "learning": "Interruption of striped repetition and contrast create a focal point; subjective hole-like reading is a valid visual interpretation."
+            },
+            {
+              "q": 3,
+              "assessment": "correct",
+              "learning": "Differential stretch between a knit and a relatively stable patch can cause puckering, restricted stretch, and stress concentration around stitching, with potential thread or knit damage under strain."
+            }
+          ],
+          "reference": "https://la-nausee.com/Raf-Simons-A-W-2001-02-Riot-Riot-Riot-Striped-Wool-Patch-Turtleneck"
+        },
+        {
+          "number": 5,
+          "title": "Piece Analysis — Zip-Off Bomber / Deconstructable Vest",
+          "status": "answered and reviewed",
+          "questions": [
+            "Welche konstruktiven Details ermöglichen den Wechsel zwischen Jacke und Weste, und wie verändern sie die Garment Anatomy?",
+            "Wie verändert das vollständige oder teilweise Entfernen der Ärmel die Silhouette, das Visual Weight und die Möglichkeiten fürs Layering?",
+            "Was ist der Unterschied zwischen Modularität und Dekonstruktion bei diesem Piece? Kann beides gleichzeitig stattfinden?"
+          ],
+          "answers": [
+            "Zippers.",
+            "Reduced visual weight; permits visible long-sleeved layer beneath vest.",
+            "Modularity means removable/separable components. Deconstruction example: divide a trouser back pocket and reattach its halves asymmetrically."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "correct",
+              "learning": "Zippers at the armhole enable reversible transformation between jacket and vest."
+            },
+            {
+              "q": 2,
+              "assessment": "strong",
+              "learning": "Removing sleeves reduces visual mass in arm/shoulder region and exposes underlayers, permitting different layering relationships."
+            },
+            {
+              "q": 3,
+              "assessment": "strong with clarification",
+              "learning": "Modularity concerns detachable/interchangeable/reconfigurable components. Deconstruction challenges conventional construction or garment structure and need not literally disassemble an existing piece. Reconstruction reassembles or rearranges components; asymmetrically relocated split pocket is an example of deconstruction/reconstruction. Modularity and deconstruction can coexist but are not synonyms."
+            }
+          ],
+          "reference": "https://groupie.store/products/aw01-zip-off-bomber",
+          "referenceCaveat": "Using the AW01 removable-sleeve bomber as the reference for the previously mentioned vest; exact prior reference not recovered."
+        },
+        {
+          "number": 6,
+          "title": "Runway Styling & Collection Cohesion",
+          "status": "answered and reviewed",
+          "questions": [
+            "Welche gestalterischen Merkmale verbinden die Looks zu einer Collection, selbst wenn ein einzelnes Piece keine Patches hat?",
+            "Welche Wirkung haben die Schals, Hoodies und verdeckten Gesichter auf die Präsentation der Models als Gruppe statt als einzelne Individuen?",
+            "Wie würde sich die Aussage der Collection verändern, wenn dieselben Kleidungsstücke mit gewöhnlichen slim-fit Hosen und ohne ausgeprägtes Layering gestylt würden?"
+          ],
+          "answers": [
+            "Extreme oversizing and repetition of hoods and face coverings unify the looks.",
+            "Interprets covered faces as collective silence akin to a silent protest, linking the group to rebellion.",
+            "Without strong layering and with slimmer trousers the styling would feel less wild and perhaps more modern."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "correct",
+              "learning": "Collection cohesion: recurring silhouettes, volumes, and styling devices connect looks beyond shared graphics."
+            },
+            {
+              "q": 2,
+              "assessment": "strong",
+              "learning": "Collective silence or protest is a strong independently developed interpretation of concealment and group identity; distinguish it from documented designer intent."
+            },
+            {
+              "q": 3,
+              "assessment": "partial",
+              "learning": "Conventional is more precise than modern. Slim trousers would create upper/lower volume contrast rather than the original overall bulk; less layering would alter the visual force of the styling."
+            }
+          ],
+          "reference": "https://www.vogue.fr/vogue-hommes/article/defile-raf-simons-youtube"
+        },
+        {
+          "number": 7,
+          "title": "Abschliessende Wissensüberprüfung",
+          "status": "answered and reviewed",
+          "questions": [
+            "Wer war Richey Edwards, welche Band gehörte zu ihm und warum taucht er in der Collection auf?",
+            "Was beobachtete Raf Simons in Wien, und wie prägte das die Silhouette von AW01?",
+            "Was bedeutet das Thema Riot! Riot! Riot! für dich, und wie wird es durch mindestens drei Gestaltungselemente vermittelt?",
+            "Erkläre Asymmetrical Balance am Beispiel des Camo-Bombers und nenne den Unterschied zu Symmetrie.",
+            "Was kann bei einem wenig dehnbaren Patch auf elastischem Knitwear passieren und warum?",
+            "Erkläre anhand eines eigenen Beispiels den Unterschied zwischen Modularity, Deconstruction und Reconstruction."
+          ],
+          "answers": [
+            "Forgot band; remembered Edwards was associated with the collection, thought his death was the reference.",
+            "Recalled Romanian and Ukrainian youth in Vienna layering clothes to stay warm, inspiring Raf's layering.",
+            "Rebellion and protest; did not provide three design elements.",
+            "An element is visually counterbalanced by another.",
+            "Knit may tear, stitches/loops may loosen, or fabric may contract.",
+            "Modularity allows structural changes; thought deconstruction is irreversible; referred back to split back-pocket example for reconstruction."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "partial",
+              "learning": "Richey Edwards, guitarist and lyricist of Manic Street Preachers; disappearance in 1995, not established death as the original reference."
+            },
+            {
+              "q": 2,
+              "assessment": "correct",
+              "learning": "Retained Vienna youth layering context and relationship to volume."
+            },
+            {
+              "q": 3,
+              "assessment": "partial",
+              "learning": "Rebellion and protest fit; three requested design examples omitted. Oversizing, concealment and patches are examples."
+            },
+            {
+              "q": 4,
+              "assessment": "correct concept",
+              "learning": "Asymmetrical balance describes visual equilibrium without mirror symmetry; revisit specific camo bomber patch and pocket example."
+            },
+            {
+              "q": 5,
+              "assessment": "correct",
+              "learning": "Differential stretch can cause puckering, strain and possible material damage."
+            },
+            {
+              "q": 6,
+              "assessment": "partial",
+              "learning": "Modularity concerns detachable/interchangeable/reconfigurable components; deconstruction challenges conventions and is not defined by irreversibility; reconstruction involves reassembly/reconfiguration."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "recommendedRating": 3,
+        "ratingLabel": "Mit wenig Hilfe geschafft",
+        "ratingScale": "Creative OS website option index, zero-based",
+        "status": "confirmed by learner",
+        "strengths": [
+          "Visual analysis",
+          "Independent conceptual interpretation",
+          "Silhouette and visual weight",
+          "Application of construction concepts"
+        ],
+        "review": [
+          "Richey Edwards and Manic Street Preachers",
+          "Grounding interpretations in visual evidence",
+          "Asymmetrical balance in specific examples",
+          "Modularity vs deconstruction vs reconstruction",
+          "Differential stretch terminology"
+        ],
+        "note": "Seven rounds answered and reviewed; no new objective published until learner confirms.",
+        "confirmedRating": 3,
+        "confirmedAt": "2026-12-27"
+      }
     }
   ]
 }
