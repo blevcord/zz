@@ -49,10 +49,10 @@
     "lastReportedStudy": {
       "title": "Understanding Texture & Surface",
       "type": "theoretical surface design",
-      "status": "round 2 reviewed; round 3 artwork comparison awaiting answers",
+      "status": "round 3 reviewed; final knowledge check awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 17 — Round 3 compare implied texture in Dürer and paint relief in Van Gogh, then transfer to own art; await responses.",
+    "continuationPoint": "Objective 17 — final knowledge check; review responses, finalize existing Obsidian note, recommend assessment and await completion/mode choice.",
     "rounds": [
       {
         "number": 1,
@@ -128,7 +128,7 @@
       {
         "number": 3,
         "title": "Texture in Visual Art — Dürer & Van Gogh",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Vergleiche Dürers Feldhasen und Van Goghs Sonnenblumen. Bei welchem Werk entsteht die dargestellte Textur hauptsächlich durch optische Illusion, und bei welchem ist die aufgetragene Farbe selbst Teil der tatsächlichen Oberflächenstruktur? Begründe anhand der Bilddetails.",
           "Wenn Van Goghs Gemälde als flaches Poster reproduziert wird, welche Aspekte der Textur bleiben erhalten und welche gehen verloren?",
@@ -152,6 +152,43 @@
             "reference": "https://www.nationalgallery.org.uk/paintings/glossary/impasto"
           }
         ],
+        "answers": [
+          "A creates an optical illusion; B uses applied paint.",
+          "Brushstrokes remain visually because the thick original paint and its shadows are visible in the reproduction, not physically retained.",
+          "Use a thick paint layer, genuine distressing, or printed distressing according to the intended effect."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct",
+            "learning": "Dürer depicts fur through fine painted detail; van Gogh's impasto creates actual paint relief in addition to visual texture. Both artworks have a physical substrate."
+          },
+          {
+            "q": 2,
+            "assessment": "strong",
+            "learning": "A flat reproduction retains photographed marks, colors and shadows, but not the original relief or illumination-dependent shadows."
+          },
+          {
+            "q": 3,
+            "assessment": "correct transfer",
+            "learning": "Printed distressing imitates surface effects visually; actual distressing, raised stitches or thick paint physically modify the surface."
+          }
+        ],
+        "additionalLearning": [
+          "Trompe-l'œil: visual illusion of a real or three-dimensional subject.",
+          "Impasto: thickly built-up paint producing a physical relief."
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Final Knowledge Check",
+        "status": "awaiting answers",
+        "questions": [
+          "Erkläre den Unterschied zwischen Visual Texture und Tactile Texture anhand eines eigenen Beispiels.",
+          "Was ist der Unterschied zwischen Additive und Subtractive Surface Design? Nenne je eine Technik.",
+          "Was bedeuten Trompe-l'œil und Impasto?",
+          "Du entwirfst ein vollständig schwarzes Oberteil und möchtest einen Focal Point erzeugen, ohne die Farbe zu verändern. Wie würdest du Texture dafür gezielt einsetzen?"
+        ],
         "answers": [],
         "feedback": null
       }
@@ -174,7 +211,7 @@
     },
     "obsidianNote": {
       "path": "fshin/surface design/Texture and Surface.md",
-      "status": "running note updated with surface techniques and artwork references; local sync not verified"
+      "status": "running note updated with artwork comparison and vocabulary; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -369,6 +406,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed tactile/visual surface manipulation and independent visible-mending idea; introduced additive/subtractive approaches and art comparison."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed Dürer and Van Gogh comparison; distinguished retained visual texture and lost physical relief in reproductions, introduced trompe-l'œil and impasto; final check initiated."
     }
   ],
   "completedObjectives": [
