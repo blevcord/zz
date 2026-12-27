@@ -48,10 +48,10 @@
     "lastReportedStudy": {
       "title": "Understanding Visual Composition",
       "type": "theoretical visual analysis",
-      "status": "in progress; round 1 reviewed, round 2 awaiting answers",
+      "status": "in progress; rounds 1–2 reviewed, round 3 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Round 2 — await comparison of A, B, C. Discuss changes caused only by position and spacing.",
+    "continuationPoint": "Round 3 — compare focal point, visual weight, negative-space distribution, balance and emotional effect of Friedrich's Der Mönch am Meer and Kandinsky's Composition 8.",
     "rounds": [
       {
         "number": 1,
@@ -88,15 +88,60 @@
       {
         "number": 2,
         "title": "Controlled visual comparison — identical shapes",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Welche der drei Kompositionen wirkt am ausgewogensten und welche erzeugt die meiste Spannung? Begründe deine Wahrnehmung.",
           "Wohin wandert dein Blick in A, B und C zuerst, und warum?",
           "Wie unterscheidet sich die Wirkung des Negative Space in den drei Kompositionen, obwohl dieselben Elemente verwendet werden?"
         ],
+        "answers": [
+          "A most balanced; B creates more tension due to irregular arrangement.",
+          "A: dark central circle first then sides despite left-to-right reading tendency; B: circle then lower elements together; C: all elements perceived together.",
+          "C seems to have greatest negative space and a crowded corner; A has open space above/below and feels orderly and calm; B open middle and upper space interrupted by circle."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct",
+            "learning": "Regular arrangement appears balanced and calm; dispersed irregular placement creates visual tension."
+          },
+          {
+            "q": 2,
+            "assessment": "strong",
+            "learning": "Contrast contributes visual weight; proximity can group clustered elements into a single perceptual unit (Gestalt principle of proximity)."
+          },
+          {
+            "q": 3,
+            "assessment": "strong with correction",
+            "learning": "Total negative space area is equal because frames and nonoverlapping shapes have identical dimensions. C has largest continuous negative region; distribution, not just quantity, affects perception."
+          }
+        ],
+        "referenceDescription": "Three original equal 100x96 study fields with identical dark circle, gray square and dark gray triangle. A: all centered horizontally at equal visual intervals, circle centered. B: circle upper-right, square lower-left, triangle lower-middle. C: the three shapes tightly grouped in upper-left, leaving the rest predominantly empty."
+      },
+      {
+        "number": 3,
+        "title": "Artwork comparison — Friedrich and Kandinsky",
+        "status": "awaiting answers",
+        "questions": [
+          "Wo liegt dein Focal Point bei beiden Gemälden und wodurch erhält er sein Visual Weight?",
+          "Wie unterscheiden sich Negative Space und Balance der beiden Werke?",
+          "Welche Emotionen oder Wirkung erzeugen die unterschiedlichen Kompositionen, und woran machst du das konkret fest?"
+        ],
         "answers": [],
         "feedback": null,
-        "referenceDescription": "Three original equal 100x96 study fields with identical dark circle, gray square and dark gray triangle. A: all centered horizontally at equal visual intervals, circle centered. B: circle upper-right, square lower-left, triangle lower-middle. C: the three shapes tightly grouped in upper-left, leaving the rest predominantly empty."
+        "references": [
+          {
+            "artist": "Caspar David Friedrich",
+            "title": "Der Mönch am Meer",
+            "reference": "https://commons.wikimedia.org/wiki/File%3AFriedrich%2C_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg"
+          },
+          {
+            "artist": "Vasily Kandinsky",
+            "title": "Composition 8",
+            "year": 1923,
+            "reference": "https://www.guggenheim.org/artwork/1924"
+          }
+        ]
       }
     ],
     "deferredObjectives": [],
@@ -244,6 +289,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed composition, focal point, visual weight and negative space definitions. Began controlled three-composition analysis."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed controlled composition comparison; introduced proximity and distinction between total and continuous negative space. Began comparative artwork study."
     }
   ],
   "completedObjectives": [
