@@ -45,10 +45,10 @@
     "lastReportedStudy": {
       "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
       "type": "full collection study; theoretical question rounds",
-      "status": "in progress; rounds 1–5 reviewed, round 6 awaiting answers",
+      "status": "in progress; rounds 1–6 reviewed, final knowledge check awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Round 6 — await runway styling and collection cohesion analysis. Next consolidate cultural context, design language, garment construction and transferable vocabulary.",
+    "continuationPoint": "Round 7 — final closed-notes recall and application. Review responses, identify remaining gaps, then ask learner to confirm self-rating and completion before publishing next objective.",
     "rounds": [
       {
         "number": 1,
@@ -248,15 +248,50 @@
       {
         "number": 6,
         "title": "Runway Styling & Collection Cohesion",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Welche gestalterischen Merkmale verbinden die Looks zu einer Collection, selbst wenn ein einzelnes Piece keine Patches hat?",
           "Welche Wirkung haben die Schals, Hoodies und verdeckten Gesichter auf die Präsentation der Models als Gruppe statt als einzelne Individuen?",
           "Wie würde sich die Aussage der Collection verändern, wenn dieselben Kleidungsstücke mit gewöhnlichen slim-fit Hosen und ohne ausgeprägtes Layering gestylt würden?"
         ],
-        "answers": [],
-        "feedback": null,
+        "answers": [
+          "Extreme oversizing and repetition of hoods and face coverings unify the looks.",
+          "Interprets covered faces as collective silence akin to a silent protest, linking the group to rebellion.",
+          "Without strong layering and with slimmer trousers the styling would feel less wild and perhaps more modern."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct",
+            "learning": "Collection cohesion: recurring silhouettes, volumes, and styling devices connect looks beyond shared graphics."
+          },
+          {
+            "q": 2,
+            "assessment": "strong",
+            "learning": "Collective silence or protest is a strong independently developed interpretation of concealment and group identity; distinguish it from documented designer intent."
+          },
+          {
+            "q": 3,
+            "assessment": "partial",
+            "learning": "Conventional is more precise than modern. Slim trousers would create upper/lower volume contrast rather than the original overall bulk; less layering would alter the visual force of the styling."
+          }
+        ],
         "reference": "https://www.vogue.fr/vogue-hommes/article/defile-raf-simons-youtube"
+      },
+      {
+        "number": 7,
+        "title": "Abschliessende Wissensüberprüfung",
+        "status": "awaiting answers",
+        "questions": [
+          "Wer war Richey Edwards, welche Band gehörte zu ihm und warum taucht er in der Collection auf?",
+          "Was beobachtete Raf Simons in Wien, und wie prägte das die Silhouette von AW01?",
+          "Was bedeutet das Thema Riot! Riot! Riot! für dich, und wie wird es durch mindestens drei Gestaltungselemente vermittelt?",
+          "Erkläre Asymmetrical Balance am Beispiel des Camo-Bombers und nenne den Unterschied zu Symmetrie.",
+          "Was kann bei einem wenig dehnbaren Patch auf elastischem Knitwear passieren und warum?",
+          "Erkläre anhand eines eigenen Beispiels den Unterschied zwischen Modularity, Deconstruction und Reconstruction."
+        ],
+        "answers": [],
+        "feedback": null
       }
     ],
     "deferredObjectives": [
@@ -378,6 +413,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed reversible sleeve construction, layering and distinction between modularity, deconstruction and reconstruction. Moving from individual garments to full runway styling."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed collection cohesion, group concealment and volume contrast. Began final closed-notes knowledge check."
     }
   ]
 }
