@@ -34,7 +34,7 @@
     "checkpointMethod": "After each answered round or meaningful practical session, update this file with concise learning-only notes, questions, answers, feedback, review topics and the exact continuation point. Keep next-objective.json unchanged until an objective transition is confirmed. Never create a second active objective; resolve discrepancies with the learner first. This repository is public: omit sensitive, identifying or unrelated personal details. Record the user's practical/theoretical preference after every completed objective; never unilaterally choose a mode for the next one.",
     "askPreferredModeBeforeEveryNextObjective": true,
     "objectiveTransition": "After each objective is completed and assessed, ask the learner whether the next objective should be practical/physical or theoretical. Wait for this choice before publishing the next objective. Respect current energy and available tools. An existing objective may be adapted within the same topic and session count when explicitly requested.",
-    "obsidianNoteMethod": "For every finished objective (after the final review, even while rating confirmation is pending), create or update a polished Markdown knowledge note in the learner's separately connected private Obsidian vault repository. Match existing vault folders, headings and language; include definitions, principles, examples, personal interpretations clearly labelled, sources already used, vocabulary, takeaways and review topics as relevant. For practical objectives document techniques, observations and learning. Record the note's relative vault path in the checkpoint and verify the commit. Do not publish private vault contents or personal details in this public checkpoint. Preserve existing notes and use their current version when editing."
+    "obsidianNoteMethod": "At the start of every objective, create or update an initial Markdown knowledge note in the learner's separately connected private Obsidian vault repository, including subject, initial key concepts and learning focus; never wait until completion to create it. Supplement it progressively as concepts are learned and finish it after the final review (even while rating confirmation is pending). Match existing vault folders, headings and language; include definitions, principles, examples, personal interpretations clearly labelled, sources already used, vocabulary, takeaways and review topics as relevant. For practical objectives document techniques, observations and learning. Record the note's relative vault path in the checkpoint and verify each commit. Do not publish private vault contents or personal details in this public checkpoint. Preserve existing notes and use their current version when editing."
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
@@ -49,10 +49,10 @@
     "lastReportedStudy": {
       "title": "Understanding Grainline & Bias",
       "type": "theoretical pattern making",
-      "status": "round 1 reviewed; round 2 awaiting answers",
+      "status": "round 2 reviewed; consolidation questions awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 16 — bias clarified with schematic before round 2; await learner understanding or responses to existing round 2 questions.",
+    "continuationPoint": "Objective 16 — short consolidation round 3 about bias mechanism and design intention; await answers, then proceed only when understood.",
     "rounds": [
       {
         "number": 1,
@@ -96,20 +96,55 @@
       {
         "number": 2,
         "title": "Grainline — Zuschnittrichtung und Formverhalten",
-        "status": "awaiting answers",
+        "status": "answered and reviewed; consolidation needed",
         "questions": [
           "Stell dir ein Hosenbein vor, dessen Grainline-Pfeil normalerweise parallel zur Webkante ausgerichtet wird. Was könnte passieren, wenn du das Schnittmuster stattdessen um 45° drehst?",
           "Ein gewebter Stoff ohne Elastan lässt sich diagonal dennoch leichter verformen als längs. Wie erklärst du dir das anhand der Kett- und Schussfäden?",
           "Du möchtest zwei identische Vorderteile eines Oberteils zuschneiden. Eines liegt im geraden Fadenlauf, das andere diagonal. Warum könnte das fertige Oberteil ungleichmässig fallen?"
         ],
-        "answers": [],
-        "feedback": null,
+        "answers": [
+          "Suspected the trouser leg could become narrower/constrict.",
+          "Could not formulate an explanation yet.",
+          "Suspected the differing straight/diagonal orientation was relevant but requested another explanation."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "partial insight",
+            "learning": "A bias-cut piece may lengthen and narrow when pulled or hung; the actual deformation depends on the fabric and garment. It is not guaranteed to shrink."
+          },
+          {
+            "q": 2,
+            "assessment": "not yet understood",
+            "learning": "Woven yarns can change their crossing angle under diagonal tension. Like pulling a square net at opposite corners, the structure can lengthen and narrow without significant elongation of the yarns themselves."
+          },
+          {
+            "q": 3,
+            "assessment": "partial",
+            "learning": "Differently oriented pieces may deform and drape differently, producing asymmetry or an uneven hem even when cut to identical dimensions."
+          }
+        ],
         "clarifications": [
           {
             "topic": "Bias / true bias / bias cut",
             "learning": "Learner requested explanation before answering round 2. True bias is the direction at 45 degrees to warp and weft in woven fabric. Diagonal pulling permits yarns to rotate relative to each other (square-to-rhombus shear), so many woven fabrics give more along bias without elastic fibres; a bias cut deliberately uses that direction and can affect drape, conformity and stability."
+          },
+          {
+            "topic": "Bias applied to trouser legs and paired panels",
+            "learning": "Used simplified side-by-side garment example and net-corner analogy. Next check should isolate the structural mechanism before further applications."
           }
         ]
+      },
+      {
+        "number": 3,
+        "title": "Bias — kurze Verständnisrunde",
+        "status": "awaiting answers",
+        "questions": [
+          "Ein Quadrat aus gewebtem Stoff wird an zwei diagonal gegenüberliegenden Ecken auseinandergezogen: Verlängern sich hauptsächlich die einzelnen Fäden, oder ändert sich der Winkel zwischen ihnen?",
+          "Welcher Zuschnitt wäre bei einer gewünschten fliessenden, körpernahen Silhouette tendenziell sinnvoller: Straight Grain oder Bias? Warum?"
+        ],
+        "answers": [],
+        "feedback": null
       }
     ],
     "deferredObjectives": [],
@@ -127,6 +162,10 @@
         "Beantworte einen abschliessenden Knowledge Check. Dokumentiere Erkenntnisse in progress.json und einer Obsidian-Wissensnotiz. Kein Stoff, Werkzeug oder eigener Zuschnitt erforderlich."
       ],
       "rationale": "Erster grundlegender Einstieg in Pattern Making auf Basis der bisherigen Textil-, Garment-Anatomy- und Nahtstudien. Fadenlauf verbindet Stoffstruktur mit späterem Zuschnitt, Nähen und Silhouette; eignet sich als rein theoretisches Objective vor weiterer Maschinenpraxis."
+    },
+    "obsidianNote": {
+      "path": "fshin/pattern making/Grainline and Bias.md",
+      "status": "initial knowledge note created in connected private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -289,6 +328,10 @@
     {
       "date": "2026-12-27",
       "event": "Clarified true bias, yarn shear and bias cutting before round 2 at learner request."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed early application answers, clarified bias with garment and net analogies, began consolidation. Learner requests Obsidian note from the start of every objective; standing workflow updated and initial note created."
     }
   ],
   "completedObjectives": [
