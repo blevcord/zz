@@ -49,20 +49,58 @@
     "lastReportedStudy": {
       "title": "Understanding Grainline & Bias",
       "type": "theoretical pattern making",
-      "status": "round 1 awaiting answers",
+      "status": "round 1 reviewed; round 2 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 16 — Round 1 prior knowledge about woven fabric directions, selvage, grainline and bias; await learner's answers, then review and introduce terminology.",
+    "continuationPoint": "Objective 16 — round 2, apply grainline and bias to woven pattern cutting; await learner answers.",
     "rounds": [
       {
         "number": 1,
         "title": "Vorwissen — Grainline & Bias",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Was ist der Unterschied zwischen Warp und Weft bei einem gewebten Stoff?",
           "Was ist die Selvedge eines Stoffes und woran könntest du sie erkennen?",
           "Wenn du denselben gewebten Stoff längs, quer und diagonal auseinanderziehst, erwartest du in allen drei Richtungen dieselbe Dehnung? Warum oder warum nicht?",
           "Was glaubst du bedeutet ein Grainline-Pfeil auf einem Schnittmuster, und warum könnte es wichtig sein, ihn beim Zuschnitt zu beachten?"
+        ],
+        "answers": [
+          "Remembers horizontal and vertical directions but cannot recall which term corresponds to which.",
+          "Selvedge is the woven edge; cannot recall how to identify it.",
+          "Does not expect equal stretch in all directions; attributed this to differing orientation of loops depending on the fabric.",
+          "Grainline arrow should be followed when sewing and cutting; speculated it concerns leaving enough space."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "partial",
+            "learning": "Warp runs lengthwise parallel to the selvage; weft runs across the width perpendicular to it. Horizontal and vertical depend on orientation."
+          },
+          {
+            "q": 2,
+            "assessment": "partial",
+            "learning": "Selvedge is the finished woven edge on both lengthwise sides of fabric, commonly tighter woven to resist fraying."
+          },
+          {
+            "q": 3,
+            "assessment": "partial",
+            "learning": "Woven fabrics consist of interlaced yarns rather than knitted loops. Bias (approximately 45 degrees to warp and weft) often permits greater give as the yarns rotate/shear relative to one another; actual stretch varies with construction and fibres."
+          },
+          {
+            "q": 4,
+            "assessment": "partial",
+            "learning": "Grainline arrow specifies the intended orientation of a pattern piece relative to the fabric grain. Commonly parallel to selvage for straight-grain pieces; a design can specify other directions. Orientation affects drape, deformation and shape stability, not mainly cutting space."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Grainline — Zuschnittrichtung und Formverhalten",
+        "status": "awaiting answers",
+        "questions": [
+          "Stell dir ein Hosenbein vor, dessen Grainline-Pfeil normalerweise parallel zur Webkante ausgerichtet wird. Was könnte passieren, wenn du das Schnittmuster stattdessen um 45° drehst?",
+          "Ein gewebter Stoff ohne Elastan lässt sich diagonal dennoch leichter verformen als längs. Wie erklärst du dir das anhand der Kett- und Schussfäden?",
+          "Du möchtest zwei identische Vorderteile eines Oberteils zuschneiden. Eines liegt im geraden Fadenlauf, das andere diagonal. Warum könnte das fertige Oberteil ungleichmässig fallen?"
         ],
         "answers": [],
         "feedback": null
@@ -237,6 +275,10 @@
     {
       "date": "2026-12-27",
       "event": "Learner confirmed Objective 15 as Selbstständig geschafft (rating 4), chose theory; archived composition study and private Obsidian note reference, published Objective 16 on grainline and bias, round 1 initiated."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed grainline prior knowledge, clarified warp/weft, selvedge, woven yarns vs knitted loops and bias; began application round."
     }
   ],
   "completedObjectives": [
