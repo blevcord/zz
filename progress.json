@@ -38,7 +38,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "awaiting_completion_confirmation",
     "configuredObjective": {
       "id": "surface-design-017-texture-surface",
       "title": "Understanding Texture & Surface",
@@ -49,10 +49,10 @@
     "lastReportedStudy": {
       "title": "Understanding Texture & Surface",
       "type": "theoretical surface design",
-      "status": "round 3 reviewed; final knowledge check awaiting answers",
+      "status": "all four question rounds reviewed; awaiting completion and mode choice",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 17 — final knowledge check; review responses, finalize existing Obsidian note, recommend assessment and await completion/mode choice.",
+    "continuationPoint": "Await learner confirmation of Objective 17 and preference for next practical/theoretical objective before publishing.",
     "rounds": [
       {
         "number": 1,
@@ -182,15 +182,41 @@
       {
         "number": 4,
         "title": "Final Knowledge Check",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Erkläre den Unterschied zwischen Visual Texture und Tactile Texture anhand eines eigenen Beispiels.",
           "Was ist der Unterschied zwischen Additive und Subtractive Surface Design? Nenne je eine Technik.",
           "Was bedeuten Trompe-l'œil und Impasto?",
           "Du entwirfst ein vollständig schwarzes Oberteil und möchtest einen Focal Point erzeugen, ohne die Farbe zu verändern. Wie würdest du Texture dafür gezielt einsetzen?"
         ],
-        "answers": [],
-        "feedback": null
+        "answers": [
+          "Actual versus printed distressing; an actual tear has physical tactile qualities, while the printed tear is a visual illusion.",
+          "Additive adds material, e.g. embroidery, patches and print; subtractive removes material, e.g. distressing or deconstruction.",
+          "Trompe-l'œil is an illusion making something seem three-dimensional; impasto is thickly applied paint.",
+          "Would cluster several small distressed areas at one point or use embroidered detailing such as a stitched hoodie logo."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct",
+            "learning": "The hole represented by a print is visual, while a physical tear changes surface structure. Note that the ink layer itself may have tactile qualities."
+          },
+          {
+            "q": 2,
+            "assessment": "correct with vocabulary clarification",
+            "learning": "Additive/subtractive distinction correct; conventional print adds ink. Deconstruction need not remove material and can involve rearrangement. Correct English term: subtractive."
+          },
+          {
+            "q": 3,
+            "assessment": "correct",
+            "learning": "Trompe-l'œil imitates a real or spatial object; impasto builds up a physical paint relief."
+          },
+          {
+            "q": 4,
+            "assessment": "strong independent application",
+            "learning": "Concentrated small distressed areas or raised embroidery create localized texture contrast and visual weight; proximity groups individual details into a focal area. Connects previous composition learning."
+          }
+        ]
       }
     ],
     "deferredObjectives": [],
@@ -211,7 +237,23 @@
     },
     "obsidianNote": {
       "path": "fshin/surface design/Texture and Surface.md",
-      "status": "running note updated with artwork comparison and vocabulary; local sync not verified"
+      "status": "finalized knowledge note committed to private vault; local sync not verified"
+    },
+    "assessment": {
+      "recommendedRating": 4,
+      "ratingLabel": "Selbstständig geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "recommendation only; learner has not confirmed rating or completion",
+      "strengths": [
+        "Distinguished implied and physical texture, including flat reproduction of real relief",
+        "Independently applied additive and subtractive methods through visible mending",
+        "Connected localized texture contrast and proximity to focal points in monochrome garments",
+        "Recalled trompe-l'œil and impasto"
+      ],
+      "review": [
+        "Terminology: subtractive versus subjective; deconstruction not necessarily subtractive",
+        "Actual handfeel versus visible surface characteristics; later practical surface studies"
+      ]
     }
   },
   "recoveredProgress": [
@@ -410,6 +452,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed Dürer and Van Gogh comparison; distinguished retained visual texture and lost physical relief in reproductions, introduced trompe-l'œil and impasto; final check initiated."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed final surface design knowledge check; strong independent application of composition and surface techniques. Recommended Selbstständig geschafft; finalized existing Obsidian note; awaiting completion and mode preference."
     }
   ],
   "completedObjectives": [
