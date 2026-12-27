@@ -1,15 +1,15 @@
 {
-  "id": "visual-art-015-composition-theory",
-  "expectedSessions": 14,
-  "skill": "Visual Art",
-  "title": "Understanding Visual Composition",
+  "id": "pattern-making-016-grainline-bias",
+  "expectedSessions": 15,
+  "skill": "Pattern Making",
+  "title": "Understanding Grainline & Bias",
   "practical": false,
   "steps": [
-    "Beginne mit einer kurzen Vorwissensrunde zu Composition, Focal Point, Visual Weight und Negative Space.",
-    "Vergleiche drei von der KI bereitgestellte Bildkompositionen mit identischen Formen, aber unterschiedlicher Anordnung.",
-    "Analysiere Balance, Asymmetrie, Blickführung und Negativraum anhand von Bildreferenzen, ohne selbst zeichnen zu müssen.",
-    "Übertrage die Prinzipien auf zwei ausgewählte Kunstwerke und begründe deine Interpretationen.",
-    "Beantworte eine abschliessende Wissensrunde und dokumentiere Erkenntnisse in progress.json; kein physisches Material oder eigenes Artwork erforderlich."
+    "Beantworte eine Vorwissensrunde zu Warp, Weft, Selvedge, Grainline und Bias bei gewebten Stoffen.",
+    "Lerne anhand schematischer Stoff- und Schnittmusterbeispiele den Unterschied zwischen Längsfadenlauf, Querfadenlauf und Bias kennen.",
+    "Analysiere theoretisch, wie Zuschnittrichtung die Dehnung, den Fall, die Formstabilität und den Stoffverbrauch beeinflussen kann; unterscheide gewebte Stoffe von Knitwear.",
+    "Wende die Begriffe in ausgewählten Schnittmuster-Szenarien (Hosenbein, Oberteil, schräg geschnittenes Kleidungsstück) an und begründe deine Entscheidungen.",
+    "Beantworte einen abschliessenden Knowledge Check. Dokumentiere Erkenntnisse in progress.json und einer Obsidian-Wissensnotiz. Kein Stoff, Werkzeug oder eigener Zuschnitt erforderlich."
   ],
-  "rationale": "Auf Wunsch vollständig theoretische Variante desselben Visual-Art-Objectives. Baut auf Visual Weight und Asymmetrical Balance aus der Raf-Simons-Studie auf; praktische Anwendung kann später folgen."
+  "rationale": "Erster grundlegender Einstieg in Pattern Making auf Basis der bisherigen Textil-, Garment-Anatomy- und Nahtstudien. Fadenlauf verbindet Stoffstruktur mit späterem Zuschnitt, Nähen und Silhouette; eignet sich als rein theoretisches Objective vor weiterer Maschinenpraxis."
 }
