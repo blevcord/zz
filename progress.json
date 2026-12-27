@@ -48,22 +48,55 @@
     "lastReportedStudy": {
       "title": "Understanding Visual Composition",
       "type": "theoretical visual analysis",
-      "status": "ready; prior-knowledge round awaits answers",
+      "status": "in progress; round 1 reviewed, round 2 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Round 1 — prior knowledge: ask the learner about visual composition, focal point vs visual weight, negative space; then present three reference compositions for visual analysis.",
+    "continuationPoint": "Round 2 — await comparison of A, B, C. Discuss changes caused only by position and spacing.",
     "rounds": [
       {
         "number": 1,
         "title": "Vorwissen — Visual Composition",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Was bedeutet für dich Komposition in einem Kunstwerk?",
           "Was ist der Unterschied zwischen Focal Point und Visual Weight?",
           "Was verstehst du unter Negative Space und welche Wirkung kann er haben?"
         ],
+        "answers": [
+          "Composition is how visual elements are arranged in an artwork.",
+          "Focal point attracts attention; visual weight describes perceived heaviness.",
+          "Negative space is empty space and may express emptiness."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct",
+            "learning": "Composition is arrangement and relationships among visual elements."
+          },
+          {
+            "q": 2,
+            "assessment": "correct",
+            "learning": "Focal point is principal attention area; visual weight is perceived emphasis influenced by scale, contrast, color and placement."
+          },
+          {
+            "q": 3,
+            "assessment": "correct with extension",
+            "learning": "Negative space is the space around and between elements; it can create isolation, breathing room, calm, tension or balance, not only emptiness."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Controlled visual comparison — identical shapes",
+        "status": "awaiting answers",
+        "questions": [
+          "Welche der drei Kompositionen wirkt am ausgewogensten und welche erzeugt die meiste Spannung? Begründe deine Wahrnehmung.",
+          "Wohin wandert dein Blick in A, B und C zuerst, und warum?",
+          "Wie unterscheidet sich die Wirkung des Negative Space in den drei Kompositionen, obwohl dieselben Elemente verwendet werden?"
+        ],
         "answers": [],
-        "feedback": null
+        "feedback": null,
+        "referenceDescription": "Three original equal 100x96 study fields with identical dark circle, gray square and dark gray triangle. A: all centered horizontally at equal visual intervals, circle centered. B: circle upper-right, square lower-left, triangle lower-middle. C: the three shapes tightly grouped in upper-left, leaving the rest predominantly empty."
       }
     ],
     "deferredObjectives": [],
@@ -207,6 +240,10 @@
     {
       "date": "2026-12-27",
       "event": "Learner requested theoretical rather than physical mode; converted Objective 15 to same-topic theoretical composition analysis and saved rule to always ask for mode before publishing the next objective."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed composition, focal point, visual weight and negative space definitions. Began controlled three-composition analysis."
     }
   ],
   "completedObjectives": [
