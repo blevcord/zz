@@ -1,15 +1,15 @@
 {
-  "id": "pattern-making-016-grainline-bias",
-  "expectedSessions": 15,
-  "skill": "Pattern Making",
-  "title": "Understanding Grainline & Bias",
+  "id": "surface-design-017-texture-surface",
+  "expectedSessions": 16,
+  "skill": "Surface Design",
+  "title": "Understanding Texture & Surface",
   "practical": false,
   "steps": [
-    "Beantworte eine Vorwissensrunde zu Warp, Weft, Selvedge, Grainline und Bias bei gewebten Stoffen.",
-    "Lerne anhand schematischer Stoff- und Schnittmusterbeispiele den Unterschied zwischen Längsfadenlauf, Querfadenlauf und Bias kennen.",
-    "Analysiere theoretisch, wie Zuschnittrichtung die Dehnung, den Fall, die Formstabilität und den Stoffverbrauch beeinflussen kann; unterscheide gewebte Stoffe von Knitwear.",
-    "Wende die Begriffe in ausgewählten Schnittmuster-Szenarien (Hosenbein, Oberteil, schräg geschnittenes Kleidungsstück) an und begründe deine Entscheidungen.",
-    "Beantworte einen abschliessenden Knowledge Check. Dokumentiere Erkenntnisse in progress.json und einer Obsidian-Wissensnotiz. Kein Stoff, Werkzeug oder eigener Zuschnitt erforderlich."
+    "Beantworte eine kurze Vorwissensrunde zu Texture, Pattern, Oberflächenwirkung und Textural Contrast.",
+    "Vergleiche visuelle und haptische Textur, Lichtreflexion und Oberflächenstrukturen an bereitgestellten Material- und Kunstreferenzen.",
+    "Analysiere, wie Materialwahl, Oberflächenbearbeitung und Texturkontrast Visual Weight, Tiefe und Design Language verändern können.",
+    "Übertrage die Erkenntnisse auf Fashion und Visual Art; unterscheide sichtbare Eigenschaften von vermuteter Haptik und subjektiver Interpretation.",
+    "Schliesse das Objective mit einer kurzen Wissensrunde ab und ergänze die laufende Obsidian-Notiz. Kein Material und keine physische Arbeit erforderlich."
   ],
-  "rationale": "Erster grundlegender Einstieg in Pattern Making auf Basis der bisherigen Textil-, Garment-Anatomy- und Nahtstudien. Fadenlauf verbindet Stoffstruktur mit späterem Zuschnitt, Nähen und Silhouette; eignet sich als rein theoretisches Objective vor weiterer Maschinenpraxis."
+  "rationale": "Visueller Wechsel nach der konstruktiven Fadenlaufstudie. Vertieft bereits behandelten Textural Contrast und verbindet Patchwork, Materialwahrnehmung und Kompositionsgrundlagen mit Surface Design."
 }
