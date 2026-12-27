@@ -38,239 +38,55 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "awaiting_completion_confirmation",
+    "status": "active",
     "configuredObjective": {
-      "id": "pattern-making-016-grainline-bias",
-      "title": "Understanding Grainline & Bias",
-      "skill": "Pattern Making",
-      "status": "published theoretical objective in next-objective.json; local website may require normal sync or manual import if session count differs",
-      "expectedSessions": 15
+      "id": "surface-design-017-texture-surface",
+      "title": "Understanding Texture & Surface",
+      "skill": "Surface Design",
+      "status": "published theoretical objective in next-objective.json; local website session state not verified",
+      "expectedSessions": 16
     },
     "lastReportedStudy": {
-      "title": "Understanding Grainline & Bias",
-      "type": "theoretical pattern making",
-      "status": "all five question rounds reviewed; awaiting completion and next mode choice",
+      "title": "Understanding Texture & Surface",
+      "type": "theoretical surface design",
+      "status": "round 1 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Await learner confirmation of Objective 16 assessment and preferred practical/theoretical mode for next objective before publishing.",
+    "continuationPoint": "Objective 17 — Round 1 prior knowledge about texture, pattern, material perception, visual weight and textural contrast; await answers then review.",
     "rounds": [
       {
         "number": 1,
-        "title": "Vorwissen — Grainline & Bias",
-        "status": "answered and reviewed",
+        "title": "Vorwissen — Texture & Surface",
+        "status": "awaiting answers",
         "questions": [
-          "Was ist der Unterschied zwischen Warp und Weft bei einem gewebten Stoff?",
-          "Was ist die Selvedge eines Stoffes und woran könntest du sie erkennen?",
-          "Wenn du denselben gewebten Stoff längs, quer und diagonal auseinanderziehst, erwartest du in allen drei Richtungen dieselbe Dehnung? Warum oder warum nicht?",
-          "Was glaubst du bedeutet ein Grainline-Pfeil auf einem Schnittmuster, und warum könnte es wichtig sein, ihn beim Zuschnitt zu beachten?"
+          "Was verstehst du unter Texture und inwiefern unterscheidet sie sich von einem Pattern?",
+          "Stell dir zwei komplett schwarze Oberteile vor: eines aus grobem Strick, eines aus glattem, glänzendem Stoff. Wie könnten sie unterschiedlich wirken, obwohl ihre Farbe gleich ist?",
+          "Was bedeutet Textural Contrast und wie könntest du ihn bei einem eigenen Outfit oder Piece einsetzen?",
+          "Kannst du auf einem Foto immer zuverlässig erkennen, wie sich der Stoff anfühlt? Warum oder warum nicht?"
         ],
-        "answers": [
-          "Remembers horizontal and vertical directions but cannot recall which term corresponds to which.",
-          "Selvedge is the woven edge; cannot recall how to identify it.",
-          "Does not expect equal stretch in all directions; attributed this to differing orientation of loops depending on the fabric.",
-          "Grainline arrow should be followed when sewing and cutting; speculated it concerns leaving enough space."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "partial",
-            "learning": "Warp runs lengthwise parallel to the selvage; weft runs across the width perpendicular to it. Horizontal and vertical depend on orientation."
-          },
-          {
-            "q": 2,
-            "assessment": "partial",
-            "learning": "Selvedge is the finished woven edge on both lengthwise sides of fabric, commonly tighter woven to resist fraying."
-          },
-          {
-            "q": 3,
-            "assessment": "partial",
-            "learning": "Woven fabrics consist of interlaced yarns rather than knitted loops. Bias (approximately 45 degrees to warp and weft) often permits greater give as the yarns rotate/shear relative to one another; actual stretch varies with construction and fibres."
-          },
-          {
-            "q": 4,
-            "assessment": "partial",
-            "learning": "Grainline arrow specifies the intended orientation of a pattern piece relative to the fabric grain. Commonly parallel to selvage for straight-grain pieces; a design can specify other directions. Orientation affects drape, deformation and shape stability, not mainly cutting space."
-          }
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Grainline — Zuschnittrichtung und Formverhalten",
-        "status": "answered and reviewed; consolidation needed",
-        "questions": [
-          "Stell dir ein Hosenbein vor, dessen Grainline-Pfeil normalerweise parallel zur Webkante ausgerichtet wird. Was könnte passieren, wenn du das Schnittmuster stattdessen um 45° drehst?",
-          "Ein gewebter Stoff ohne Elastan lässt sich diagonal dennoch leichter verformen als längs. Wie erklärst du dir das anhand der Kett- und Schussfäden?",
-          "Du möchtest zwei identische Vorderteile eines Oberteils zuschneiden. Eines liegt im geraden Fadenlauf, das andere diagonal. Warum könnte das fertige Oberteil ungleichmässig fallen?"
-        ],
-        "answers": [
-          "Suspected the trouser leg could become narrower/constrict.",
-          "Could not formulate an explanation yet.",
-          "Suspected the differing straight/diagonal orientation was relevant but requested another explanation."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "partial insight",
-            "learning": "A bias-cut piece may lengthen and narrow when pulled or hung; the actual deformation depends on the fabric and garment. It is not guaranteed to shrink."
-          },
-          {
-            "q": 2,
-            "assessment": "not yet understood",
-            "learning": "Woven yarns can change their crossing angle under diagonal tension. Like pulling a square net at opposite corners, the structure can lengthen and narrow without significant elongation of the yarns themselves."
-          },
-          {
-            "q": 3,
-            "assessment": "partial",
-            "learning": "Differently oriented pieces may deform and drape differently, producing asymmetry or an uneven hem even when cut to identical dimensions."
-          }
-        ],
-        "clarifications": [
-          {
-            "topic": "Bias / true bias / bias cut",
-            "learning": "Learner requested explanation before answering round 2. True bias is the direction at 45 degrees to warp and weft in woven fabric. Diagonal pulling permits yarns to rotate relative to each other (square-to-rhombus shear), so many woven fabrics give more along bias without elastic fibres; a bias cut deliberately uses that direction and can affect drape, conformity and stability."
-          },
-          {
-            "topic": "Bias applied to trouser legs and paired panels",
-            "learning": "Used simplified side-by-side garment example and net-corner analogy. Next check should isolate the structural mechanism before further applications."
-          }
-        ]
-      },
-      {
-        "number": 3,
-        "title": "Bias — kurze Verständnisrunde",
-        "status": "answered and reviewed",
-        "questions": [
-          "Ein Quadrat aus gewebtem Stoff wird an zwei diagonal gegenüberliegenden Ecken auseinandergezogen: Verlängern sich hauptsächlich die einzelnen Fäden, oder ändert sich der Winkel zwischen ihnen?",
-          "Welcher Zuschnitt wäre bei einer gewünschten fliessenden, körpernahen Silhouette tendenziell sinnvoller: Straight Grain oder Bias? Warum?"
-        ],
-        "answers": [
-          "The angle between the yarns changes.",
-          "Bias because it is more stretchable; straight grain would probably be less comfortable."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "correct",
-            "learning": "Shear changes the angle between warp and weft. The yarns do not have to elongate significantly."
-          },
-          {
-            "q": 2,
-            "assessment": "correct with nuance",
-            "learning": "Bias can allow fluidity and body conformity. Straight grain is not inherently uncomfortable; material, garment ease and design determine comfort."
-          }
-        ]
-      },
-      {
-        "number": 4,
-        "title": "Anwendung — Fadenlauf und Schnittmuster",
-        "status": "answered and reviewed",
-        "questions": [
-          "Bei einem Schnittmuster für ein Hosenbein ist das obere Ende des Grainline-Pfeils 12 cm von der Webkante entfernt, das untere 15 cm. Was musst du vor dem Zuschneiden ändern?",
-          "Du willst eine Jacke mit möglichst stabiler, klarer Silhouette aus einem gewebten Stoff nähen. Würdest du eher Straight Grain oder Bias wählen und warum?",
-          "Was könnte passieren, wenn du einen Patch aus gewebtem Stoff diagonal zuschneidest und ihn auf eine Jeans nähst, deren Stoff im geraden Fadenlauf liegt?"
-        ],
-        "answers": [
-          "Align both ends so the arrow is parallel to the selvage; equal distance.",
-          "Straight grain to retain the shape.",
-          "The patch may stretch as the jeans stretch."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "correct principle",
-            "learning": "Both ends must have equal distance, e.g. 12 cm or 15 cm; adjust the differing end."
-          },
-          {
-            "q": 2,
-            "assessment": "correct",
-            "learning": "Straight grain often supports a stable, structured silhouette in woven fabrics; material and construction matter too."
-          },
-          {
-            "q": 3,
-            "assessment": "partial",
-            "learning": "The patch and base fabric may deform differently; stitching limits independent movement, potentially causing puckering, distortion or seam strain. Relates to differential stretch in the AW01 knitwear study."
-          }
-        ],
-        "additionalLearning": [
-          "Woven fabric uses warp and weft; knitwear uses loops organized as wales and courses.",
-          "Diagonal pattern placement can require more fabric depending on fabric width and layout."
-        ]
-      },
-      {
-        "number": 5,
-        "title": "Final Knowledge Check",
-        "status": "answered and reviewed",
-        "questions": [
-          "Erkläre Warp, Weft und Selvedge und wie sie zueinander verlaufen.",
-          "Was ist ein True Bias und warum kann ein gewebter Stoff auf dieser Richtung nachgeben, obwohl er kein Elastan enthält?",
-          "Was ist die Funktion des Grainline-Pfeils auf einem Schnittmuster?",
-          "Warum kann ein Kleidungsstück aus demselben Stoff je nach Zuschnittrichtung anders aussehen und fallen? Nenne ein konkretes Beispiel."
-        ],
-        "answers": [
-          "Warp runs lengthwise along the selvage, weft crosswise; selvage is the woven edge formed during weaving. Blended the German terms for warp and weft.",
-          "Yarn angles change; thought true bias was a cutting method.",
-          "Used to measure distance to selvage and indicate cutting orientation/grainline.",
-          "Could not recall or formulate an example during final check."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "correct with terminology correction",
-            "learning": "Warp = Kettfäden; weft = Schussfäden; directions and selvage correctly recalled."
-          },
-          {
-            "q": 2,
-            "assessment": "partial",
-            "learning": "Shear mechanism correctly retained. True bias is the direction at 45 degrees to warp and weft; bias cut is the cutting method."
-          },
-          {
-            "q": 3,
-            "assessment": "correct",
-            "learning": "Grainline arrow specifies orientation; equal distances to selvage are a method for checking straight lengthwise grain."
-          },
-          {
-            "q": 4,
-            "assessment": "unanswered in final check",
-            "learning": "Earlier correctly chose straight grain for a structured jacket; needs independent transfer example and retention."
-          }
-        ]
+        "answers": [],
+        "feedback": null
       }
     ],
     "deferredObjectives": [],
     "objective": {
-      "id": "pattern-making-016-grainline-bias",
-      "expectedSessions": 15,
-      "skill": "Pattern Making",
-      "title": "Understanding Grainline & Bias",
+      "id": "surface-design-017-texture-surface",
+      "expectedSessions": 16,
+      "skill": "Surface Design",
+      "title": "Understanding Texture & Surface",
       "practical": false,
       "steps": [
-        "Beantworte eine Vorwissensrunde zu Warp, Weft, Selvedge, Grainline und Bias bei gewebten Stoffen.",
-        "Lerne anhand schematischer Stoff- und Schnittmusterbeispiele den Unterschied zwischen Längsfadenlauf, Querfadenlauf und Bias kennen.",
-        "Analysiere theoretisch, wie Zuschnittrichtung die Dehnung, den Fall, die Formstabilität und den Stoffverbrauch beeinflussen kann; unterscheide gewebte Stoffe von Knitwear.",
-        "Wende die Begriffe in ausgewählten Schnittmuster-Szenarien (Hosenbein, Oberteil, schräg geschnittenes Kleidungsstück) an und begründe deine Entscheidungen.",
-        "Beantworte einen abschliessenden Knowledge Check. Dokumentiere Erkenntnisse in progress.json und einer Obsidian-Wissensnotiz. Kein Stoff, Werkzeug oder eigener Zuschnitt erforderlich."
+        "Beantworte eine kurze Vorwissensrunde zu Texture, Pattern, Oberflächenwirkung und Textural Contrast.",
+        "Vergleiche visuelle und haptische Textur, Lichtreflexion und Oberflächenstrukturen an bereitgestellten Material- und Kunstreferenzen.",
+        "Analysiere, wie Materialwahl, Oberflächenbearbeitung und Texturkontrast Visual Weight, Tiefe und Design Language verändern können.",
+        "Übertrage die Erkenntnisse auf Fashion und Visual Art; unterscheide sichtbare Eigenschaften von vermuteter Haptik und subjektiver Interpretation.",
+        "Schliesse das Objective mit einer kurzen Wissensrunde ab und ergänze die laufende Obsidian-Notiz. Kein Material und keine physische Arbeit erforderlich."
       ],
-      "rationale": "Erster grundlegender Einstieg in Pattern Making auf Basis der bisherigen Textil-, Garment-Anatomy- und Nahtstudien. Fadenlauf verbindet Stoffstruktur mit späterem Zuschnitt, Nähen und Silhouette; eignet sich als rein theoretisches Objective vor weiterer Maschinenpraxis."
+      "rationale": "Visueller Wechsel nach der konstruktiven Fadenlaufstudie. Vertieft bereits behandelten Textural Contrast und verbindet Patchwork, Materialwahrnehmung und Kompositionsgrundlagen mit Surface Design."
     },
     "obsidianNote": {
-      "path": "fshin/pattern making/Grainline and Bias.md",
-      "status": "finalized knowledge note committed to private vault; local sync not verified"
-    },
-    "assessment": {
-      "recommendedRating": 2,
-      "ratingLabel": "Mit viel Hilfe geschafft",
-      "ratingScale": "Creative OS website option index, zero-based",
-      "status": "recommendation only; learner has not confirmed rating or completion",
-      "strengths": [
-        "Improved recall of warp, weft, and selvage",
-        "Understood shear mechanism and parallel grainline alignment after stepwise explanations",
-        "Applied straight grain to a structured silhouette"
-      ],
-      "review": [
-        "True bias (45-degree direction) versus bias cut (cutting method)",
-        "Independent example of grain direction and garment behaviour",
-        "Repeat textile directions and compare actual fabric samples when practical"
-      ]
+      "path": "fshin/surface design/Texture and Surface.md",
+      "status": "initial knowledge note created in connected private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -347,6 +163,10 @@
     {
       "topic": "Gestalt principle of proximity; total versus continuous negative space and practical visual composition transfer",
       "priority": "review later"
+    },
+    {
+      "topic": "Grainline: warp, weft, selvedge; true bias vs bias cut; shear and practical cutting comparison",
+      "priority": "review soon in a later session"
     }
   ],
   "limitations": [
@@ -449,6 +269,10 @@
     {
       "date": "2026-12-27",
       "event": "Final grainline knowledge check reviewed; demonstrated improved core understanding with substantial guidance. Recommended Mit viel Hilfe geschafft; finalized ongoing Obsidian note; await rating confirmation and next mode preference."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Learner confirmed Objective 16 with Mit viel Hilfe geschafft (2) and chose theory; archived study and note, queued grainline review, created initial Objective 17 Obsidian note and published texture and surface theory."
     }
   ],
   "completedObjectives": [
@@ -970,6 +794,233 @@
       "obsidianNote": {
         "path": "fshin/visual art/Visual Composition.md",
         "status": "created in connected private vault repository; commit verified, local sync not verified"
+      },
+      "nextPreferredMode": "theoretical"
+    },
+    {
+      "objective": {
+        "id": "pattern-making-016-grainline-bias",
+        "expectedSessions": 15,
+        "skill": "Pattern Making",
+        "title": "Understanding Grainline & Bias",
+        "practical": false,
+        "steps": [
+          "Beantworte eine Vorwissensrunde zu Warp, Weft, Selvedge, Grainline und Bias bei gewebten Stoffen.",
+          "Lerne anhand schematischer Stoff- und Schnittmusterbeispiele den Unterschied zwischen Längsfadenlauf, Querfadenlauf und Bias kennen.",
+          "Analysiere theoretisch, wie Zuschnittrichtung die Dehnung, den Fall, die Formstabilität und den Stoffverbrauch beeinflussen kann; unterscheide gewebte Stoffe von Knitwear.",
+          "Wende die Begriffe in ausgewählten Schnittmuster-Szenarien (Hosenbein, Oberteil, schräg geschnittenes Kleidungsstück) an und begründe deine Entscheidungen.",
+          "Beantworte einen abschliessenden Knowledge Check. Dokumentiere Erkenntnisse in progress.json und einer Obsidian-Wissensnotiz. Kein Stoff, Werkzeug oder eigener Zuschnitt erforderlich."
+        ],
+        "rationale": "Erster grundlegender Einstieg in Pattern Making auf Basis der bisherigen Textil-, Garment-Anatomy- und Nahtstudien. Fadenlauf verbindet Stoffstruktur mit späterem Zuschnitt, Nähen und Silhouette; eignet sich als rein theoretisches Objective vor weiterer Maschinenpraxis."
+      },
+      "number": 16,
+      "completedAt": "2026-12-27",
+      "rating": 2,
+      "ratingLabel": "Mit viel Hilfe geschafft",
+      "rounds": [
+        {
+          "number": 1,
+          "title": "Vorwissen — Grainline & Bias",
+          "status": "answered and reviewed",
+          "questions": [
+            "Was ist der Unterschied zwischen Warp und Weft bei einem gewebten Stoff?",
+            "Was ist die Selvedge eines Stoffes und woran könntest du sie erkennen?",
+            "Wenn du denselben gewebten Stoff längs, quer und diagonal auseinanderziehst, erwartest du in allen drei Richtungen dieselbe Dehnung? Warum oder warum nicht?",
+            "Was glaubst du bedeutet ein Grainline-Pfeil auf einem Schnittmuster, und warum könnte es wichtig sein, ihn beim Zuschnitt zu beachten?"
+          ],
+          "answers": [
+            "Remembers horizontal and vertical directions but cannot recall which term corresponds to which.",
+            "Selvedge is the woven edge; cannot recall how to identify it.",
+            "Does not expect equal stretch in all directions; attributed this to differing orientation of loops depending on the fabric.",
+            "Grainline arrow should be followed when sewing and cutting; speculated it concerns leaving enough space."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "partial",
+              "learning": "Warp runs lengthwise parallel to the selvage; weft runs across the width perpendicular to it. Horizontal and vertical depend on orientation."
+            },
+            {
+              "q": 2,
+              "assessment": "partial",
+              "learning": "Selvedge is the finished woven edge on both lengthwise sides of fabric, commonly tighter woven to resist fraying."
+            },
+            {
+              "q": 3,
+              "assessment": "partial",
+              "learning": "Woven fabrics consist of interlaced yarns rather than knitted loops. Bias (approximately 45 degrees to warp and weft) often permits greater give as the yarns rotate/shear relative to one another; actual stretch varies with construction and fibres."
+            },
+            {
+              "q": 4,
+              "assessment": "partial",
+              "learning": "Grainline arrow specifies the intended orientation of a pattern piece relative to the fabric grain. Commonly parallel to selvage for straight-grain pieces; a design can specify other directions. Orientation affects drape, deformation and shape stability, not mainly cutting space."
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Grainline — Zuschnittrichtung und Formverhalten",
+          "status": "answered and reviewed; consolidation needed",
+          "questions": [
+            "Stell dir ein Hosenbein vor, dessen Grainline-Pfeil normalerweise parallel zur Webkante ausgerichtet wird. Was könnte passieren, wenn du das Schnittmuster stattdessen um 45° drehst?",
+            "Ein gewebter Stoff ohne Elastan lässt sich diagonal dennoch leichter verformen als längs. Wie erklärst du dir das anhand der Kett- und Schussfäden?",
+            "Du möchtest zwei identische Vorderteile eines Oberteils zuschneiden. Eines liegt im geraden Fadenlauf, das andere diagonal. Warum könnte das fertige Oberteil ungleichmässig fallen?"
+          ],
+          "answers": [
+            "Suspected the trouser leg could become narrower/constrict.",
+            "Could not formulate an explanation yet.",
+            "Suspected the differing straight/diagonal orientation was relevant but requested another explanation."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "partial insight",
+              "learning": "A bias-cut piece may lengthen and narrow when pulled or hung; the actual deformation depends on the fabric and garment. It is not guaranteed to shrink."
+            },
+            {
+              "q": 2,
+              "assessment": "not yet understood",
+              "learning": "Woven yarns can change their crossing angle under diagonal tension. Like pulling a square net at opposite corners, the structure can lengthen and narrow without significant elongation of the yarns themselves."
+            },
+            {
+              "q": 3,
+              "assessment": "partial",
+              "learning": "Differently oriented pieces may deform and drape differently, producing asymmetry or an uneven hem even when cut to identical dimensions."
+            }
+          ],
+          "clarifications": [
+            {
+              "topic": "Bias / true bias / bias cut",
+              "learning": "Learner requested explanation before answering round 2. True bias is the direction at 45 degrees to warp and weft in woven fabric. Diagonal pulling permits yarns to rotate relative to each other (square-to-rhombus shear), so many woven fabrics give more along bias without elastic fibres; a bias cut deliberately uses that direction and can affect drape, conformity and stability."
+            },
+            {
+              "topic": "Bias applied to trouser legs and paired panels",
+              "learning": "Used simplified side-by-side garment example and net-corner analogy. Next check should isolate the structural mechanism before further applications."
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Bias — kurze Verständnisrunde",
+          "status": "answered and reviewed",
+          "questions": [
+            "Ein Quadrat aus gewebtem Stoff wird an zwei diagonal gegenüberliegenden Ecken auseinandergezogen: Verlängern sich hauptsächlich die einzelnen Fäden, oder ändert sich der Winkel zwischen ihnen?",
+            "Welcher Zuschnitt wäre bei einer gewünschten fliessenden, körpernahen Silhouette tendenziell sinnvoller: Straight Grain oder Bias? Warum?"
+          ],
+          "answers": [
+            "The angle between the yarns changes.",
+            "Bias because it is more stretchable; straight grain would probably be less comfortable."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "correct",
+              "learning": "Shear changes the angle between warp and weft. The yarns do not have to elongate significantly."
+            },
+            {
+              "q": 2,
+              "assessment": "correct with nuance",
+              "learning": "Bias can allow fluidity and body conformity. Straight grain is not inherently uncomfortable; material, garment ease and design determine comfort."
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Anwendung — Fadenlauf und Schnittmuster",
+          "status": "answered and reviewed",
+          "questions": [
+            "Bei einem Schnittmuster für ein Hosenbein ist das obere Ende des Grainline-Pfeils 12 cm von der Webkante entfernt, das untere 15 cm. Was musst du vor dem Zuschneiden ändern?",
+            "Du willst eine Jacke mit möglichst stabiler, klarer Silhouette aus einem gewebten Stoff nähen. Würdest du eher Straight Grain oder Bias wählen und warum?",
+            "Was könnte passieren, wenn du einen Patch aus gewebtem Stoff diagonal zuschneidest und ihn auf eine Jeans nähst, deren Stoff im geraden Fadenlauf liegt?"
+          ],
+          "answers": [
+            "Align both ends so the arrow is parallel to the selvage; equal distance.",
+            "Straight grain to retain the shape.",
+            "The patch may stretch as the jeans stretch."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "correct principle",
+              "learning": "Both ends must have equal distance, e.g. 12 cm or 15 cm; adjust the differing end."
+            },
+            {
+              "q": 2,
+              "assessment": "correct",
+              "learning": "Straight grain often supports a stable, structured silhouette in woven fabrics; material and construction matter too."
+            },
+            {
+              "q": 3,
+              "assessment": "partial",
+              "learning": "The patch and base fabric may deform differently; stitching limits independent movement, potentially causing puckering, distortion or seam strain. Relates to differential stretch in the AW01 knitwear study."
+            }
+          ],
+          "additionalLearning": [
+            "Woven fabric uses warp and weft; knitwear uses loops organized as wales and courses.",
+            "Diagonal pattern placement can require more fabric depending on fabric width and layout."
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Final Knowledge Check",
+          "status": "answered and reviewed",
+          "questions": [
+            "Erkläre Warp, Weft und Selvedge und wie sie zueinander verlaufen.",
+            "Was ist ein True Bias und warum kann ein gewebter Stoff auf dieser Richtung nachgeben, obwohl er kein Elastan enthält?",
+            "Was ist die Funktion des Grainline-Pfeils auf einem Schnittmuster?",
+            "Warum kann ein Kleidungsstück aus demselben Stoff je nach Zuschnittrichtung anders aussehen und fallen? Nenne ein konkretes Beispiel."
+          ],
+          "answers": [
+            "Warp runs lengthwise along the selvage, weft crosswise; selvage is the woven edge formed during weaving. Blended the German terms for warp and weft.",
+            "Yarn angles change; thought true bias was a cutting method.",
+            "Used to measure distance to selvage and indicate cutting orientation/grainline.",
+            "Could not recall or formulate an example during final check."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "correct with terminology correction",
+              "learning": "Warp = Kettfäden; weft = Schussfäden; directions and selvage correctly recalled."
+            },
+            {
+              "q": 2,
+              "assessment": "partial",
+              "learning": "Shear mechanism correctly retained. True bias is the direction at 45 degrees to warp and weft; bias cut is the cutting method."
+            },
+            {
+              "q": 3,
+              "assessment": "correct",
+              "learning": "Grainline arrow specifies orientation; equal distances to selvage are a method for checking straight lengthwise grain."
+            },
+            {
+              "q": 4,
+              "assessment": "unanswered in final check",
+              "learning": "Earlier correctly chose straight grain for a structured jacket; needs independent transfer example and retention."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "recommendedRating": 2,
+        "ratingLabel": "Mit viel Hilfe geschafft",
+        "ratingScale": "Creative OS website option index, zero-based",
+        "status": "confirmed by learner",
+        "strengths": [
+          "Improved recall of warp, weft, and selvage",
+          "Understood shear mechanism and parallel grainline alignment after stepwise explanations",
+          "Applied straight grain to a structured silhouette"
+        ],
+        "review": [
+          "True bias (45-degree direction) versus bias cut (cutting method)",
+          "Independent example of grain direction and garment behaviour",
+          "Repeat textile directions and compare actual fabric samples when practical"
+        ],
+        "confirmedRating": 2,
+        "confirmedAt": "2026-12-27"
+      },
+      "obsidianNote": {
+        "path": "fshin/pattern making/Grainline and Bias.md",
+        "status": "finalized knowledge note committed to private vault; local sync not verified"
       },
       "nextPreferredMode": "theoretical"
     }
