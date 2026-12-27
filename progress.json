@@ -48,10 +48,10 @@
     "lastReportedStudy": {
       "title": "Understanding Visual Composition",
       "type": "theoretical visual analysis",
-      "status": "in progress; rounds 1–2 reviewed, round 3 awaiting answers",
+      "status": "in progress; rounds 1–3 reviewed, final knowledge check awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Round 3 — compare focal point, visual weight, negative-space distribution, balance and emotional effect of Friedrich's Der Mönch am Meer and Kandinsky's Composition 8.",
+    "continuationPoint": "Round 4 — final knowledge check for visual composition; after reviewing, recommend rating, ask completion confirmation and ask whether next objective should be practical or theoretical before publishing.",
     "rounds": [
       {
         "number": 1,
@@ -121,14 +121,34 @@
       {
         "number": 3,
         "title": "Artwork comparison — Friedrich and Kandinsky",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Wo liegt dein Focal Point bei beiden Gemälden und wodurch erhält er sein Visual Weight?",
           "Wie unterscheiden sich Negative Space und Balance der beiden Werke?",
           "Welche Emotionen oder Wirkung erzeugen die unterschiedlichen Kompositionen, und woran machst du das konkret fest?"
         ],
-        "answers": [],
-        "feedback": null,
+        "answers": [
+          "A: person near bottom; B: dark circle attracts attention but no single clear dominant focal point perceived.",
+          "A mostly negative space, not monochrome; B busy throughout, with some negative space at lower left.",
+          "A evokes loneliness, peace and calm; B evokes stress and aversion associated with perceived yellowish tones."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "strong",
+            "learning": "Small isolated figure gains relative visual weight from surrounding open space; Kandinsky can present multiple competing areas of attention, dark circle among them."
+          },
+          {
+            "q": 2,
+            "assessment": "strong",
+            "learning": "Negative space need not be flat or monochrome; relative figure-ground relationship matters. Kandinsky's negative space is distributed and fragmented, with open areas between forms; not confined to one corner."
+          },
+          {
+            "q": 3,
+            "assessment": "strong",
+            "learning": "Emotional responses can be contradictory and personal. Ground them in observed spatial arrangement, density, contrast and color without treating individual color associations as universal."
+          }
+        ],
         "references": [
           {
             "artist": "Caspar David Friedrich",
@@ -142,6 +162,19 @@
             "reference": "https://www.guggenheim.org/artwork/1924"
           }
         ]
+      },
+      {
+        "number": 4,
+        "title": "Final Knowledge Check",
+        "status": "awaiting answers",
+        "questions": [
+          "Wie kannst du ein sehr kleines Element zum Focal Point machen, ohne seine Grösse zu verändern?",
+          "Warum können zwei Bilder gleich viel Negative Space besitzen und trotzdem vollkommen unterschiedlich wirken?",
+          "Was bedeutet das Gestalt Principle of Proximity?",
+          "Wie würdest du ein eigenes Artwork komponieren, wenn du Einsamkeit und visuelle Spannung gleichzeitig vermitteln möchtest?"
+        ],
+        "answers": [],
+        "feedback": null
       }
     ],
     "deferredObjectives": [],
@@ -293,6 +326,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed controlled composition comparison; introduced proximity and distinction between total and continuous negative space. Began comparative artwork study."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed real-art comparison. Introduced isolation and fragmented negative space as compositional concepts; final knowledge check initiated."
     }
   ],
   "completedObjectives": [
