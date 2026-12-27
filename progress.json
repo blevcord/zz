@@ -49,10 +49,10 @@
     "lastReportedStudy": {
       "title": "Understanding Texture & Surface",
       "type": "theoretical surface design",
-      "status": "round 1 reviewed; round 2 awaiting answers",
+      "status": "round 2 reviewed; round 3 artwork comparison awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 17 — Round 2: visual vs tactile texture and surface manipulation using hypothetical print, distressing and raised embroidery examples; await answers.",
+    "continuationPoint": "Objective 17 — Round 3 compare implied texture in Dürer and paint relief in Van Gogh, then transfer to own art; await responses.",
     "rounds": [
       {
         "number": 1,
@@ -96,11 +96,61 @@
       {
         "number": 2,
         "title": "Visual Texture vs. Tactile Texture — Surface Manipulation",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Drei schwarze Denimflächen: A zeigt den fotorealistischen Print eines ausgefransten Lochs, B hat ein tatsächlich ausgefranstes Loch, C zeigt ein Lochmotiv aus erhabener Stickerei. Welche besitzen eine echte fühlbare Veränderung der Oberfläche, welche nur eine bildliche Illusion des Lochs?",
           "Wenn seitliches Licht auf die drei Stoffflächen fällt, bei welchen würdest du echte Schatten durch die veränderte Oberflächenstruktur erwarten? Warum?",
           "Wenn du ein Piece gestalten willst, das abgenutzt aussieht, aber strukturell möglichst intakt bleiben soll, welche der drei Techniken würdest du wählen und warum?"
+        ],
+        "answers": [
+          "B and C are tactile, A is not.",
+          "C because the raised added layer casts small shadows.",
+          "Would deliberately distress the piece; if distressing compromised its stability, would repair it and use visible mending as an intentional design effect."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct with nuance",
+            "learning": "B and C create actual relief or physical change; the printed hole remains an illusion, though ink or print layers can have their own handfeel."
+          },
+          {
+            "q": 2,
+            "assessment": "partial",
+            "learning": "Raised embroidery casts shadows; actual frayed edges and threads may also cast shadows under directional light."
+          },
+          {
+            "q": 3,
+            "assessment": "strong independent design transfer",
+            "learning": "A printed illusion is a direct way to retain the fabric's integrity. Deliberate distressing followed by visible mending is an original alternative combining subtractive and additive surface design; repairs can improve stability but do not guarantee original strength."
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Texture in Visual Art — Dürer & Van Gogh",
+        "status": "awaiting answers",
+        "questions": [
+          "Vergleiche Dürers Feldhasen und Van Goghs Sonnenblumen. Bei welchem Werk entsteht die dargestellte Textur hauptsächlich durch optische Illusion, und bei welchem ist die aufgetragene Farbe selbst Teil der tatsächlichen Oberflächenstruktur? Begründe anhand der Bilddetails.",
+          "Wenn Van Goghs Gemälde als flaches Poster reproduziert wird, welche Aspekte der Textur bleiben erhalten und welche gehen verloren?",
+          "Wie könntest du den Unterschied zwischen diesen beiden Ansätzen auf die Gestaltung eines eigenen Kleidungsstücks oder Artworks übertragen?"
+        ],
+        "references": [
+          {
+            "artist": "Albrecht Dürer",
+            "title": "Feldhase",
+            "year": 1502,
+            "reference": "https://sammlungenonline.albertina.at/objects/39222/feldhase"
+          },
+          {
+            "artist": "Vincent van Gogh",
+            "title": "Sunflowers",
+            "year": 1888,
+            "reference": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers"
+          },
+          {
+            "topic": "Impasto",
+            "reference": "https://www.nationalgallery.org.uk/paintings/glossary/impasto"
+          }
         ],
         "answers": [],
         "feedback": null
@@ -124,7 +174,7 @@
     },
     "obsidianNote": {
       "path": "fshin/surface design/Texture and Surface.md",
-      "status": "running note updated with texture foundations and styling example; local sync not verified"
+      "status": "running note updated with surface techniques and artwork references; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -315,6 +365,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed strong prior knowledge of texture contrast and photo limitations; clarified 2D/3D patterns and introduced surface manipulation comparison."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed tactile/visual surface manipulation and independent visible-mending idea; introduced additive/subtractive approaches and art comparison."
     }
   ],
   "completedObjectives": [
