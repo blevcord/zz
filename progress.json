@@ -35,7 +35,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "awaiting_completion_confirmation",
     "configuredObjective": {
       "id": "fashion-history-014-raf-simons-aw01-riot",
       "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
@@ -45,10 +45,10 @@
     "lastReportedStudy": {
       "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
       "type": "full collection study; theoretical question rounds",
-      "status": "in progress; rounds 1–6 reviewed, final knowledge check awaiting answers",
+      "status": "all seven question rounds reviewed; awaiting completion and rating confirmation",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Round 7 — final closed-notes recall and application. Review responses, identify remaining gaps, then ask learner to confirm self-rating and completion before publishing next objective.",
+    "continuationPoint": "Await learner confirmation of completion and self-rating. Then archive completed objective, preserve review topics, and publish exactly one next objective with the proper expected session count.",
     "rounds": [
       {
         "number": 1,
@@ -281,7 +281,7 @@
       {
         "number": 7,
         "title": "Abschliessende Wissensüberprüfung",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Wer war Richey Edwards, welche Band gehörte zu ihm und warum taucht er in der Collection auf?",
           "Was beobachtete Raf Simons in Wien, und wie prägte das die Silhouette von AW01?",
@@ -290,8 +290,46 @@
           "Was kann bei einem wenig dehnbaren Patch auf elastischem Knitwear passieren und warum?",
           "Erkläre anhand eines eigenen Beispiels den Unterschied zwischen Modularity, Deconstruction und Reconstruction."
         ],
-        "answers": [],
-        "feedback": null
+        "answers": [
+          "Forgot band; remembered Edwards was associated with the collection, thought his death was the reference.",
+          "Recalled Romanian and Ukrainian youth in Vienna layering clothes to stay warm, inspiring Raf's layering.",
+          "Rebellion and protest; did not provide three design elements.",
+          "An element is visually counterbalanced by another.",
+          "Knit may tear, stitches/loops may loosen, or fabric may contract.",
+          "Modularity allows structural changes; thought deconstruction is irreversible; referred back to split back-pocket example for reconstruction."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "partial",
+            "learning": "Richey Edwards, guitarist and lyricist of Manic Street Preachers; disappearance in 1995, not established death as the original reference."
+          },
+          {
+            "q": 2,
+            "assessment": "correct",
+            "learning": "Retained Vienna youth layering context and relationship to volume."
+          },
+          {
+            "q": 3,
+            "assessment": "partial",
+            "learning": "Rebellion and protest fit; three requested design examples omitted. Oversizing, concealment and patches are examples."
+          },
+          {
+            "q": 4,
+            "assessment": "correct concept",
+            "learning": "Asymmetrical balance describes visual equilibrium without mirror symmetry; revisit specific camo bomber patch and pocket example."
+          },
+          {
+            "q": 5,
+            "assessment": "correct",
+            "learning": "Differential stretch can cause puckering, strain and possible material damage."
+          },
+          {
+            "q": 6,
+            "assessment": "partial",
+            "learning": "Modularity concerns detachable/interchangeable/reconfigurable components; deconstruction challenges conventions and is not defined by irreversibility; reconstruction involves reassembly/reconfiguration."
+          }
+        ]
       }
     ],
     "deferredObjectives": [
@@ -311,7 +349,27 @@
         "rationale": "Erste eigenständige Visual-Art-Grundlage nach zwei theoretischen Fashion-Einheiten. Überträgt vorhandenes Wissen über visuelles Gewicht auf eigene Kunst; nur vorhandenes Papier und Stift. Textiles und Fadenspannung bleiben spätere Wiederholungsthemen.",
         "status": "deferred without completion or rating"
       }
-    ]
+    ],
+    "assessment": {
+      "recommendedRating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "recommendation only; learner has not confirmed rating or completion",
+      "strengths": [
+        "Visual analysis",
+        "Independent conceptual interpretation",
+        "Silhouette and visual weight",
+        "Application of construction concepts"
+      ],
+      "review": [
+        "Richey Edwards and Manic Street Preachers",
+        "Grounding interpretations in visual evidence",
+        "Asymmetrical balance in specific examples",
+        "Modularity vs deconstruction vs reconstruction",
+        "Differential stretch terminology"
+      ],
+      "note": "Seven rounds answered and reviewed; no new objective published until learner confirms."
+    }
   },
   "recoveredProgress": [
     {
@@ -375,6 +433,14 @@
     {
       "topic": "Thread tension",
       "priority": "review later"
+    },
+    {
+      "topic": "AW01 cultural references: Richey Edwards / Manic Street Preachers; contrast documented history and interpretation",
+      "priority": "review later"
+    },
+    {
+      "topic": "Modularity, deconstruction, reconstruction; asymmetrical balance; puckering and differential stretch",
+      "priority": "review later"
     }
   ],
   "limitations": [
@@ -417,6 +483,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed collection cohesion, group concealment and volume contrast. Began final closed-notes knowledge check."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Final closed-notes knowledge check reviewed. Recommended Mit wenig Hilfe geschafft; objective completion not yet confirmed."
     }
   ]
 }
