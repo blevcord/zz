@@ -49,20 +49,58 @@
     "lastReportedStudy": {
       "title": "Understanding Texture & Surface",
       "type": "theoretical surface design",
-      "status": "round 1 awaiting answers",
+      "status": "round 1 reviewed; round 2 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 17 — Round 1 prior knowledge about texture, pattern, material perception, visual weight and textural contrast; await answers then review.",
+    "continuationPoint": "Objective 17 — Round 2: visual vs tactile texture and surface manipulation using hypothetical print, distressing and raised embroidery examples; await answers.",
     "rounds": [
       {
         "number": 1,
         "title": "Vorwissen — Texture & Surface",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Was verstehst du unter Texture und inwiefern unterscheidet sie sich von einem Pattern?",
           "Stell dir zwei komplett schwarze Oberteile vor: eines aus grobem Strick, eines aus glattem, glänzendem Stoff. Wie könnten sie unterschiedlich wirken, obwohl ihre Farbe gleich ist?",
           "Was bedeutet Textural Contrast und wie könntest du ihn bei einem eigenen Outfit oder Piece einsetzen?",
           "Kannst du auf einem Foto immer zuverlässig erkennen, wie sich der Stoff anfühlt? Warum oder warum nicht?"
+        ],
+        "answers": [
+          "Texture includes depth and surface; pattern describes a 2D appearance such as a drawing.",
+          "Glossy feels showier; knitwear may feel classy and understated.",
+          "A knitted sweater contrasted with a shiny Moncler jacket creates textural contrast.",
+          "Not always; experience helps make an informed estimate about tactile properties from appearance."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "mostly correct",
+            "learning": "Texture describes actual or implied surface qualities. A pattern is an organized design or motif and may also be three-dimensional (e.g. cable knit); a flat image can imply texture."
+          },
+          {
+            "q": 2,
+            "assessment": "strong interpretation",
+            "learning": "Material texture and reflectivity can alter perceived character within identical color palettes. Showiness, craftsmanship and restraint are context-dependent interpretations."
+          },
+          {
+            "q": 3,
+            "assessment": "correct independent example",
+            "learning": "Contrasting coarse knit and shiny outerwear creates visual and potentially tactile contrast without relying on hue differences."
+          },
+          {
+            "q": 4,
+            "assessment": "correct",
+            "learning": "Experience supports inference, but a photograph alone cannot establish actual tactile properties, fibre composition or thickness reliably."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Visual Texture vs. Tactile Texture — Surface Manipulation",
+        "status": "awaiting answers",
+        "questions": [
+          "Drei schwarze Denimflächen: A zeigt den fotorealistischen Print eines ausgefransten Lochs, B hat ein tatsächlich ausgefranstes Loch, C zeigt ein Lochmotiv aus erhabener Stickerei. Welche besitzen eine echte fühlbare Veränderung der Oberfläche, welche nur eine bildliche Illusion des Lochs?",
+          "Wenn seitliches Licht auf die drei Stoffflächen fällt, bei welchen würdest du echte Schatten durch die veränderte Oberflächenstruktur erwarten? Warum?",
+          "Wenn du ein Piece gestalten willst, das abgenutzt aussieht, aber strukturell möglichst intakt bleiben soll, welche der drei Techniken würdest du wählen und warum?"
         ],
         "answers": [],
         "feedback": null
@@ -86,7 +124,7 @@
     },
     "obsidianNote": {
       "path": "fshin/surface design/Texture and Surface.md",
-      "status": "initial knowledge note created in connected private vault; local sync not verified"
+      "status": "running note updated with texture foundations and styling example; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -273,6 +311,10 @@
     {
       "date": "2026-12-27",
       "event": "Learner confirmed Objective 16 with Mit viel Hilfe geschafft (2) and chose theory; archived study and note, queued grainline review, created initial Objective 17 Obsidian note and published texture and surface theory."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed strong prior knowledge of texture contrast and photo limitations; clarified 2D/3D patterns and introduced surface manipulation comparison."
     }
   ],
   "completedObjectives": [
