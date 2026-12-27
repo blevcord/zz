@@ -31,41 +31,56 @@
       "Networking"
     ],
     "theoryMethod": "Ask a short round of open-ended questions; learner answers independently; then give precise feedback, explanations and terminology before the next round. Avoid repeating already answered questions immediately.",
-    "checkpointMethod": "After each answered round or meaningful practical session, update this file with concise learning-only notes, questions, answers, feedback, review topics and the exact continuation point. Keep next-objective.json unchanged until an objective transition is confirmed. Never create a second active objective; resolve discrepancies with the learner first. This repository is public: omit sensitive, identifying or unrelated personal details."
+    "checkpointMethod": "After each answered round or meaningful practical session, update this file with concise learning-only notes, questions, answers, feedback, review topics and the exact continuation point. Keep next-objective.json unchanged until an objective transition is confirmed. Never create a second active objective; resolve discrepancies with the learner first. This repository is public: omit sensitive, identifying or unrelated personal details. Record the user's practical/theoretical preference after every completed objective; never unilaterally choose a mode for the next one.",
+    "askPreferredModeBeforeEveryNextObjective": true,
+    "objectiveTransition": "After each objective is completed and assessed, ask the learner whether the next objective should be practical/physical or theoretical. Wait for this choice before publishing the next objective. Respect current energy and available tools. An existing objective may be adapted within the same topic and session count when explicitly requested."
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
     "status": "active",
     "configuredObjective": {
-      "id": "visual-art-015-composition",
+      "id": "visual-art-015-composition-theory",
       "title": "Understanding Visual Composition",
       "skill": "Visual Art",
-      "status": "published in next-objective.json; website history records rating separately",
+      "status": "published theoretical version in next-objective.json; local website may require manual import if previous version was already loaded",
       "expectedSessions": 14
     },
     "lastReportedStudy": {
       "title": "Understanding Visual Composition",
-      "type": "practical visual-art foundation",
-      "status": "ready to begin",
+      "type": "theoretical visual analysis",
+      "status": "ready; prior-knowledge round awaits answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Complete the three paper-and-pen composition studies, then share comparison or photos for feedback. One active objective.",
-    "rounds": [],
+    "continuationPoint": "Round 1 — prior knowledge: ask the learner about visual composition, focal point vs visual weight, negative space; then present three reference compositions for visual analysis.",
+    "rounds": [
+      {
+        "number": 1,
+        "title": "Vorwissen — Visual Composition",
+        "status": "awaiting answers",
+        "questions": [
+          "Was bedeutet für dich Komposition in einem Kunstwerk?",
+          "Was ist der Unterschied zwischen Focal Point und Visual Weight?",
+          "Was verstehst du unter Negative Space und welche Wirkung kann er haben?"
+        ],
+        "answers": [],
+        "feedback": null
+      }
+    ],
     "deferredObjectives": [],
     "objective": {
-      "id": "visual-art-015-composition",
+      "id": "visual-art-015-composition-theory",
       "expectedSessions": 14,
       "skill": "Visual Art",
       "title": "Understanding Visual Composition",
-      "practical": true,
+      "practical": false,
       "steps": [
-        "Verwende vorhandenes Papier und einen Stift. Zeichne drei gleich grosse rechteckige Bildfelder.",
-        "Verwende in jedem Feld dieselben drei einfachen Formen in derselben Grösse. Verändere ausschliesslich ihre Position und Abstände.",
-        "Erzeuge eine ausgewogene, eine bewusst asymmetrische und eine stark auf einen Bereich konzentrierte Komposition.",
-        "Vergleiche Focal Point (Blickfang), Visual Weight (visuelles Gewicht) und Negative Space (Negativraum). Erkläre, wie die Anordnung deine Wahrnehmung verändert.",
-        "Fotografiere die drei Studien und halte fest, welche Komposition du bevorzugst und weshalb. Kein fertiges Artwork erforderlich."
+        "Beginne mit einer kurzen Vorwissensrunde zu Composition, Focal Point, Visual Weight und Negative Space.",
+        "Vergleiche drei von der KI bereitgestellte Bildkompositionen mit identischen Formen, aber unterschiedlicher Anordnung.",
+        "Analysiere Balance, Asymmetrie, Blickführung und Negativraum anhand von Bildreferenzen, ohne selbst zeichnen zu müssen.",
+        "Übertrage die Prinzipien auf zwei ausgewählte Kunstwerke und begründe deine Interpretationen.",
+        "Beantworte eine abschliessende Wissensrunde und dokumentiere Erkenntnisse in progress.json; kein physisches Material oder eigenes Artwork erforderlich."
       ],
-      "rationale": "Wiederaufnahme der zurückgestellten Visual-Art-Grundlage nach der abgeschlossenen Raf-Simons-Collection-Study. Übertrage Visual Weight, Asymmetrical Balance, Focal Point und Negative Space aus Fashion auf eigene Kompositionsstudien. Nur Papier und Stift erforderlich."
+      "rationale": "Auf Wunsch vollständig theoretische Variante desselben Visual-Art-Objectives. Baut auf Visual Weight und Asymmetrical Balance aus der Raf-Simons-Studie auf; praktische Anwendung kann später folgen."
     }
   },
   "recoveredProgress": [
@@ -188,6 +203,10 @@
     {
       "date": "2026-12-27",
       "event": "Learner confirmed completion of Objective 14 with Mit wenig Hilfe geschafft. Archived all seven rounds and activated deferred Visual Composition exercise as Objective 15; expectedSessions 14."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Learner requested theoretical rather than physical mode; converted Objective 15 to same-topic theoretical composition analysis and saved rule to always ask for mode before publishing the next objective."
     }
   ],
   "completedObjectives": [
