@@ -45,10 +45,10 @@
     "lastReportedStudy": {
       "title": "Raf Simons AW01/02 — Riot! Riot! Riot!",
       "type": "full collection study; theoretical question rounds",
-      "status": "in progress; rounds 1 and 2 reviewed, round 3 awaiting answers",
+      "status": "in progress; rounds 1–3 reviewed, round 4 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Round 3 — analyse the AW01 camo patched MA-1 bomber: garment anatomy, proportions, patch placement and visual weight.",
+    "continuationPoint": "Round 4 — await striped wool patch turtleneck analysis; compare knitwear with outerwear, graphic visual weight, and possible interaction of stretch knit and patches.",
     "rounds": [
       {
         "number": 1,
@@ -143,15 +143,53 @@
       {
         "number": 3,
         "title": "Piece Analysis — Patched Camo MA-1 Bomber",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Welche Merkmale dieses Bombers erinnern dich an eine klassische Military Flight Jacket? Beschreibe sichtbare Details.",
           "Wie verändert Raf die Proportionen und die Wirkung der ursprünglichen Bomber-Silhouette?",
           "Wie beeinflussen die Position und die Kombination der Patches das Visual Weight und die Aussage des Pieces?"
         ],
+        "answers": [
+          "Orange lining, sleeve pocket, bomber shape and military camouflage; camouflage is not inherent to every classic bomber.",
+          "Increased size, especially wider sleeves; patches move the piece away from a purely military aesthetic.",
+          "Chest attracts attention, particularly its left side; sleeve pocket creates a counterweight to the patch distribution."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "strong",
+            "learning": "MA-1 details: orange rescue lining, sleeve utility pocket, ribbed collar/cuffs/hem; camouflage is military-associated but not a required MA-1 feature."
+          },
+          {
+            "q": 2,
+            "assessment": "correct",
+            "learning": "Oversized proportions (especially sleeve volume) and personal/subcultural graphics reinterpret a military garment."
+          },
+          {
+            "q": 3,
+            "assessment": "strong",
+            "learning": "Chest-focused visual weight and a visual counterweight from sleeve pocket; distinguish literal symmetry from asymmetrical balance."
+          }
+        ],
+        "reference": "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
+        "sources": [
+          "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history",
+          "https://www.alphaindustries.com/blogs/alpha-stories/a-complete-history-of-the-bomber-jacket",
+          "https://www.alphaindustries.com/pages/fw26-heritage"
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Piece Analysis — Striped Wool Patch Turtleneck",
+        "status": "awaiting answers",
+        "questions": [
+          "Welche Wirkung erzielt das Knitwear-Material im Vergleich zum Camo-Bomber, obwohl beide Pieces ähnliche kulturelle Referenzen verwenden?",
+          "Wie beeinflussen die horizontalen Streifen und die Patches gemeinsam die visuelle Wahrnehmung des Oberkörpers?",
+          "Welche konstruktive Schwierigkeit könnte entstehen, wenn weniger dehnbare Stoffpatches auf ein elastisches gestricktes Material genäht werden?"
+        ],
         "answers": [],
         "feedback": null,
-        "reference": "https://hypebeast.com/2020/8/raf-simons-riot-jacket-bomber-jacket-hype-history"
+        "reference": "https://la-nausee.com/Raf-Simons-A-W-2001-02-Riot-Riot-Riot-Striped-Wool-Patch-Turtleneck"
       }
     ],
     "deferredObjectives": [
@@ -261,6 +299,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed cultural context and design intention. Revisit Vienna layering origin later. Begin characteristic piece analysis with the patched camo MA-1 bomber."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Reviewed MA-1 anatomy, reinterpretation and asymmetrical visual balance. Progressed to patched striped wool knitwear."
     }
   ]
 }
