@@ -33,7 +33,8 @@
     "theoryMethod": "Ask a short round of open-ended questions; learner answers independently; then give precise feedback, explanations and terminology before the next round. Avoid repeating already answered questions immediately.",
     "checkpointMethod": "After each answered round or meaningful practical session, update this file with concise learning-only notes, questions, answers, feedback, review topics and the exact continuation point. Keep next-objective.json unchanged until an objective transition is confirmed. Never create a second active objective; resolve discrepancies with the learner first. This repository is public: omit sensitive, identifying or unrelated personal details. Record the user's practical/theoretical preference after every completed objective; never unilaterally choose a mode for the next one.",
     "askPreferredModeBeforeEveryNextObjective": true,
-    "objectiveTransition": "After each objective is completed and assessed, ask the learner whether the next objective should be practical/physical or theoretical. Wait for this choice before publishing the next objective. Respect current energy and available tools. An existing objective may be adapted within the same topic and session count when explicitly requested."
+    "objectiveTransition": "After each objective is completed and assessed, ask the learner whether the next objective should be practical/physical or theoretical. Wait for this choice before publishing the next objective. Respect current energy and available tools. An existing objective may be adapted within the same topic and session count when explicitly requested.",
+    "obsidianNoteMethod": "For every finished objective (after the final review, even while rating confirmation is pending), create or update a polished Markdown knowledge note in the learner's separately connected private Obsidian vault repository. Match existing vault folders, headings and language; include definitions, principles, examples, personal interpretations clearly labelled, sources already used, vocabulary, takeaways and review topics as relevant. For practical objectives document techniques, observations and learning. Record the note's relative vault path in the checkpoint and verify the commit. Do not publish private vault contents or personal details in this public checkpoint. Preserve existing notes and use their current version when editing."
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
@@ -232,6 +233,10 @@
       "review": [
         "Recall the Gestalt principle of proximity by name; applied intuitively in round 2"
       ]
+    },
+    "obsidianNote": {
+      "path": "fshin/visual art/Visual Composition.md",
+      "status": "created in connected private vault repository; commit verified, local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -374,6 +379,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed and saved final visual composition knowledge check; recommended Selbstständig geschafft; awaiting confirmation and practical/theoretical preference."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Created visual composition Markdown knowledge note in the connected private Obsidian vault; recorded standing instruction to create/update an Obsidian note for every objective."
     }
   ],
   "completedObjectives": [
