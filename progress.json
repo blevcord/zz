@@ -52,7 +52,7 @@
       "status": "round 1 reviewed; round 2 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 16 — round 2, apply grainline and bias to woven pattern cutting; await learner answers.",
+    "continuationPoint": "Objective 16 — bias clarified with schematic before round 2; await learner understanding or responses to existing round 2 questions.",
     "rounds": [
       {
         "number": 1,
@@ -103,7 +103,13 @@
           "Du möchtest zwei identische Vorderteile eines Oberteils zuschneiden. Eines liegt im geraden Fadenlauf, das andere diagonal. Warum könnte das fertige Oberteil ungleichmässig fallen?"
         ],
         "answers": [],
-        "feedback": null
+        "feedback": null,
+        "clarifications": [
+          {
+            "topic": "Bias / true bias / bias cut",
+            "learning": "Learner requested explanation before answering round 2. True bias is the direction at 45 degrees to warp and weft in woven fabric. Diagonal pulling permits yarns to rotate relative to each other (square-to-rhombus shear), so many woven fabrics give more along bias without elastic fibres; a bias cut deliberately uses that direction and can affect drape, conformity and stability."
+          }
+        ]
       }
     ],
     "deferredObjectives": [],
@@ -279,6 +285,10 @@
     {
       "date": "2026-12-27",
       "event": "Reviewed grainline prior knowledge, clarified warp/weft, selvedge, woven yarns vs knitted loops and bias; began application round."
+    },
+    {
+      "date": "2026-12-27",
+      "event": "Clarified true bias, yarn shear and bias cutting before round 2 at learner request."
     }
   ],
   "completedObjectives": [
