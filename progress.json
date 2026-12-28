@@ -131,18 +131,18 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "awaiting_completion_confirmation",
+    "status": "active",
     "configuredObjective": {
-      "id": "production-knowledge-018-metal-hardness-malleability",
-      "title": "Metal Basics: Hardness & Malleability",
-      "skill": "Production Knowledge",
+      "id": "pattern-making-019-seam-allowance-seamline",
+      "title": "Understanding Seam Allowance & Seamline",
+      "skill": "Pattern Making",
       "status": "published theoretical objective in next-objective.json; local website state not verified",
-      "expectedSessions": 17
+      "expectedSessions": 18
     },
     "lastReportedStudy": {
-      "title": "Metal Basics: Hardness & Malleability",
-      "type": "short theoretical metal material basics",
-      "status": "both rounds reviewed; awaiting completion and selection",
+      "title": "Understanding Seam Allowance & Seamline",
+      "type": "short theoretical pattern making basics",
+      "status": "round 1 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -151,106 +151,40 @@
       "area": "auto",
       "learningFocus": "new topic"
     },
-    "continuationPoint": "Await learner confirmation of Objective 18 and mode/duration/optional area/new-review selection for Objective 19 before publishing.",
+    "continuationPoint": "Objective 19 — review round 1 independently answered questions, explain seam allowance and seamline, then present a short application and final knowledge check. Finalize the Obsidian note, recommend a rating, schedule adaptive review, and obtain confirmation and next selection.",
     "rounds": [
       {
         "number": 1,
-        "title": "Vorwissen — Metal Basics",
-        "status": "answered and reviewed",
+        "title": "Vorwissen — Seam Allowance & Seamline",
+        "status": "awaiting answers",
         "questions": [
-          "Was bedeutet es für dich, wenn ein Metall hart ist? Bedeutet hart auch automatisch unzerbrechlich?",
-          "Stell dir zwei gleich dicke Metallstreifen vor: A lässt sich dauerhaft biegen, B bricht beim Biegen. Was sagt das über die Eigenschaften der beiden Materialien aus?",
-          "Welche Materialeigenschaften wären dir bei einem selbst entworfenen Ring oder einer Gürtelschnalle wichtig? Begründe deine Auswahl."
+          "Was verstehst du unter einer Nahtzugabe (Seam Allowance) und wozu braucht man sie?",
+          "Du willst zwei Stoffstücke zusammennähen. Was ist deiner Meinung nach der Unterschied zwischen der Schnittkante (Cutting Edge) und der Nahtlinie (Seamline)?",
+          "Du möchtest zwei Stoffstreifen verbinden. Beide sind 10 cm breit und du nähst sie rechts auf rechts mit einer Nahtzugabe von 1 cm pro Stoffstück zusammen. Wie breit ist das Ganze nach dem Auseinanderklappen?"
         ],
-        "answers": [
-          "Hard does not mean unbreakable; believed hardness means less bendable, and bendable metal may still be robust.",
-          "Interpreted the bending and breaking strips as softer/stretchier versus harder/thinner metal (both labelled B in response; likely intended A then B).",
-          "Ring should retain shape; buckle should resist breaking."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "partial",
-            "learning": "Correct: hardness does not imply unbreakability. Hardness concerns local permanent deformation (indentation/scratch depending on test), not directly overall bendability or stiffness."
-          },
-          {
-            "q": 2,
-            "assessment": "partial",
-            "learning": "A demonstrates permanent deformation; B may exhibit brittle fracture if it breaks with little plastic deformation. No hardness ranking or thickness difference can be inferred; strips were specified equal thickness."
-          },
-          {
-            "q": 3,
-            "assessment": "correct intention",
-            "learning": "Form stability and resistance to breakage are relevant; component geometry, yield strength and toughness matter, not hardness alone."
-          }
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Anwendung & Final Knowledge Check",
-        "status": "answered and reviewed",
-        "questions": [
-          "Du möchtest ein Metallblech zu einer erhabenen Schmuckoberfläche umformen, ohne dass es dabei bricht. Welche Eigenschaft ist dafür besonders hilfreich?",
-          "Eine Gürtelschnalle widersteht Kratzern gut, kann bei einem Stoss aber brechen. Welche Eigenschaft hat sie vermutlich, welche fehlt ihr möglicherweise?",
-          "Erkläre den Unterschied zwischen Hardness und Ductility in eigenen Worten."
-        ],
-        "answers": [
-          "Malleability.",
-          "The buckle possesses hardness but lacks toughness.",
-          "Hardness is resistance to scratches and indentation; ductility is permanent formability under tension."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "correct",
-            "learning": "Malleability aids permanent forming under compression without fracture."
-          },
-          {
-            "q": 2,
-            "assessment": "correct",
-            "learning": "The example suggests high hardness and possibly low toughness; fracture depends on geometry, material state and load as well."
-          },
-          {
-            "q": 3,
-            "assessment": "correct with minor terminology refinement",
-            "learning": "Ductility measures the ability to plastically deform under tension before fracture, distinct from hardness."
-          }
-        ]
+        "answers": [],
+        "feedback": null
       }
     ],
     "deferredObjectives": [],
     "objective": {
-      "id": "production-knowledge-018-metal-hardness-malleability",
-      "expectedSessions": 17,
-      "skill": "Production Knowledge",
-      "title": "Metal Basics: Hardness & Malleability",
+      "id": "pattern-making-019-seam-allowance-seamline",
+      "expectedSessions": 18,
+      "skill": "Pattern Making",
+      "title": "Understanding Seam Allowance & Seamline",
       "practical": false,
       "durationClass": "Kurz",
       "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
       "steps": [
-        "Beantworte eine kurze Vorwissensrunde zu Härte, Verformbarkeit und Sprödigkeit von Metallen.",
-        "Unterscheide Härte, Malleability und Ductility anhand einfacher hypothetischer Beispiele aus Schmuck und Fashion-Hardware.",
-        "Beantworte eine kurze Anwendungs- und Abschlussrunde. Keine Werkzeuge oder Metallproben nötig; laufende Obsidian-Notiz wird vervollständigt."
+        "Beantworte eine kurze Vorwissensrunde zu Nahtzugabe, Schnittkante und Nahtlinie.",
+        "Verstehe, wie sich Nahtzugaben auf Schnittmuster, die fertigen Masse und das Zusammennähen auswirken; unterscheide Nahtzugabe von Bewegungszugabe.",
+        "Beantworte eine kurze Anwendungs- und Abschlussrunde. Keine Materialien oder Nähmaschine erforderlich."
       ],
-      "rationale": "Kurzes neues Material-Objective für Metallbearbeitung und Hardware. Ergänzt die bisherigen textilen Grundlagen und baut erste Begriffe zur späteren Materialauswahl auf. Zwei kompakte theoretische Fragerunden; reine Theorie ohne handwerkliche Ausführung."
+      "rationale": "Neues kurzes Schnittmuster-Grundlagenthema als Vorbereitung auf maschinelles Nähen und eigene Kleidungsprojekte. Zwei kompakte theoretische Fragerunden; getrennt von den später geplanten Wiederholungen."
     },
     "obsidianNote": {
-      "path": "fshin/metalworking/Metal Hardness and Malleability.md",
-      "status": "finalized knowledge note committed to private vault; local sync not verified"
-    },
-    "assessment": {
-      "recommendedRating": 3,
-      "ratingLabel": "Mit wenig Hilfe geschafft",
-      "ratingScale": "Creative OS website option index, zero-based",
-      "status": "recommendation only; learner has not confirmed rating or completion",
-      "strengths": [
-        "Corrected initial confusion between hardness and overall bendability",
-        "Correct final application of malleability, hardness, toughness and ductility"
-      ],
-      "review": [
-        "Hardness versus stiffness and strength",
-        "Ductility versus malleability in forming processes"
-      ]
+      "path": "fshin/pattern making/Seam Allowance and Seamline.md",
+      "status": "initial note created in private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -489,6 +423,10 @@
     {
       "date": "2026-12-28",
       "event": "Made ongoing adaptive spaced review mandatory for every learned topic and initialized flexible review windows for known completed and recovered material, preserving existing review queue and active objective."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Learner confirmed Objective 18 rating 3; adaptive review window remains 2026-12-31 to 2027-01-04. Learner explicitly chose a short theoretical new topic, so published Objective 19 seam allowance and seamline, created initial note and started prior knowledge round. Existing pending review topics retained."
     }
   ],
   "completedObjectives": [
@@ -1449,6 +1387,114 @@
         "status": "finalized knowledge note committed to private vault; local sync not verified"
       },
       "nextPreferredMode": null
+    },
+    {
+      "objective": {
+        "id": "production-knowledge-018-metal-hardness-malleability",
+        "expectedSessions": 17,
+        "skill": "Production Knowledge",
+        "title": "Metal Basics: Hardness & Malleability",
+        "practical": false,
+        "durationClass": "Kurz",
+        "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
+        "steps": [
+          "Beantworte eine kurze Vorwissensrunde zu Härte, Verformbarkeit und Sprödigkeit von Metallen.",
+          "Unterscheide Härte, Malleability und Ductility anhand einfacher hypothetischer Beispiele aus Schmuck und Fashion-Hardware.",
+          "Beantworte eine kurze Anwendungs- und Abschlussrunde. Keine Werkzeuge oder Metallproben nötig; laufende Obsidian-Notiz wird vervollständigt."
+        ],
+        "rationale": "Kurzes neues Material-Objective für Metallbearbeitung und Hardware. Ergänzt die bisherigen textilen Grundlagen und baut erste Begriffe zur späteren Materialauswahl auf. Zwei kompakte theoretische Fragerunden; reine Theorie ohne handwerkliche Ausführung."
+      },
+      "number": 18,
+      "completedAt": "2026-12-28",
+      "rating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "rounds": [
+        {
+          "number": 1,
+          "title": "Vorwissen — Metal Basics",
+          "status": "answered and reviewed",
+          "questions": [
+            "Was bedeutet es für dich, wenn ein Metall hart ist? Bedeutet hart auch automatisch unzerbrechlich?",
+            "Stell dir zwei gleich dicke Metallstreifen vor: A lässt sich dauerhaft biegen, B bricht beim Biegen. Was sagt das über die Eigenschaften der beiden Materialien aus?",
+            "Welche Materialeigenschaften wären dir bei einem selbst entworfenen Ring oder einer Gürtelschnalle wichtig? Begründe deine Auswahl."
+          ],
+          "answers": [
+            "Hard does not mean unbreakable; believed hardness means less bendable, and bendable metal may still be robust.",
+            "Interpreted the bending and breaking strips as softer/stretchier versus harder/thinner metal (both labelled B in response; likely intended A then B).",
+            "Ring should retain shape; buckle should resist breaking."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "partial",
+              "learning": "Correct: hardness does not imply unbreakability. Hardness concerns local permanent deformation (indentation/scratch depending on test), not directly overall bendability or stiffness."
+            },
+            {
+              "q": 2,
+              "assessment": "partial",
+              "learning": "A demonstrates permanent deformation; B may exhibit brittle fracture if it breaks with little plastic deformation. No hardness ranking or thickness difference can be inferred; strips were specified equal thickness."
+            },
+            {
+              "q": 3,
+              "assessment": "correct intention",
+              "learning": "Form stability and resistance to breakage are relevant; component geometry, yield strength and toughness matter, not hardness alone."
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Anwendung & Final Knowledge Check",
+          "status": "answered and reviewed",
+          "questions": [
+            "Du möchtest ein Metallblech zu einer erhabenen Schmuckoberfläche umformen, ohne dass es dabei bricht. Welche Eigenschaft ist dafür besonders hilfreich?",
+            "Eine Gürtelschnalle widersteht Kratzern gut, kann bei einem Stoss aber brechen. Welche Eigenschaft hat sie vermutlich, welche fehlt ihr möglicherweise?",
+            "Erkläre den Unterschied zwischen Hardness und Ductility in eigenen Worten."
+          ],
+          "answers": [
+            "Malleability.",
+            "The buckle possesses hardness but lacks toughness.",
+            "Hardness is resistance to scratches and indentation; ductility is permanent formability under tension."
+          ],
+          "feedback": [
+            {
+              "q": 1,
+              "assessment": "correct",
+              "learning": "Malleability aids permanent forming under compression without fracture."
+            },
+            {
+              "q": 2,
+              "assessment": "correct",
+              "learning": "The example suggests high hardness and possibly low toughness; fracture depends on geometry, material state and load as well."
+            },
+            {
+              "q": 3,
+              "assessment": "correct with minor terminology refinement",
+              "learning": "Ductility measures the ability to plastically deform under tension before fracture, distinct from hardness."
+            }
+          ]
+        }
+      ],
+      "assessment": {
+        "recommendedRating": 3,
+        "ratingLabel": "Mit wenig Hilfe geschafft",
+        "ratingScale": "Creative OS website option index, zero-based",
+        "status": "confirmed by learner",
+        "strengths": [
+          "Corrected initial confusion between hardness and overall bendability",
+          "Correct final application of malleability, hardness, toughness and ductility"
+        ],
+        "review": [
+          "Hardness versus stiffness and strength",
+          "Ductility versus malleability in forming processes"
+        ],
+        "confirmedRating": 3,
+        "confirmedAt": "2026-12-28"
+      },
+      "obsidianNote": {
+        "path": "fshin/metalworking/Metal Hardness and Malleability.md",
+        "status": "finalized knowledge note committed to private vault; local sync not verified"
+      },
+      "nextPreferredMode": "theoretical"
     }
   ],
   "reviewSchedule": {
@@ -1540,7 +1586,7 @@
         "objectiveNumber": 18,
         "topic": "Metal Basics: Hardness & Malleability",
         "initialRating": 3,
-        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialRatingStatus": "confirmed",
         "initialStudyAt": "2026-12-28",
         "lastReviewedAt": null,
         "reviewCount": 0,
@@ -1553,7 +1599,7 @@
           "Hardness versus stiffness and strength",
           "Ductility versus malleability in forming processes"
         ],
-        "status": "pending completion confirmation"
+        "status": "pending"
       },
       {
         "id": "recovered-1",
