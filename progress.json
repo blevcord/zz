@@ -86,6 +86,47 @@
         "notes": "Ranges indicate scope, never deadlines or minimum time commitments. The assistant selects a suitable objective within learner-selected mode and length, honoring optional area/new-review preference, skill progression, and available materials. Long objectives use meaningful milestones and checkpoints; one active objective at a time. No forced prolonging. Learner can adapt scope if needed."
       },
       "websiteCompatibility": "Keep existing expectedSessions counter semantics (completed objective count, not duration). Add actual duration class and scope separately to next-objective.json for new objectives, and include scope in objective rationale or steps so it remains visible; no frontend change requested."
+    },
+    "spacedReviewMethod": {
+      "enabled": true,
+      "principle": "Every newly learned topic must remain in a durable review schedule even after a high completion rating. Completion is not mastery or removal from review.",
+      "timeBasis": "Flexible calendar-day target windows; not deadlines or reminders. Re-evaluate at every objective selection and after meaningful sessions. Avoid immediate back-to-back review of the same topic unless necessary to support the current learning step.",
+      "initialWindows": [
+        {
+          "ratings": [
+            0,
+            1,
+            2
+          ],
+          "days": [
+            1,
+            3
+          ]
+        },
+        {
+          "ratings": [
+            3
+          ],
+          "days": [
+            3,
+            7
+          ]
+        },
+        {
+          "ratings": [
+            4,
+            5
+          ],
+          "days": [
+            7,
+            14
+          ]
+        }
+      ],
+      "selection": "When focus is Auto, actively consider due or weak foundational review topics before selecting a new topic; choose a balanced mix with new learning. When focus is Review, prioritize weak or oldest overdue topics that fit the learner's selected mode, duration and area. When focus is New Topic, respect that choice and retain any pending review for later; optionally include a brief relevant recall question where useful. Never force review in consecutive objectives or override an explicit selection.",
+      "method": "Use unaided active recall, changed examples, practical application or transfer instead of simply re-reading notes or repeating identical questions. Assess retention independently from initial completion. Update each topic's lastReviewedAt, result, reviewCount and nextTargetWindow after a meaningful retrieval check. Record recurring weaknesses and review strengths. Preserve the original objective rating.",
+      "adaptation": "After successful recall lengthen the interval progressively (roughly one to two weeks, then two to four weeks, then one to three months); after difficulty shorten it to roughly one to three days and reteach as needed. Keep later reviews even for very secure topics. No fixed minimum duration or deadlines.",
+      "persistence": "Maintain reviewSchedule.entries for every completed objective and recovered learning topic and add new entries upon assessment/completion; do not drop legacy reviewQueue entries. On a resumed chat, read progress.json and follow this plan. The website is not a timer or automated scheduler; the study assistant applies this workflow when selecting and reviewing objectives."
     }
   },
   "objectiveFile": "next-objective.json",
@@ -444,6 +485,10 @@
     {
       "date": "2026-12-28",
       "event": "Objective 18 final round reviewed; all three answers correct with minor ductility terminology refinement. Finalized private note. Recommended Mit wenig Hilfe geschafft; awaiting confirmation and next objective selection."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Made ongoing adaptive spaced review mandatory for every learned topic and initialized flexible review windows for known completed and recovered material, preserving existing review queue and active objective."
     }
   ],
   "completedObjectives": [
@@ -1405,5 +1450,180 @@
       },
       "nextPreferredMode": null
     }
-  ]
+  ],
+  "reviewSchedule": {
+    "version": 1,
+    "updatedAt": "2026-12-28",
+    "note": "Target windows are flexible learning-planning guidance only. Older incomplete history is represented by recovered topics and legacy reviewQueue; expand as further past material becomes known.",
+    "entries": [
+      {
+        "id": "objective-14",
+        "objectiveNumber": 14,
+        "topic": "Raf Simons AW01/02 — Riot! Riot! Riot!",
+        "initialRating": 3,
+        "initialStudyAt": "2026-12-27",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2026-12-30",
+          "to": "2027-01-03"
+        },
+        "focus": [
+          "Richey Edwards and Manic Street Preachers",
+          "Grounding interpretations in visual evidence",
+          "Asymmetrical balance in specific examples",
+          "Modularity vs deconstruction vs reconstruction",
+          "Differential stretch terminology"
+        ],
+        "status": "pending"
+      },
+      {
+        "id": "objective-15",
+        "objectiveNumber": 15,
+        "topic": "Understanding Visual Composition",
+        "initialRating": 4,
+        "initialStudyAt": "2026-12-27",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2027-01-03",
+          "to": "2027-01-10"
+        },
+        "focus": [
+          "Recall the Gestalt principle of proximity by name; applied intuitively in round 2"
+        ],
+        "status": "pending"
+      },
+      {
+        "id": "objective-16",
+        "objectiveNumber": 16,
+        "topic": "Understanding Grainline & Bias",
+        "initialRating": 2,
+        "initialStudyAt": "2026-12-27",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2026-12-28",
+          "to": "2026-12-30"
+        },
+        "focus": [
+          "True bias (45-degree direction) versus bias cut (cutting method)",
+          "Independent example of grain direction and garment behaviour",
+          "Repeat textile directions and compare actual fabric samples when practical"
+        ],
+        "status": "pending"
+      },
+      {
+        "id": "objective-17",
+        "objectiveNumber": 17,
+        "topic": "Understanding Texture & Surface",
+        "initialRating": 4,
+        "initialStudyAt": "2026-12-27",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2027-01-03",
+          "to": "2027-01-10"
+        },
+        "focus": [
+          "Terminology: subtractive versus subjective; deconstruction not necessarily subtractive",
+          "Actual handfeel versus visible surface characteristics; later practical surface studies"
+        ],
+        "status": "pending"
+      },
+      {
+        "id": "objective-18",
+        "objectiveNumber": 18,
+        "topic": "Metal Basics: Hardness & Malleability",
+        "initialRating": 3,
+        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialStudyAt": "2026-12-28",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2026-12-31",
+          "to": "2027-01-04"
+        },
+        "focus": [
+          "Hardness versus stiffness and strength",
+          "Ductility versus malleability in forming processes"
+        ],
+        "status": "pending completion confirmation"
+      },
+      {
+        "id": "recovered-1",
+        "topic": "Understanding Jersey",
+        "initialRating": 2,
+        "initialStudyAt": null,
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2026-12-28",
+          "to": "2027-01-04"
+        },
+        "focus": [
+          "Textile structures",
+          "Relationship between yarn thickness and gauge",
+          "Fibre properties"
+        ],
+        "status": "pending; prior study date unknown; prioritize diagnostic retrieval"
+      },
+      {
+        "id": "recovered-2",
+        "topic": "Junya Watanabe FW18 Mens Look 27",
+        "initialRating": null,
+        "initialStudyAt": null,
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2026-12-28",
+          "to": "2027-01-04"
+        },
+        "focus": [
+          "Shoes",
+          "Proportions"
+        ],
+        "status": "pending; prior study date unknown; prioritize diagnostic retrieval"
+      },
+      {
+        "id": "recovered-3",
+        "topic": "Ann Demeulemeester FW17 Mens Look 19",
+        "initialRating": null,
+        "initialStudyAt": null,
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2026-12-28",
+          "to": "2027-01-04"
+        },
+        "focus": [],
+        "status": "pending; prior study date unknown; prioritize diagnostic retrieval"
+      },
+      {
+        "id": "recovered-4",
+        "topic": "Running stitch and embroidery practice",
+        "initialRating": null,
+        "initialStudyAt": null,
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2026-12-28",
+          "to": "2027-01-04"
+        },
+        "focus": [
+          "Thread tension and stitch consistency"
+        ],
+        "status": "pending; prior study date unknown; prioritize diagnostic retrieval"
+      }
+    ]
+  }
 }
