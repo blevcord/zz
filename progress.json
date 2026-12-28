@@ -90,226 +90,61 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "paused_after_completion",
+    "status": "active",
     "configuredObjective": {
-      "id": "surface-design-017-texture-surface",
-      "title": "Understanding Texture & Surface",
-      "skill": "Surface Design",
-      "status": "completed and archived; next-objective.json intentionally unchanged pending mode choice; no new active objective",
-      "expectedSessions": 16
+      "id": "production-knowledge-018-metal-hardness-malleability",
+      "title": "Metal Basics: Hardness & Malleability",
+      "skill": "Production Knowledge",
+      "status": "published theoretical objective in next-objective.json; local website state not verified",
+      "expectedSessions": 17
     },
     "lastReportedStudy": {
-      "title": "Understanding Texture & Surface",
-      "type": "theoretical surface design",
-      "status": "completed, rating confirmed, learning session paused at learner request",
+      "title": "Metal Basics: Hardness & Malleability",
+      "type": "short theoretical metal material basics",
+      "status": "round 1 awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 17 already completed and archived. Await Objective 18 selection: practical/theoretical/end for today, learner-selected duration, optional area and new topic/repetition/auto. No automatic random duration. When selected, create private Obsidian initial note, publish and checkpoint. Do not count Objective 17 again.",
+    "learnerSelection": {
+      "mode": "theoretical",
+      "durationClass": "Kurz",
+      "area": "auto",
+      "learningFocus": "new topic"
+    },
+    "continuationPoint": "Objective 18 — Round 1 prior knowledge on hardness, ductility/formability and hardware properties; await answers and explain concepts, then short application/final round.",
     "rounds": [
       {
         "number": 1,
-        "title": "Vorwissen — Texture & Surface",
-        "status": "answered and reviewed",
+        "title": "Vorwissen — Metal Basics",
+        "status": "awaiting answers",
         "questions": [
-          "Was verstehst du unter Texture und inwiefern unterscheidet sie sich von einem Pattern?",
-          "Stell dir zwei komplett schwarze Oberteile vor: eines aus grobem Strick, eines aus glattem, glänzendem Stoff. Wie könnten sie unterschiedlich wirken, obwohl ihre Farbe gleich ist?",
-          "Was bedeutet Textural Contrast und wie könntest du ihn bei einem eigenen Outfit oder Piece einsetzen?",
-          "Kannst du auf einem Foto immer zuverlässig erkennen, wie sich der Stoff anfühlt? Warum oder warum nicht?"
+          "Was bedeutet es für dich, wenn ein Metall hart ist? Bedeutet hart auch automatisch unzerbrechlich?",
+          "Stell dir zwei gleich dicke Metallstreifen vor: A lässt sich dauerhaft biegen, B bricht beim Biegen. Was sagt das über die Eigenschaften der beiden Materialien aus?",
+          "Welche Materialeigenschaften wären dir bei einem selbst entworfenen Ring oder einer Gürtelschnalle wichtig? Begründe deine Auswahl."
         ],
-        "answers": [
-          "Texture includes depth and surface; pattern describes a 2D appearance such as a drawing.",
-          "Glossy feels showier; knitwear may feel classy and understated.",
-          "A knitted sweater contrasted with a shiny Moncler jacket creates textural contrast.",
-          "Not always; experience helps make an informed estimate about tactile properties from appearance."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "mostly correct",
-            "learning": "Texture describes actual or implied surface qualities. A pattern is an organized design or motif and may also be three-dimensional (e.g. cable knit); a flat image can imply texture."
-          },
-          {
-            "q": 2,
-            "assessment": "strong interpretation",
-            "learning": "Material texture and reflectivity can alter perceived character within identical color palettes. Showiness, craftsmanship and restraint are context-dependent interpretations."
-          },
-          {
-            "q": 3,
-            "assessment": "correct independent example",
-            "learning": "Contrasting coarse knit and shiny outerwear creates visual and potentially tactile contrast without relying on hue differences."
-          },
-          {
-            "q": 4,
-            "assessment": "correct",
-            "learning": "Experience supports inference, but a photograph alone cannot establish actual tactile properties, fibre composition or thickness reliably."
-          }
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Visual Texture vs. Tactile Texture — Surface Manipulation",
-        "status": "answered and reviewed",
-        "questions": [
-          "Drei schwarze Denimflächen: A zeigt den fotorealistischen Print eines ausgefransten Lochs, B hat ein tatsächlich ausgefranstes Loch, C zeigt ein Lochmotiv aus erhabener Stickerei. Welche besitzen eine echte fühlbare Veränderung der Oberfläche, welche nur eine bildliche Illusion des Lochs?",
-          "Wenn seitliches Licht auf die drei Stoffflächen fällt, bei welchen würdest du echte Schatten durch die veränderte Oberflächenstruktur erwarten? Warum?",
-          "Wenn du ein Piece gestalten willst, das abgenutzt aussieht, aber strukturell möglichst intakt bleiben soll, welche der drei Techniken würdest du wählen und warum?"
-        ],
-        "answers": [
-          "B and C are tactile, A is not.",
-          "C because the raised added layer casts small shadows.",
-          "Would deliberately distress the piece; if distressing compromised its stability, would repair it and use visible mending as an intentional design effect."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "correct with nuance",
-            "learning": "B and C create actual relief or physical change; the printed hole remains an illusion, though ink or print layers can have their own handfeel."
-          },
-          {
-            "q": 2,
-            "assessment": "partial",
-            "learning": "Raised embroidery casts shadows; actual frayed edges and threads may also cast shadows under directional light."
-          },
-          {
-            "q": 3,
-            "assessment": "strong independent design transfer",
-            "learning": "A printed illusion is a direct way to retain the fabric's integrity. Deliberate distressing followed by visible mending is an original alternative combining subtractive and additive surface design; repairs can improve stability but do not guarantee original strength."
-          }
-        ]
-      },
-      {
-        "number": 3,
-        "title": "Texture in Visual Art — Dürer & Van Gogh",
-        "status": "answered and reviewed",
-        "questions": [
-          "Vergleiche Dürers Feldhasen und Van Goghs Sonnenblumen. Bei welchem Werk entsteht die dargestellte Textur hauptsächlich durch optische Illusion, und bei welchem ist die aufgetragene Farbe selbst Teil der tatsächlichen Oberflächenstruktur? Begründe anhand der Bilddetails.",
-          "Wenn Van Goghs Gemälde als flaches Poster reproduziert wird, welche Aspekte der Textur bleiben erhalten und welche gehen verloren?",
-          "Wie könntest du den Unterschied zwischen diesen beiden Ansätzen auf die Gestaltung eines eigenen Kleidungsstücks oder Artworks übertragen?"
-        ],
-        "references": [
-          {
-            "artist": "Albrecht Dürer",
-            "title": "Feldhase",
-            "year": 1502,
-            "reference": "https://sammlungenonline.albertina.at/objects/39222/feldhase"
-          },
-          {
-            "artist": "Vincent van Gogh",
-            "title": "Sunflowers",
-            "year": 1888,
-            "reference": "https://www.nationalgallery.org.uk/paintings/vincent-van-gogh-sunflowers"
-          },
-          {
-            "topic": "Impasto",
-            "reference": "https://www.nationalgallery.org.uk/paintings/glossary/impasto"
-          }
-        ],
-        "answers": [
-          "A creates an optical illusion; B uses applied paint.",
-          "Brushstrokes remain visually because the thick original paint and its shadows are visible in the reproduction, not physically retained.",
-          "Use a thick paint layer, genuine distressing, or printed distressing according to the intended effect."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "correct",
-            "learning": "Dürer depicts fur through fine painted detail; van Gogh's impasto creates actual paint relief in addition to visual texture. Both artworks have a physical substrate."
-          },
-          {
-            "q": 2,
-            "assessment": "strong",
-            "learning": "A flat reproduction retains photographed marks, colors and shadows, but not the original relief or illumination-dependent shadows."
-          },
-          {
-            "q": 3,
-            "assessment": "correct transfer",
-            "learning": "Printed distressing imitates surface effects visually; actual distressing, raised stitches or thick paint physically modify the surface."
-          }
-        ],
-        "additionalLearning": [
-          "Trompe-l'œil: visual illusion of a real or three-dimensional subject.",
-          "Impasto: thickly built-up paint producing a physical relief."
-        ]
-      },
-      {
-        "number": 4,
-        "title": "Final Knowledge Check",
-        "status": "answered and reviewed",
-        "questions": [
-          "Erkläre den Unterschied zwischen Visual Texture und Tactile Texture anhand eines eigenen Beispiels.",
-          "Was ist der Unterschied zwischen Additive und Subtractive Surface Design? Nenne je eine Technik.",
-          "Was bedeuten Trompe-l'œil und Impasto?",
-          "Du entwirfst ein vollständig schwarzes Oberteil und möchtest einen Focal Point erzeugen, ohne die Farbe zu verändern. Wie würdest du Texture dafür gezielt einsetzen?"
-        ],
-        "answers": [
-          "Actual versus printed distressing; an actual tear has physical tactile qualities, while the printed tear is a visual illusion.",
-          "Additive adds material, e.g. embroidery, patches and print; subtractive removes material, e.g. distressing or deconstruction.",
-          "Trompe-l'œil is an illusion making something seem three-dimensional; impasto is thickly applied paint.",
-          "Would cluster several small distressed areas at one point or use embroidered detailing such as a stitched hoodie logo."
-        ],
-        "feedback": [
-          {
-            "q": 1,
-            "assessment": "correct",
-            "learning": "The hole represented by a print is visual, while a physical tear changes surface structure. Note that the ink layer itself may have tactile qualities."
-          },
-          {
-            "q": 2,
-            "assessment": "correct with vocabulary clarification",
-            "learning": "Additive/subtractive distinction correct; conventional print adds ink. Deconstruction need not remove material and can involve rearrangement. Correct English term: subtractive."
-          },
-          {
-            "q": 3,
-            "assessment": "correct",
-            "learning": "Trompe-l'œil imitates a real or spatial object; impasto builds up a physical paint relief."
-          },
-          {
-            "q": 4,
-            "assessment": "strong independent application",
-            "learning": "Concentrated small distressed areas or raised embroidery create localized texture contrast and visual weight; proximity groups individual details into a focal area. Connects previous composition learning."
-          }
-        ]
+        "answers": [],
+        "feedback": null
       }
     ],
     "deferredObjectives": [],
     "objective": {
-      "id": "surface-design-017-texture-surface",
-      "expectedSessions": 16,
-      "skill": "Surface Design",
-      "title": "Understanding Texture & Surface",
+      "id": "production-knowledge-018-metal-hardness-malleability",
+      "expectedSessions": 17,
+      "skill": "Production Knowledge",
+      "title": "Metal Basics: Hardness & Malleability",
       "practical": false,
+      "durationClass": "Kurz",
+      "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
       "steps": [
-        "Beantworte eine kurze Vorwissensrunde zu Texture, Pattern, Oberflächenwirkung und Textural Contrast.",
-        "Vergleiche visuelle und haptische Textur, Lichtreflexion und Oberflächenstrukturen an bereitgestellten Material- und Kunstreferenzen.",
-        "Analysiere, wie Materialwahl, Oberflächenbearbeitung und Texturkontrast Visual Weight, Tiefe und Design Language verändern können.",
-        "Übertrage die Erkenntnisse auf Fashion und Visual Art; unterscheide sichtbare Eigenschaften von vermuteter Haptik und subjektiver Interpretation.",
-        "Schliesse das Objective mit einer kurzen Wissensrunde ab und ergänze die laufende Obsidian-Notiz. Kein Material und keine physische Arbeit erforderlich."
+        "Beantworte eine kurze Vorwissensrunde zu Härte, Verformbarkeit und Sprödigkeit von Metallen.",
+        "Unterscheide Härte, Malleability und Ductility anhand einfacher hypothetischer Beispiele aus Schmuck und Fashion-Hardware.",
+        "Beantworte eine kurze Anwendungs- und Abschlussrunde. Keine Werkzeuge oder Metallproben nötig; laufende Obsidian-Notiz wird vervollständigt."
       ],
-      "rationale": "Visueller Wechsel nach der konstruktiven Fadenlaufstudie. Vertieft bereits behandelten Textural Contrast und verbindet Patchwork, Materialwahrnehmung und Kompositionsgrundlagen mit Surface Design."
+      "rationale": "Kurzes neues Material-Objective für Metallbearbeitung und Hardware. Ergänzt die bisherigen textilen Grundlagen und baut erste Begriffe zur späteren Materialauswahl auf. Zwei kompakte theoretische Fragerunden; reine Theorie ohne handwerkliche Ausführung."
     },
     "obsidianNote": {
-      "path": "fshin/surface design/Texture and Surface.md",
-      "status": "finalized knowledge note committed to private vault; local sync not verified"
-    },
-    "assessment": {
-      "recommendedRating": 4,
-      "ratingLabel": "Selbstständig geschafft",
-      "ratingScale": "Creative OS website option index, zero-based",
-      "status": "confirmed by learner",
-      "strengths": [
-        "Distinguished implied and physical texture, including flat reproduction of real relief",
-        "Independently applied additive and subtractive methods through visible mending",
-        "Connected localized texture contrast and proximity to focal points in monochrome garments",
-        "Recalled trompe-l'œil and impasto"
-      ],
-      "review": [
-        "Terminology: subtractive versus subjective; deconstruction not necessarily subtractive",
-        "Actual handfeel versus visible surface characteristics; later practical surface studies"
-      ],
-      "confirmedRating": 4,
-      "confirmedAt": "2026-12-27"
-    },
-    "nextPreferredMode": null
+      "path": "fshin/metalworking/Metal Hardness and Malleability.md",
+      "status": "initial knowledge note created in connected private vault; local sync not verified"
+    }
   },
   "recoveredProgress": [
     {
@@ -527,6 +362,10 @@
     {
       "date": "2026-12-28",
       "event": "Learner clarified that they choose the duration themselves. Replaced automatic weighted draw with learner-selectable lengths; random only on explicit request."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Learner chose a short theoretical new topic, auto area. Created private initial note and published Objective 18 on metal hardness and malleability; round 1 initiated."
     }
   ],
   "completedObjectives": [
