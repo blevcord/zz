@@ -1,15 +1,15 @@
 {
-  "id": "surface-design-017-texture-surface",
-  "expectedSessions": 16,
-  "skill": "Surface Design",
-  "title": "Understanding Texture & Surface",
+  "id": "production-knowledge-018-metal-hardness-malleability",
+  "expectedSessions": 17,
+  "skill": "Production Knowledge",
+  "title": "Metal Basics: Hardness & Malleability",
   "practical": false,
+  "durationClass": "Kurz",
+  "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
   "steps": [
-    "Beantworte eine kurze Vorwissensrunde zu Texture, Pattern, Oberflächenwirkung und Textural Contrast.",
-    "Vergleiche visuelle und haptische Textur, Lichtreflexion und Oberflächenstrukturen an bereitgestellten Material- und Kunstreferenzen.",
-    "Analysiere, wie Materialwahl, Oberflächenbearbeitung und Texturkontrast Visual Weight, Tiefe und Design Language verändern können.",
-    "Übertrage die Erkenntnisse auf Fashion und Visual Art; unterscheide sichtbare Eigenschaften von vermuteter Haptik und subjektiver Interpretation.",
-    "Schliesse das Objective mit einer kurzen Wissensrunde ab und ergänze die laufende Obsidian-Notiz. Kein Material und keine physische Arbeit erforderlich."
+    "Beantworte eine kurze Vorwissensrunde zu Härte, Verformbarkeit und Sprödigkeit von Metallen.",
+    "Unterscheide Härte, Malleability und Ductility anhand einfacher hypothetischer Beispiele aus Schmuck und Fashion-Hardware.",
+    "Beantworte eine kurze Anwendungs- und Abschlussrunde. Keine Werkzeuge oder Metallproben nötig; laufende Obsidian-Notiz wird vervollständigt."
   ],
-  "rationale": "Visueller Wechsel nach der konstruktiven Fadenlaufstudie. Vertieft bereits behandelten Textural Contrast und verbindet Patchwork, Materialwahrnehmung und Kompositionsgrundlagen mit Surface Design."
+  "rationale": "Kurzes neues Material-Objective für Metallbearbeitung und Hardware. Ergänzt die bisherigen textilen Grundlagen und baut erste Begriffe zur späteren Materialauswahl auf. Zwei kompakte theoretische Fragerunden; reine Theorie ohne handwerkliche Ausführung."
 }
