@@ -131,7 +131,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "awaiting_completion_confirmation",
     "configuredObjective": {
       "id": "pattern-making-019-seam-allowance-seamline",
       "title": "Understanding Seam Allowance & Seamline",
@@ -142,7 +142,7 @@
     "lastReportedStudy": {
       "title": "Understanding Seam Allowance & Seamline",
       "type": "short theoretical pattern making basics",
-      "status": "round 1 reviewed; final application round awaiting answers",
+      "status": "both rounds reviewed; awaiting completion and selection",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -151,7 +151,7 @@
       "area": "auto",
       "learningFocus": "new topic"
     },
-    "continuationPoint": "Objective 19 short — review final answers to cutting width, duplicate seam allowance, and ease. Assess; finalize private note and add structured spaced review entry; ask for rating confirmation and next objective selection.",
+    "continuationPoint": "Await learner confirmation of Objective 19 and preferred mode/duration/optional area/focus for Objective 20; update provisional review entry on confirmation.",
     "rounds": [
       {
         "number": 1,
@@ -188,14 +188,34 @@
       {
         "number": 2,
         "title": "Anwendung & Final Knowledge Check",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Ein rechteckiges Stoffteil soll nach dem Einnähen an beiden Seiten 30 cm breit sein. Du möchtest links und rechts jeweils 1,5 cm Nahtzugabe. Wie breit schneidest du das Teil zu?",
           "Ein Schnittmuster enthält die Nahtzugaben bereits. Was kann passieren, wenn du nochmals Nahtzugabe hinzufügst und danach mit dem vorgesehenen Nahtabstand von der neuen Schnittkante nähst?",
           "Dein Körperumfang an einer bestimmten Stelle beträgt 80 cm, das fertige Kleidungsstück misst dort 86 cm. Wie nennt man diese 6 cm Differenz und wieso sind sie keine Nahtzugabe?"
         ],
-        "answers": [],
-        "feedback": null
+        "answers": [
+          "Cut width 33 cm.",
+          "Ease increases, uncertain.",
+          "The difference is called ease."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct",
+            "learning": "30 + 1.5 + 1.5 = 33 cm."
+          },
+          {
+            "q": 2,
+            "assessment": "correct main consequence with qualification",
+            "learning": "If cut edges are moved outward and sewing offset remains unchanged, finished dimensions and ease can increase; seam compatibility may change."
+          },
+          {
+            "q": 3,
+            "assessment": "correct term; justification supplemented",
+            "learning": "Positive ease is the difference in finished garment and body measurements (6 cm here), not the allowance consumed by seam construction."
+          }
+        ]
       }
     ],
     "deferredObjectives": [],
@@ -216,7 +236,23 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/Seam Allowance and Seamline.md",
-      "status": "running note updated with calculations and ease; local sync not verified"
+      "status": "finalized knowledge note committed to private vault; local sync not verified"
+    },
+    "assessment": {
+      "recommendedRating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "recommendation only; learner has not confirmed rating or completion",
+      "strengths": [
+        "Correctly identifies seamline, cutting edge and seam allowance",
+        "Correct final cutting-width calculation",
+        "Recognizes ease and the effect of adding allowance twice"
+      ],
+      "review": [
+        "Convert between finished dimensions and cut dimensions",
+        "Distinguish seam allowance and ease with changed examples",
+        "Later practical seam construction and measuring finished width"
+      ]
     }
   },
   "recoveredProgress": [
@@ -304,6 +340,10 @@
     },
     {
       "topic": "Metal properties: hardness versus stiffness and strength; ductility versus malleability in forming processes",
+      "priority": "review later"
+    },
+    {
+      "topic": "Seam allowance, seamline and ease: finished vs cut dimensions and later machine-sewing application",
       "priority": "review later"
     }
   ],
@@ -463,6 +503,10 @@
     {
       "date": "2026-12-28",
       "event": "Objective 19 prior knowledge reviewed: seam allowance and cutting edge definitions correct, allowance calculation corrected (18 cm), ease distinguished. Final application round begun."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Objective 19 final application reviewed; correct 33 cm cut width, understood extra allowance may increase ease, identified ease with rationale supplemented. Finalized note, recommended rating 3, and added provisional spaced review window 2026-12-31 to 2027-01-04. Awaiting learner confirmation."
     }
   ],
   "completedObjectives": [
@@ -1705,6 +1749,27 @@
           "Thread tension and stitch consistency"
         ],
         "status": "pending; prior study date unknown; prioritize diagnostic retrieval"
+      },
+      {
+        "id": "objective-19",
+        "objectiveNumber": 19,
+        "topic": "Understanding Seam Allowance & Seamline",
+        "initialRating": 3,
+        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialStudyAt": "2026-12-28",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2026-12-31",
+          "to": "2027-01-04"
+        },
+        "focus": [
+          "Convert between finished dimensions and cut dimensions",
+          "Distinguish seam allowance and ease with changed examples",
+          "Later practical seam construction and measuring finished width"
+        ],
+        "status": "pending completion confirmation"
       }
     ]
   }
