@@ -101,7 +101,7 @@
     "lastReportedStudy": {
       "title": "Metal Basics: Hardness & Malleability",
       "type": "short theoretical metal material basics",
-      "status": "round 1 awaiting answers",
+      "status": "round 1 reviewed; round 2 final check awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -110,16 +110,48 @@
       "area": "auto",
       "learningFocus": "new topic"
     },
-    "continuationPoint": "Objective 18 — Round 1 prior knowledge on hardness, ductility/formability and hardware properties; await answers and explain concepts, then short application/final round.",
+    "continuationPoint": "Objective 18 short — final application round 2; review answers and conclude with rating recommendation, finalized initial Obsidian note, then ask mode/duration/focus selection.",
     "rounds": [
       {
         "number": 1,
         "title": "Vorwissen — Metal Basics",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Was bedeutet es für dich, wenn ein Metall hart ist? Bedeutet hart auch automatisch unzerbrechlich?",
           "Stell dir zwei gleich dicke Metallstreifen vor: A lässt sich dauerhaft biegen, B bricht beim Biegen. Was sagt das über die Eigenschaften der beiden Materialien aus?",
           "Welche Materialeigenschaften wären dir bei einem selbst entworfenen Ring oder einer Gürtelschnalle wichtig? Begründe deine Auswahl."
+        ],
+        "answers": [
+          "Hard does not mean unbreakable; believed hardness means less bendable, and bendable metal may still be robust.",
+          "Interpreted the bending and breaking strips as softer/stretchier versus harder/thinner metal (both labelled B in response; likely intended A then B).",
+          "Ring should retain shape; buckle should resist breaking."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "partial",
+            "learning": "Correct: hardness does not imply unbreakability. Hardness concerns local permanent deformation (indentation/scratch depending on test), not directly overall bendability or stiffness."
+          },
+          {
+            "q": 2,
+            "assessment": "partial",
+            "learning": "A demonstrates permanent deformation; B may exhibit brittle fracture if it breaks with little plastic deformation. No hardness ranking or thickness difference can be inferred; strips were specified equal thickness."
+          },
+          {
+            "q": 3,
+            "assessment": "correct intention",
+            "learning": "Form stability and resistance to breakage are relevant; component geometry, yield strength and toughness matter, not hardness alone."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Anwendung & Final Knowledge Check",
+        "status": "awaiting answers",
+        "questions": [
+          "Du möchtest ein Metallblech zu einer erhabenen Schmuckoberfläche umformen, ohne dass es dabei bricht. Welche Eigenschaft ist dafür besonders hilfreich?",
+          "Eine Gürtelschnalle widersteht Kratzern gut, kann bei einem Stoss aber brechen. Welche Eigenschaft hat sie vermutlich, welche fehlt ihr möglicherweise?",
+          "Erkläre den Unterschied zwischen Hardness und Ductility in eigenen Worten."
         ],
         "answers": [],
         "feedback": null
@@ -143,7 +175,7 @@
     },
     "obsidianNote": {
       "path": "fshin/metalworking/Metal Hardness and Malleability.md",
-      "status": "initial knowledge note created in connected private vault; local sync not verified"
+      "status": "running note updated with metal property distinctions and applications; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -366,6 +398,10 @@
     {
       "date": "2026-12-28",
       "event": "Learner chose a short theoretical new topic, auto area. Created private initial note and published Objective 18 on metal hardness and malleability; round 1 initiated."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Reviewed prior knowledge of hardness, permanent bending, brittleness and hardware selection; distinguished material properties and began short final application round."
     }
   ],
   "completedObjectives": [
