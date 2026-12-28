@@ -142,7 +142,7 @@
     "lastReportedStudy": {
       "title": "Understanding Seam Allowance & Seamline",
       "type": "short theoretical pattern making basics",
-      "status": "round 1 awaiting answers",
+      "status": "round 1 reviewed; final application round awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -151,16 +151,48 @@
       "area": "auto",
       "learningFocus": "new topic"
     },
-    "continuationPoint": "Objective 19 — review round 1 independently answered questions, explain seam allowance and seamline, then present a short application and final knowledge check. Finalize the Obsidian note, recommend a rating, schedule adaptive review, and obtain confirmation and next selection.",
+    "continuationPoint": "Objective 19 short — review final answers to cutting width, duplicate seam allowance, and ease. Assess; finalize private note and add structured spaced review entry; ask for rating confirmation and next objective selection.",
     "rounds": [
       {
         "number": 1,
         "title": "Vorwissen — Seam Allowance & Seamline",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Was verstehst du unter einer Nahtzugabe (Seam Allowance) und wozu braucht man sie?",
           "Du willst zwei Stoffstücke zusammennähen. Was ist deiner Meinung nach der Unterschied zwischen der Schnittkante (Cutting Edge) und der Nahtlinie (Seamline)?",
           "Du möchtest zwei Stoffstreifen verbinden. Beide sind 10 cm breit und du nähst sie rechts auf rechts mit einer Nahtzugabe von 1 cm pro Stoffstück zusammen. Wie breit ist das Ganze nach dem Auseinanderklappen?"
+        ],
+        "answers": [
+          "Seam allowance is the distance between the cutting edge and seamline.",
+          "Cutting edge is where fabric ends; seamline is where seam is; assumed always parallel.",
+          "22 cm, uncertain."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct definition; purpose supplemented",
+            "learning": "The allowance provides fabric for seam construction and edge finishing."
+          },
+          {
+            "q": 2,
+            "assessment": "correct with qualification",
+            "learning": "A uniform allowance follows the seamline at a constant offset; allowance width can vary."
+          },
+          {
+            "q": 3,
+            "assessment": "incorrect",
+            "learning": "Finished opened width is 18 cm, because 1 cm of each 10 cm strip lies in the seam allowance on the reverse side."
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Anwendung & Final Knowledge Check",
+        "status": "awaiting answers",
+        "questions": [
+          "Ein rechteckiges Stoffteil soll nach dem Einnähen an beiden Seiten 30 cm breit sein. Du möchtest links und rechts jeweils 1,5 cm Nahtzugabe. Wie breit schneidest du das Teil zu?",
+          "Ein Schnittmuster enthält die Nahtzugaben bereits. Was kann passieren, wenn du nochmals Nahtzugabe hinzufügst und danach mit dem vorgesehenen Nahtabstand von der neuen Schnittkante nähst?",
+          "Dein Körperumfang an einer bestimmten Stelle beträgt 80 cm, das fertige Kleidungsstück misst dort 86 cm. Wie nennt man diese 6 cm Differenz und wieso sind sie keine Nahtzugabe?"
         ],
         "answers": [],
         "feedback": null
@@ -184,7 +216,7 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/Seam Allowance and Seamline.md",
-      "status": "initial note created in private vault; local sync not verified"
+      "status": "running note updated with calculations and ease; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -427,6 +459,10 @@
     {
       "date": "2026-12-28",
       "event": "Learner confirmed Objective 18 rating 3; adaptive review window remains 2026-12-31 to 2027-01-04. Learner explicitly chose a short theoretical new topic, so published Objective 19 seam allowance and seamline, created initial note and started prior knowledge round. Existing pending review topics retained."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Objective 19 prior knowledge reviewed: seam allowance and cutting edge definitions correct, allowance calculation corrected (18 cm), ease distinguished. Final application round begun."
     }
   ],
   "completedObjectives": [
