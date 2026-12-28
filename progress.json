@@ -33,7 +33,7 @@
     "theoryMethod": "Ask a short round of open-ended questions; learner answers independently; then give precise feedback, explanations and terminology before the next round. Avoid repeating already answered questions immediately.",
     "checkpointMethod": "After each answered round or meaningful practical session, update this file with concise learning-only notes, questions, answers, feedback, review topics and the exact continuation point. Keep next-objective.json unchanged until an objective transition is confirmed. Never create a second active objective; resolve discrepancies with the learner first. This repository is public: omit sensitive, identifying or unrelated personal details. Record the user's practical/theoretical preference after every completed objective; never unilaterally choose a mode for the next one.",
     "askPreferredModeBeforeEveryNextObjective": true,
-    "objectiveTransition": "After an objective is completed and assessed, ask learner to choose practical, theoretical, or end for today. Offer optional focus area and new topic vs repetition vs auto. Wait for a mode choice before publishing; ending today pauses without a new objective. Randomly draw a duration class once a new objective is requested. Respect skill progression and available tools; no deadlines. For long objectives structure meaningful milestones. If learner already specified choices, do not ask again.",
+    "objectiveTransition": "After each objective is completed and assessed, ask learner to choose practical, theoretical, or end for today, plus their desired objective duration (short, medium, multi-hour, multi-day, multi-week, multi-month; random only upon explicit choice). Offer optional focus area and new topic vs repetition vs auto. Wait for learner mode and duration before publishing; ending today pauses without new objective. Respect skill progression and available tools; no deadlines. Structure long objectives into meaningful milestones. If learner already specified choices, do not ask again.",
     "obsidianNoteMethod": "At the start of every objective, create or update an initial Markdown knowledge note in the learner's separately connected private Obsidian vault repository, including subject, initial key concepts and learning focus; never wait until completion to create it. Supplement it progressively as concepts are learned and finish it after the final review (even while rating confirmation is pending). Match existing vault folders, headings and language; include definitions, principles, examples, personal interpretations clearly labelled, sources already used, vocabulary, takeaways and review topics as relevant. For practical objectives document techniques, observations and learning. Record the note's relative vault path in the checkpoint and verify each commit. Do not publish private vault contents or personal details in this public checkpoint. Preserve existing notes and use their current version when editing.",
     "objectiveSelection": {
       "modeOptions": [
@@ -52,40 +52,38 @@
         "default": "auto"
       },
       "durationSelection": {
-        "method": "Random weighted draw when a new objective is requested; draw only after mode and any optional area/new-review preferences are known. Select a valid pedagogical task for the drawn length and mode; record the result. Reroll only if no feasible task at that length or learner requests it.",
-        "weights": [
+        "method": "Learner selects duration class themselves at every new objective selection. Do not randomize duration unless the learner explicitly requests a random choice. Default: ask for a duration if not given; no new objective is published until required mode and duration are selected. If learner wants to end for today, no other selection is needed.",
+        "options": [
           {
             "label": "Kurz",
-            "weight": 25,
             "approximateScope": "10–30 minutes"
           },
           {
             "label": "Mittel",
-            "weight": 25,
             "approximateScope": "30–90 minutes"
           },
           {
             "label": "Mehrstündig",
-            "weight": 20,
             "approximateScope": "2–6 hours, potentially split across sessions"
           },
           {
             "label": "Mehrtägig",
-            "weight": 15,
             "approximateScope": "several sessions over days"
           },
           {
             "label": "Mehrwöchig",
-            "weight": 10,
             "approximateScope": "multiple sessions over several weeks"
           },
           {
             "label": "Mehrmonatlich",
-            "weight": 5,
             "approximateScope": "multi-stage project over several months"
+          },
+          {
+            "label": "Zufällig",
+            "approximateScope": "only if learner explicitly prefers a random draw"
           }
         ],
-        "notes": "Weights are an initial adjustable pragmatic default to keep foundations varied without multi-month projects dominating. All ranges are indicative scope estimates, never deadlines or minimum time commitments. Long objectives must use meaningful milestones and clear progress criteria; no second active objective. Respect available tools, prerequisites, fatigue and user overrides. Do not force prolonged work merely to meet a duration. For long objectives include integrated review, practical/theoretical substeps only as compatible with chosen mode, and checkpoint opportunities."
+        "notes": "Ranges indicate scope, never deadlines or minimum time commitments. The assistant selects a suitable objective within learner-selected mode and length, honoring optional area/new-review preference, skill progression, and available materials. Long objectives use meaningful milestones and checkpoints; one active objective at a time. No forced prolonging. Learner can adapt scope if needed."
       },
       "websiteCompatibility": "Keep existing expectedSessions counter semantics (completed objective count, not duration). Add actual duration class and scope separately to next-objective.json for new objectives, and include scope in objective rationale or steps so it remains visible; no frontend change requested."
     }
@@ -106,7 +104,7 @@
       "status": "completed, rating confirmed, learning session paused at learner request",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
-    "continuationPoint": "Objective 17 already completed and archived. Await Objective 18 selection: practical/theoretical/end for today, optional area and new topic/repetition/auto. After a new objective is requested, draw duration randomly according to the saved weights, create private Obsidian initial note, then publish and checkpoint. Do not count Objective 17 again.",
+    "continuationPoint": "Objective 17 already completed and archived. Await Objective 18 selection: practical/theoretical/end for today, learner-selected duration, optional area and new topic/repetition/auto. No automatic random duration. When selected, create private Obsidian initial note, publish and checkpoint. Do not count Objective 17 again.",
     "rounds": [
       {
         "number": 1,
@@ -525,6 +523,10 @@
     {
       "date": "2026-12-28",
       "event": "Learner requested variable randomized objective lengths (short through multi-month), explicit practical/theoretical/stop choice and optional area and new/review focus. Saved adjustable weighted duration selection with non-deadline scope, milestones and progression constraints."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Learner clarified that they choose the duration themselves. Replaced automatic weighted draw with learner-selectable lengths; random only on explicit request."
     }
   ],
   "completedObjectives": [
