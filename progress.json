@@ -90,7 +90,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "awaiting_completion_confirmation",
     "configuredObjective": {
       "id": "production-knowledge-018-metal-hardness-malleability",
       "title": "Metal Basics: Hardness & Malleability",
@@ -101,7 +101,7 @@
     "lastReportedStudy": {
       "title": "Metal Basics: Hardness & Malleability",
       "type": "short theoretical metal material basics",
-      "status": "round 1 reviewed; round 2 final check awaiting answers",
+      "status": "both rounds reviewed; awaiting completion and selection",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -110,7 +110,7 @@
       "area": "auto",
       "learningFocus": "new topic"
     },
-    "continuationPoint": "Objective 18 short — final application round 2; review answers and conclude with rating recommendation, finalized initial Obsidian note, then ask mode/duration/focus selection.",
+    "continuationPoint": "Await learner confirmation of Objective 18 and mode/duration/optional area/new-review selection for Objective 19 before publishing.",
     "rounds": [
       {
         "number": 1,
@@ -147,14 +147,34 @@
       {
         "number": 2,
         "title": "Anwendung & Final Knowledge Check",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Du möchtest ein Metallblech zu einer erhabenen Schmuckoberfläche umformen, ohne dass es dabei bricht. Welche Eigenschaft ist dafür besonders hilfreich?",
           "Eine Gürtelschnalle widersteht Kratzern gut, kann bei einem Stoss aber brechen. Welche Eigenschaft hat sie vermutlich, welche fehlt ihr möglicherweise?",
           "Erkläre den Unterschied zwischen Hardness und Ductility in eigenen Worten."
         ],
-        "answers": [],
-        "feedback": null
+        "answers": [
+          "Malleability.",
+          "The buckle possesses hardness but lacks toughness.",
+          "Hardness is resistance to scratches and indentation; ductility is permanent formability under tension."
+        ],
+        "feedback": [
+          {
+            "q": 1,
+            "assessment": "correct",
+            "learning": "Malleability aids permanent forming under compression without fracture."
+          },
+          {
+            "q": 2,
+            "assessment": "correct",
+            "learning": "The example suggests high hardness and possibly low toughness; fracture depends on geometry, material state and load as well."
+          },
+          {
+            "q": 3,
+            "assessment": "correct with minor terminology refinement",
+            "learning": "Ductility measures the ability to plastically deform under tension before fracture, distinct from hardness."
+          }
+        ]
       }
     ],
     "deferredObjectives": [],
@@ -175,7 +195,21 @@
     },
     "obsidianNote": {
       "path": "fshin/metalworking/Metal Hardness and Malleability.md",
-      "status": "running note updated with metal property distinctions and applications; local sync not verified"
+      "status": "finalized knowledge note committed to private vault; local sync not verified"
+    },
+    "assessment": {
+      "recommendedRating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "recommendation only; learner has not confirmed rating or completion",
+      "strengths": [
+        "Corrected initial confusion between hardness and overall bendability",
+        "Correct final application of malleability, hardness, toughness and ductility"
+      ],
+      "review": [
+        "Hardness versus stiffness and strength",
+        "Ductility versus malleability in forming processes"
+      ]
     }
   },
   "recoveredProgress": [
@@ -259,6 +293,10 @@
     },
     {
       "topic": "Texture: additive/subtractive terminology, actual vs implied surface, practical surface studies",
+      "priority": "review later"
+    },
+    {
+      "topic": "Metal properties: hardness versus stiffness and strength; ductility versus malleability in forming processes",
       "priority": "review later"
     }
   ],
@@ -402,6 +440,10 @@
     {
       "date": "2026-12-28",
       "event": "Reviewed prior knowledge of hardness, permanent bending, brittleness and hardware selection; distinguished material properties and began short final application round."
+    },
+    {
+      "date": "2026-12-28",
+      "event": "Objective 18 final round reviewed; all three answers correct with minor ductility terminology refinement. Finalized private note. Recommended Mit wenig Hilfe geschafft; awaiting confirmation and next objective selection."
     }
   ],
   "completedObjectives": [
