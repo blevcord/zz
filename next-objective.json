@@ -1,15 +1,15 @@
 {
-  "id": "production-knowledge-018-metal-hardness-malleability",
-  "expectedSessions": 17,
-  "skill": "Production Knowledge",
-  "title": "Metal Basics: Hardness & Malleability",
+  "id": "pattern-making-019-seam-allowance-seamline",
+  "expectedSessions": 18,
+  "skill": "Pattern Making",
+  "title": "Understanding Seam Allowance & Seamline",
   "practical": false,
   "durationClass": "Kurz",
   "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
   "steps": [
-    "Beantworte eine kurze Vorwissensrunde zu Härte, Verformbarkeit und Sprödigkeit von Metallen.",
-    "Unterscheide Härte, Malleability und Ductility anhand einfacher hypothetischer Beispiele aus Schmuck und Fashion-Hardware.",
-    "Beantworte eine kurze Anwendungs- und Abschlussrunde. Keine Werkzeuge oder Metallproben nötig; laufende Obsidian-Notiz wird vervollständigt."
+    "Beantworte eine kurze Vorwissensrunde zu Nahtzugabe, Schnittkante und Nahtlinie.",
+    "Verstehe, wie sich Nahtzugaben auf Schnittmuster, die fertigen Masse und das Zusammennähen auswirken; unterscheide Nahtzugabe von Bewegungszugabe.",
+    "Beantworte eine kurze Anwendungs- und Abschlussrunde. Keine Materialien oder Nähmaschine erforderlich."
   ],
-  "rationale": "Kurzes neues Material-Objective für Metallbearbeitung und Hardware. Ergänzt die bisherigen textilen Grundlagen und baut erste Begriffe zur späteren Materialauswahl auf. Zwei kompakte theoretische Fragerunden; reine Theorie ohne handwerkliche Ausführung."
+  "rationale": "Neues kurzes Schnittmuster-Grundlagenthema als Vorbereitung auf maschinelles Nähen und eigene Kleidungsprojekte. Zwei kompakte theoretische Fragerunden; getrennt von den später geplanten Wiederholungen."
 }
