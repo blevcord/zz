@@ -131,7 +131,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "awaiting_completion_confirmation",
     "configuredObjective": {
       "id": "production-knowledge-020-sewing-machine-lockstitch-tension",
       "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
@@ -142,7 +142,7 @@
     "lastReportedStudy": {
       "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
       "type": "short practical sewing machine foundational practice",
-      "status": "sample photos reviewed; short practical reflection pending",
+      "status": "practical sample and reflection reviewed; awaiting completion and next selection",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -152,7 +152,7 @@
       "learningFocus": "auto",
       "correction": "learner corrected accidental theoretical selection before doing any theoretical round"
     },
-    "continuationPoint": "Await the learner's three brief practical checks: backtack at both ends, measured seam allowance, seam performance on gentle pull. Then assess Objective 20, finalize note, add spaced review entry, and request confirmation and next objective selection. Do not claim exact allowances, balanced tension or an additional separate seam without evidence.",
+    "continuationPoint": "Await learner confirmation of Objective 20 and next mode/duration/optional area/focus. Confirm provisional review entry and include practicalSessions when archiving instead of dropping practical evidence.",
     "rounds": [],
     "deferredObjectives": [],
     "objective": {
@@ -173,13 +173,13 @@
     },
     "obsidianNote": {
       "path": "fshin/construction/Sewing Machine Lockstitch and Thread Tension.md",
-      "status": "sample observations and feedback recorded in private note; local sync not verified"
+      "status": "finalized practical knowledge note committed to private vault; local sync not verified"
     },
     "practicalSessions": [
       {
         "number": 1,
         "title": "Straight stitch and seam control",
-        "status": "sample photographs reviewed; awaiting short learner reflection",
+        "status": "sample and final reflection reviewed",
         "steps": [
           "Verwende Reststoff, vorhandenes Garn und deine bereits eingerichtete Nähmaschine. Markiere zwei etwa 10 cm lange gerade Linien auf zwei übereinanderliegenden geeigneten Stoffresten.",
           "Nähe eine langsame gerade Probenaht auf der ersten Linie. Sichere Anfang und Ende mit wenigen Rückwärtsstichen, sofern die Maschine diese Funktion hat; nicht am Stoff ziehen.",
@@ -191,7 +191,8 @@
           "Mostly straight seam and reasonably consistent stitch spacing; slightly drifting line.",
           "Denser, slightly offset stitching near both ends suggests backtacking but method and strength not independently verified.",
           "Contrasting light and dark threads; no major visible thread nests. Precise thread balance and allowance measurements cannot be confirmed from photos.",
-          "At least a joined sample is shown; the number of separate practice seams cannot be established solely from photos."
+          "At least a joined sample is shown; the number of separate practice seams cannot be established solely from photos.",
+          "Learner reported backtacking both ends, approximately 1 cm allowance and holding seam under gentle pull; not independent measurements."
         ],
         "feedback": [
           "Guide fabric at a consistent distance from the edge; measure allowance at several locations.",
@@ -202,9 +203,33 @@
           "Hast du sowohl am Anfang als auch am Ende rückwärts genäht?",
           "Wie breit ist die Nahtzugabe ungefähr an Anfang, Mitte und Ende?",
           "Wenn du die beiden Stoffstücke vorsichtig auseinanderziehst, hält die Naht oder zeigen sich lose Schlaufen bzw. öffnet sie sich?"
+        ],
+        "reflectionAnswers": [
+          "Confirmed backtacking at both beginning and end.",
+          "Confirmed approximately 1 cm allowance at beginning, middle and end.",
+          "Confirmed seam holds on gentle pull."
         ]
       }
-    ]
+    ],
+    "assessment": {
+      "recommendedRating": 4,
+      "ratingLabel": "Selbstständig geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "recommendation only; learner has not confirmed rating or completion",
+      "strengths": [
+        "Functional joined seam visually demonstrated and learner confirmed gentle pull test",
+        "Applied approximately 1 cm seam allowance and backtacked both ends per learner report",
+        "Mostly straight consistent stitches on first machine practice"
+      ],
+      "review": [
+        "Maintain consistent seam allowance and slow guided stitching",
+        "Short backtacking with overlapping stitch lines",
+        "Check both sides, test thread balance and identify loop symptoms in later practice"
+      ],
+      "limitations": [
+        "Exact seam allowance, optimal tension and separate sample count not independently verified"
+      ]
+    }
   },
   "recoveredProgress": [
     {
@@ -295,6 +320,10 @@
     },
     {
       "topic": "Seam allowance, seamline and ease: finished vs cut dimensions and later machine-sewing application",
+      "priority": "review later"
+    },
+    {
+      "topic": "Machine sewing: straight seam and constant allowance, short overlapping backtack, stitch balance and tension diagnosis",
       "priority": "review later"
     }
   ],
@@ -470,6 +499,10 @@
     {
       "date": "2026-12-29",
       "event": "Objective 20 sample reviewed from four photos. Mostly straight regular stitches and opened seam, some offset reinforcement at ends. Exact allowance, seam strength and thread balance require learner checks. Recorded feedback and requested brief reflection."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Objective 20 reflection confirmed reverse stitches at both ends, approximate 1 cm allowance and adequate seam performance on gentle pull. Recommended rating 4, finalized note and scheduled provisional review 2027-01-05 to 2027-01-12. Partial application of Objective 19 recorded without resetting its review."
     }
   ],
   "completedObjectives": [
@@ -1842,7 +1875,35 @@
           "Distinguish seam allowance and ease with changed examples",
           "Later practical seam construction and measuring finished width"
         ],
-        "status": "pending"
+        "status": "pending",
+        "relatedPractice": [
+          {
+            "date": "2026-12-29",
+            "objectiveNumber": 20,
+            "result": "Applied approximately 1 cm seam allowance on joined machine-sewn sample, per learner report. Partial practical reinforcement only; full recall review remains scheduled."
+          }
+        ]
+      },
+      {
+        "id": "objective-20",
+        "objectiveNumber": 20,
+        "topic": "Sewing Machine Basics: Straight Stitch & Seam Control",
+        "initialRating": 4,
+        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialStudyAt": "2026-12-29",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2027-01-05",
+          "to": "2027-01-12"
+        },
+        "focus": [
+          "Maintain consistent seam allowance and slow guided stitching",
+          "Short backtacking with overlapping stitch lines",
+          "Check both sides, test thread balance and identify loop symptoms in later practice"
+        ],
+        "status": "pending completion confirmation"
       }
     ]
   }
