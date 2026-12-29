@@ -2,14 +2,15 @@
   "id": "production-knowledge-020-sewing-machine-lockstitch-tension",
   "expectedSessions": 19,
   "skill": "Production Knowledge",
-  "title": "Sewing Machine Basics: Lockstitch & Thread Tension",
-  "practical": false,
+  "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
+  "practical": true,
   "durationClass": "Kurz",
   "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
   "steps": [
-    "Beantworte eine kurze Vorwissensrunde zum Oberfaden, Unterfaden und Vernähen.",
-    "Verstehe, wie bei einer üblichen Haushaltsnähmaschine ein Doppelsteppstich entsteht, wie sich unausgewogene Fadenspannung zeigen kann und warum die Einfädelung zuerst geprüft wird.",
-    "Beantworte eine kurze Anwendungsrunde zu typischen Nähfehlern und Stichsicherung. Keine praktische Ausführung oder modellabhängigen Einstellungen nötig."
+    "Verwende Reststoff, vorhandenes Garn und deine bereits eingerichtete Nähmaschine. Markiere zwei etwa 10 cm lange gerade Linien auf zwei übereinanderliegenden geeigneten Stoffresten.",
+    "Nähe eine langsame gerade Probenaht auf der ersten Linie. Sichere Anfang und Ende mit wenigen Rückwärtsstichen, sofern die Maschine diese Funktion hat; nicht am Stoff ziehen.",
+    "Lege zwei Reststoffkanten bündig rechts auf rechts. Nähe eine zweite Naht mit ca. 1 cm Nahtzugabe und gesicherten Enden. Nutze eine passende Markierung als Orientierung.",
+    "Kontrolliere Ober- und Unterseite: gerade Linien, gleichmässige Stiche, keine losen Schlaufen; klappe die zweite Naht auf und beurteile die Verbindung. Fotografiere die Probe von beiden Seiten und beschreibe Schwierigkeiten."
   ],
-  "rationale": "Aufbau auf dem ersten Einfädeln und Nähen sowie früherer Handnähpraxis. Neues Maschinenfundament mit begrifflicher Wiederaufnahme von Fadenspannung, passend zum gewählten Bereich. Andere fällige Wiederholungen bleiben eingeplant."
+  "rationale": "Praktischer Einstieg in Geradstich, Nahtkontrolle und Stichsicherung; verbindet das aktuelle Maschinenlernen mit früherem Fadenspannungswissen und dem frisch erlernten Nahtzugabenprinzip. Keine fertige Kleidung erforderlich. Nicht an einer unbekannten Maschine auf Verdacht die Spannung verstellen."
 }
