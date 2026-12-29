@@ -1,16 +1,16 @@
 {
-  "id": "production-knowledge-020-sewing-machine-lockstitch-tension",
-  "expectedSessions": 19,
+  "id": "production-knowledge-021-sewing-curves-and-corners",
+  "expectedSessions": 20,
   "skill": "Production Knowledge",
-  "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
+  "title": "Sewing Machine Basics: Curves & Corners",
   "practical": true,
   "durationClass": "Kurz",
   "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
   "steps": [
-    "Verwende Reststoff, vorhandenes Garn und deine bereits eingerichtete Nähmaschine. Markiere zwei etwa 10 cm lange gerade Linien auf zwei übereinanderliegenden geeigneten Stoffresten.",
-    "Nähe eine langsame gerade Probenaht auf der ersten Linie. Sichere Anfang und Ende mit wenigen Rückwärtsstichen, sofern die Maschine diese Funktion hat; nicht am Stoff ziehen.",
-    "Lege zwei Reststoffkanten bündig rechts auf rechts. Nähe eine zweite Naht mit ca. 1 cm Nahtzugabe und gesicherten Enden. Nutze eine passende Markierung als Orientierung.",
-    "Kontrolliere Ober- und Unterseite: gerade Linien, gleichmässige Stiche, keine losen Schlaufen; klappe die zweite Naht auf und beurteile die Verbindung. Fotografiere die Probe von beiden Seiten und beschreibe Schwierigkeiten."
+    "Verwende vorhandenen Reststoff, möglichst einen wenig dehnbaren Stoff, und deine eingerichtete Nähmaschine. Zeichne auf zwei übereinanderliegenden Stofflagen eine L-Linie (zwei jeweils etwa 5 cm lange Schenkel) und eine sanfte S-Kurve (etwa 10–15 cm lang).",
+    "Nähe die L-Linie mit dem Geradstich langsam. Halte an der Ecke mit der Nadel im Stoff an, hebe bei stillstehender Maschine den Nähfuss, drehe den Stoff um 90 Grad, senke den Nähfuss und nähe weiter. Sichere Anfang und Ende mit wenigen deckungsgleichen Rückwärtsstichen.",
+    "Nähe die S-Kurve langsam und führe den Stoff sanft entlang der Linie. Bei Bedarf anhalten und mit Nadel im Stoff die Richtung in kleinen Schritten korrigieren. Nicht am Stoff ziehen.",
+    "Fotografiere beide Linien und die Rückseite. Vergleiche Linienführung, Ecke, Kurve und Nahtenden und beschreibe, was schwieriger war."
   ],
-  "rationale": "Praktischer Einstieg in Geradstich, Nahtkontrolle und Stichsicherung; verbindet das aktuelle Maschinenlernen mit früherem Fadenspannungswissen und dem frisch erlernten Nahtzugabenprinzip. Keine fertige Kleidung erforderlich. Nicht an einer unbekannten Maschine auf Verdacht die Spannung verstellen."
+  "rationale": "Direkte praktische Weiterentwicklung nach Geradstich und Nahtkontrolle. Neue Steuerungstechniken (Pivotieren und Führen an Kurven) mit kurzer Wiederaufnahme der Stichsicherung; keine Änderung der Fadenspannung und keine fertige Kleidung erforderlich. Andere Wiederholungen bleiben eingeplant."
 }
