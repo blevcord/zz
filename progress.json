@@ -134,58 +134,62 @@
     "status": "active",
     "configuredObjective": {
       "id": "production-knowledge-020-sewing-machine-lockstitch-tension",
-      "title": "Sewing Machine Basics: Lockstitch & Thread Tension",
+      "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
       "skill": "Production Knowledge",
-      "status": "published theoretical objective in next-objective.json; local website state not verified",
+      "status": "published practical objective in next-objective.json; local website state not verified",
       "expectedSessions": 19
     },
     "lastReportedStudy": {
-      "title": "Sewing Machine Basics: Lockstitch & Thread Tension",
-      "type": "short theoretical sewing machine fundamentals",
-      "status": "round 1 awaiting answers",
+      "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
+      "type": "short practical sewing machine foundational practice",
+      "status": "practical sewing sample awaiting documentation",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
-      "mode": "theoretical",
+      "mode": "practical",
       "durationClass": "Kurz",
       "area": "sewing machine",
-      "learningFocus": "auto"
+      "learningFocus": "auto",
+      "correction": "learner corrected accidental theoretical selection before doing any theoretical round"
     },
-    "continuationPoint": "Objective 20 — review round 1, explain lockstitch formation, common tension/threading symptoms and stitch securing; ask final application questions; then assess, finalize notes, schedule adaptive review and ask next objective selection. Review of hand-tension basics may be integrated but do not mark recovered hand-sewing practice fully reviewed unless tested.",
-    "rounds": [
-      {
-        "number": 1,
-        "title": "Vorwissen — Sewing Machine Basics",
-        "status": "awaiting answers",
-        "questions": [
-          "Warum braucht eine normale Haushaltsnähmaschine einen Oberfaden und einen Unterfaden? Was machen die beiden Fäden beim Nähen?",
-          "Du nähst eine gerade Naht und siehst auf der Stoffunterseite plötzlich viele lose Fadenschlaufen. Was könnte die Ursache sein?",
-          "Warum näht man am Anfang und am Ende einer normalen Naht oft ein paar Stiche rückwärts?"
-        ],
-        "answers": [],
-        "feedback": null
-      }
-    ],
+    "continuationPoint": "Objective 20 practical — await sewing sample photos or learner observations; review stitching on both fabric sides, seam allowance and securing ends, provide concrete feedback, update Obsidian note, then recommend rating and schedule review when objective complete. Record seam allowance recall evidence if actually demonstrated but do not mark the whole prior topic reviewed unless evaluated.",
+    "rounds": [],
     "deferredObjectives": [],
     "objective": {
       "id": "production-knowledge-020-sewing-machine-lockstitch-tension",
       "expectedSessions": 19,
       "skill": "Production Knowledge",
-      "title": "Sewing Machine Basics: Lockstitch & Thread Tension",
-      "practical": false,
+      "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
+      "practical": true,
       "durationClass": "Kurz",
       "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
       "steps": [
-        "Beantworte eine kurze Vorwissensrunde zum Oberfaden, Unterfaden und Vernähen.",
-        "Verstehe, wie bei einer üblichen Haushaltsnähmaschine ein Doppelsteppstich entsteht, wie sich unausgewogene Fadenspannung zeigen kann und warum die Einfädelung zuerst geprüft wird.",
-        "Beantworte eine kurze Anwendungsrunde zu typischen Nähfehlern und Stichsicherung. Keine praktische Ausführung oder modellabhängigen Einstellungen nötig."
+        "Verwende Reststoff, vorhandenes Garn und deine bereits eingerichtete Nähmaschine. Markiere zwei etwa 10 cm lange gerade Linien auf zwei übereinanderliegenden geeigneten Stoffresten.",
+        "Nähe eine langsame gerade Probenaht auf der ersten Linie. Sichere Anfang und Ende mit wenigen Rückwärtsstichen, sofern die Maschine diese Funktion hat; nicht am Stoff ziehen.",
+        "Lege zwei Reststoffkanten bündig rechts auf rechts. Nähe eine zweite Naht mit ca. 1 cm Nahtzugabe und gesicherten Enden. Nutze eine passende Markierung als Orientierung.",
+        "Kontrolliere Ober- und Unterseite: gerade Linien, gleichmässige Stiche, keine losen Schlaufen; klappe die zweite Naht auf und beurteile die Verbindung. Fotografiere die Probe von beiden Seiten und beschreibe Schwierigkeiten."
       ],
-      "rationale": "Aufbau auf dem ersten Einfädeln und Nähen sowie früherer Handnähpraxis. Neues Maschinenfundament mit begrifflicher Wiederaufnahme von Fadenspannung, passend zum gewählten Bereich. Andere fällige Wiederholungen bleiben eingeplant."
+      "rationale": "Praktischer Einstieg in Geradstich, Nahtkontrolle und Stichsicherung; verbindet das aktuelle Maschinenlernen mit früherem Fadenspannungswissen und dem frisch erlernten Nahtzugabenprinzip. Keine fertige Kleidung erforderlich. Nicht an einer unbekannten Maschine auf Verdacht die Spannung verstellen."
     },
     "obsidianNote": {
       "path": "fshin/construction/Sewing Machine Lockstitch and Thread Tension.md",
-      "status": "initial note created in private vault; local sync not verified"
-    }
+      "status": "initial note revised for practical sewing exercise; local sync not verified"
+    },
+    "practicalSessions": [
+      {
+        "number": 1,
+        "title": "Straight stitch and seam control",
+        "status": "awaiting learner work and documentation",
+        "steps": [
+          "Verwende Reststoff, vorhandenes Garn und deine bereits eingerichtete Nähmaschine. Markiere zwei etwa 10 cm lange gerade Linien auf zwei übereinanderliegenden geeigneten Stoffresten.",
+          "Nähe eine langsame gerade Probenaht auf der ersten Linie. Sichere Anfang und Ende mit wenigen Rückwärtsstichen, sofern die Maschine diese Funktion hat; nicht am Stoff ziehen.",
+          "Lege zwei Reststoffkanten bündig rechts auf rechts. Nähe eine zweite Naht mit ca. 1 cm Nahtzugabe und gesicherten Enden. Nutze eine passende Markierung als Orientierung.",
+          "Kontrolliere Ober- und Unterseite: gerade Linien, gleichmässige Stiche, keine losen Schlaufen; klappe die zweite Naht auf und beurteile die Verbindung. Fotografiere die Probe von beiden Seiten und beschreibe Schwierigkeiten."
+        ],
+        "observations": [],
+        "feedback": null
+      }
+    ]
   },
   "recoveredProgress": [
     {
@@ -443,6 +447,10 @@
     {
       "date": "2026-12-29",
       "event": "Learner confirmed Objective 19 rating 3; retains first review window based on 2026-12-28 study date. Learner chose short theoretical sewing machine topic with automatic focus. Selected lockstitch and thread tension, connecting earlier hand-sewing tension concepts to first machine use. Created initial note and published Objective 20. Other due reviews retained."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Learner corrected accidental theoretical selection before starting work. Replaced Objective 20 in place with a short practical straight-stitch and seam-control exercise, updated private note, preserved Objective 19 completion and review schedule. No theoretical round counted."
     }
   ],
   "completedObjectives": [
@@ -1620,7 +1628,7 @@
         "path": "fshin/pattern making/Seam Allowance and Seamline.md",
         "status": "finalized knowledge note committed to private vault; local sync not verified"
       },
-      "nextPreferredMode": "theoretical"
+      "nextPreferredMode": "practical"
     }
   ],
   "reviewSchedule": {
