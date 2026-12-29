@@ -142,7 +142,7 @@
     "lastReportedStudy": {
       "title": "Sewing Machine Basics: Curves & Corners",
       "type": "short practical sewing machine fabric control",
-      "status": "practical sample awaiting documentation",
+      "status": "initial curves and corner sample reviewed; speed-control micro-exercise pending",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -151,21 +151,44 @@
       "area": "sewing machine",
       "learningFocus": "auto"
     },
-    "continuationPoint": "Objective 21 — await photographs and learner observations of L-corner and S-curve stitching. Give feedback on accuracy, pivot point, curves, stitch consistency and ends; ask concise practical checks as needed, finalize note, assess, schedule review, and request confirmation and next selection.",
+    "continuationPoint": "Objective 21 — await short pedal-control practice and learner observation; confirm pivot technique and whether pedal accelerates abruptly. Then complete practical assessment, finalize note and schedule review. If learner wants to stop, preserve checkpoint; do not force extended practice.",
     "rounds": [],
     "practicalSessions": [
       {
         "number": 1,
         "title": "Corner pivoting and curve control",
-        "status": "awaiting learner work and documentation",
+        "status": "initial sample photographed and reviewed; micro-exercise and brief reflection pending",
         "steps": [
           "Verwende vorhandenen Reststoff, möglichst einen wenig dehnbaren Stoff, und deine eingerichtete Nähmaschine. Zeichne auf zwei übereinanderliegenden Stofflagen eine L-Linie (zwei jeweils etwa 5 cm lange Schenkel) und eine sanfte S-Kurve (etwa 10–15 cm lang).",
           "Nähe die L-Linie mit dem Geradstich langsam. Halte an der Ecke mit der Nadel im Stoff an, hebe bei stillstehender Maschine den Nähfuss, drehe den Stoff um 90 Grad, senke den Nähfuss und nähe weiter. Sichere Anfang und Ende mit wenigen deckungsgleichen Rückwärtsstichen.",
           "Nähe die S-Kurve langsam und führe den Stoff sanft entlang der Linie. Bei Bedarf anhalten und mit Nadel im Stoff die Richtung in kleinen Schritten korrigieren. Nicht am Stoff ziehen.",
           "Fotografiere beide Linien und die Rückseite. Vergleiche Linienführung, Ecke, Kurve und Nahtenden und beschreibe, was schwieriger war."
         ],
-        "observations": [],
-        "feedback": null
+        "observations": [
+          "Two photos show a roughly right-angled L seam and a curved seam; the L is relatively successful, with slight waviness in straight portions.",
+          "Curve changes direction but precise tracking of original marked line is not verifiable.",
+          "Loose thread loops near seam ends, cause not established from photos.",
+          "Learner reported difficulty judging sewing speed."
+        ],
+        "feedback": [
+          "A clear corner is visible; confirm pivoting technique rather than assuming the exact operation.",
+          "Practice short controlled sewing segments and stop at known endpoints, release pedal before precision points, guide without pulling.",
+          "Inspect loose thread loops; do not assume tension is the cause or change settings speculatively."
+        ],
+        "microExercise": {
+          "title": "Pedal and stop control",
+          "duration": "about 5 minutes",
+          "steps": [
+            "Mark three straight lines approximately 3 cm long with endpoints on scrap fabric.",
+            "Sew each slowly and attempt to stop precisely at endpoint, reducing pressure before the endpoint and guiding without pulling.",
+            "Report whether stopping became more controllable; photo optional."
+          ],
+          "status": "awaiting learner attempt"
+        },
+        "reflectionQuestions": [
+          "Did you turn the corner with needle in fabric and presser foot lifted?",
+          "Does the machine accelerate suddenly, or is it possible to sew slowly with the pedal?"
+        ]
       }
     ],
     "deferredObjectives": [],
@@ -187,7 +210,7 @@
     },
     "obsidianNote": {
       "path": "fshin/construction/Sewing Machine Curves and Corners.md",
-      "status": "initial practical note created in private vault; local sync not verified"
+      "status": "initial sample observations and mini exercise committed in private note; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -466,6 +489,10 @@
     {
       "date": "2026-12-29",
       "event": "Learner confirmed Objective 20 rating 4, archived practical evidence and confirmed review window. Learner chose practical short sewing machine work with auto focus. Published Objective 21 on curves and corners, preserving earlier review queue and using backtacking reinforcement."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Reviewed Objective 21 photo sample, saw right angle and curved seam; learner reported speed control difficulty. Added brief controlled stop practice and reflection questions, without starting another objective."
     }
   ],
   "completedObjectives": [
