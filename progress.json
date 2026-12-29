@@ -142,7 +142,7 @@
     "lastReportedStudy": {
       "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
       "type": "short practical sewing machine foundational practice",
-      "status": "practical sewing sample awaiting documentation",
+      "status": "sample photos reviewed; short practical reflection pending",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -152,7 +152,7 @@
       "learningFocus": "auto",
       "correction": "learner corrected accidental theoretical selection before doing any theoretical round"
     },
-    "continuationPoint": "Objective 20 practical — await sewing sample photos or learner observations; review stitching on both fabric sides, seam allowance and securing ends, provide concrete feedback, update Obsidian note, then recommend rating and schedule review when objective complete. Record seam allowance recall evidence if actually demonstrated but do not mark the whole prior topic reviewed unless evaluated.",
+    "continuationPoint": "Await the learner's three brief practical checks: backtack at both ends, measured seam allowance, seam performance on gentle pull. Then assess Objective 20, finalize note, add spaced review entry, and request confirmation and next objective selection. Do not claim exact allowances, balanced tension or an additional separate seam without evidence.",
     "rounds": [],
     "deferredObjectives": [],
     "objective": {
@@ -173,21 +173,36 @@
     },
     "obsidianNote": {
       "path": "fshin/construction/Sewing Machine Lockstitch and Thread Tension.md",
-      "status": "initial note revised for practical sewing exercise; local sync not verified"
+      "status": "sample observations and feedback recorded in private note; local sync not verified"
     },
     "practicalSessions": [
       {
         "number": 1,
         "title": "Straight stitch and seam control",
-        "status": "awaiting learner work and documentation",
+        "status": "sample photographs reviewed; awaiting short learner reflection",
         "steps": [
           "Verwende Reststoff, vorhandenes Garn und deine bereits eingerichtete Nähmaschine. Markiere zwei etwa 10 cm lange gerade Linien auf zwei übereinanderliegenden geeigneten Stoffresten.",
           "Nähe eine langsame gerade Probenaht auf der ersten Linie. Sichere Anfang und Ende mit wenigen Rückwärtsstichen, sofern die Maschine diese Funktion hat; nicht am Stoff ziehen.",
           "Lege zwei Reststoffkanten bündig rechts auf rechts. Nähe eine zweite Naht mit ca. 1 cm Nahtzugabe und gesicherten Enden. Nutze eine passende Markierung als Orientierung.",
           "Kontrolliere Ober- und Unterseite: gerade Linien, gleichmässige Stiche, keine losen Schlaufen; klappe die zweite Naht auf und beurteile die Verbindung. Fotografiere die Probe von beiden Seiten und beschreibe Schwierigkeiten."
         ],
-        "observations": [],
-        "feedback": null
+        "observations": [
+          "Four photos show a two-layer sewn fabric sample from multiple viewpoints and an opened seam with visible allowances.",
+          "Mostly straight seam and reasonably consistent stitch spacing; slightly drifting line.",
+          "Denser, slightly offset stitching near both ends suggests backtacking but method and strength not independently verified.",
+          "Contrasting light and dark threads; no major visible thread nests. Precise thread balance and allowance measurements cannot be confirmed from photos.",
+          "At least a joined sample is shown; the number of separate practice seams cannot be established solely from photos."
+        ],
+        "feedback": [
+          "Guide fabric at a consistent distance from the edge; measure allowance at several locations.",
+          "Use a few reverse stitches overlapping the same stitch line; avoid unnecessary long backtacking.",
+          "Check both sides and gently test the seam connection and ends; avoid speculative tension adjustments."
+        ],
+        "reflectionQuestions": [
+          "Hast du sowohl am Anfang als auch am Ende rückwärts genäht?",
+          "Wie breit ist die Nahtzugabe ungefähr an Anfang, Mitte und Ende?",
+          "Wenn du die beiden Stoffstücke vorsichtig auseinanderziehst, hält die Naht oder zeigen sich lose Schlaufen bzw. öffnet sie sich?"
+        ]
       }
     ]
   },
@@ -451,6 +466,10 @@
     {
       "date": "2026-12-29",
       "event": "Learner corrected accidental theoretical selection before starting work. Replaced Objective 20 in place with a short practical straight-stitch and seam-control exercise, updated private note, preserved Objective 19 completion and review schedule. No theoretical round counted."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Objective 20 sample reviewed from four photos. Mostly straight regular stitches and opened seam, some offset reinforcement at ends. Exact allowance, seam strength and thread balance require learner checks. Recorded feedback and requested brief reflection."
     }
   ],
   "completedObjectives": [
