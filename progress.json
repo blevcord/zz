@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Sewing Machine Basics: Curves & Corners",
       "type": "short practical sewing machine fabric control",
-      "status": "initial sample reviewed; project-based patch transfer pending",
+      "status": "practical patch attempt interrupted by needle breakage; troubleshooting pending",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -152,7 +152,7 @@
       "area": "sewing machine",
       "learningFocus": "auto"
     },
-    "continuationPoint": "When learner resumes Objective 21, do the patch application on scrap fabric in place of three isolated stop lines. Await photo/reflection about pedal control, corners, curves, seam ends. Review and assess; finalize note and schedule review. Prefer meaningful applications for later practical objectives. No new objective has been started.",
+    "continuationPoint": "Before resuming Objective 21, clarify when needle broke, fabric and layers, machine model and replacement needle compatibility; ensure broken fragments located and machine safe. Then resume the patch application when ready. No objective completion claimed.",
     "rounds": [],
     "practicalSessions": [
       {
@@ -194,14 +194,18 @@
       {
         "number": 2,
         "title": "Applied corner and curve practice — patch application",
-        "status": "awaiting learner attempt",
+        "status": "paused; reported needle break during initial patchwork attempt",
         "steps": [
           "Schneide aus vorhandenem Reststoff einen kleinen Patch mit geraden Kanten, mindestens einer rechtwinkligen und einer abgerundeten Ecke. Verwende Reststoff als Untergrund (kein wertvolles Kleidungsstück).",
           "Fixiere den Patch gegen Verrutschen. Nähe langsam mit Geradstich ca. 3–5 mm innerhalb der Patchkante um seine Form herum. Halte vor Ecken an, pivotieren bei Nadel im Stoff und stillstehender Maschine; führe die Kurven sanft und sichere die Nahtenden. Entferne Stecknadeln vor dem Nähfuss, falls verwendet.",
           "Fotografiere Vorder- und Rückseite. Beurteile die Kontrolle der Geschwindigkeit, Abstand zur Patchkante, Ecken, Kurven und Nahtenden. Die isolierte Zusatzübung entfällt; die Patch-Anwendung übernimmt ihren Zweck."
         ],
-        "observations": [],
-        "feedback": null
+        "observations": [
+          "Learner reported machine needle broke when beginning patchwork. Fabric thickness, needle system, break circumstances and machine condition not yet established."
+        ],
+        "feedback": [
+          "Disconnect machine power, locate broken needle fragments; do not resume if a fragment may be in the machine. Replace with compatible needle only after clarifying circumstances. No definitive cause diagnosed."
+        ]
       }
     ],
     "deferredObjectives": [],
@@ -223,7 +227,7 @@
     },
     "obsidianNote": {
       "path": "fshin/construction/Sewing Machine Curves and Corners.md",
-      "status": "sample feedback and application alternative committed to private vault; local sync not verified"
+      "status": "needle breakage and troubleshooting note committed; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -510,6 +514,10 @@
     {
       "date": "2026-12-29",
       "event": "Learner expressed preference for applying patches and learning through real projects rather than isolated line drills. Adopted project-based practical learning with isolated drills only when useful; replaced remaining Objective 21 micro-exercise with patch application on scrap, retained first sample and all review plans."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Learner reported needle break when starting patchwork; paused practical application and recorded troubleshooting steps. No completion or cause inferred."
     }
   ],
   "completedObjectives": [
