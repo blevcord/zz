@@ -127,7 +127,8 @@
       "method": "Use unaided active recall, changed examples, practical application or transfer instead of simply re-reading notes or repeating identical questions. Assess retention independently from initial completion. Update each topic's lastReviewedAt, result, reviewCount and nextTargetWindow after a meaningful retrieval check. Record recurring weaknesses and review strengths. Preserve the original objective rating.",
       "adaptation": "After successful recall lengthen the interval progressively (roughly one to two weeks, then two to four weeks, then one to three months); after difficulty shorten it to roughly one to three days and reteach as needed. Keep later reviews even for very secure topics. No fixed minimum duration or deadlines.",
       "persistence": "Maintain reviewSchedule.entries for every completed objective and recovered learning topic and add new entries upon assessment/completion; do not drop legacy reviewQueue entries. On a resumed chat, read progress.json and follow this plan. The website is not a timer or automated scheduler; the study assistant applies this workflow when selecting and reviewing objectives."
-    }
+    },
+    "practicalMethod": "Prefer project-based skill learning and tangible, appropriately scoped outcomes using available materials: e.g. patches, modifications, samples with a real application, small objects. Introduce foundations through the project. Short isolated drills are useful when troubleshooting a specific bottleneck or when necessary for safe practice, not as the default. Respect the learner's chosen duration and mode, preserve one active objective, scale complexity to capability, and use scrap/test material before valuable items."
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
@@ -142,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Sewing Machine Basics: Curves & Corners",
       "type": "short practical sewing machine fabric control",
-      "status": "initial curves and corner sample reviewed; speed-control micro-exercise pending",
+      "status": "initial sample reviewed; project-based patch transfer pending",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -151,13 +152,13 @@
       "area": "sewing machine",
       "learningFocus": "auto"
     },
-    "continuationPoint": "Objective 21 — await short pedal-control practice and learner observation; confirm pivot technique and whether pedal accelerates abruptly. Then complete practical assessment, finalize note and schedule review. If learner wants to stop, preserve checkpoint; do not force extended practice.",
+    "continuationPoint": "When learner resumes Objective 21, do the patch application on scrap fabric in place of three isolated stop lines. Await photo/reflection about pedal control, corners, curves, seam ends. Review and assess; finalize note and schedule review. Prefer meaningful applications for later practical objectives. No new objective has been started.",
     "rounds": [],
     "practicalSessions": [
       {
         "number": 1,
         "title": "Corner pivoting and curve control",
-        "status": "initial sample photographed and reviewed; micro-exercise and brief reflection pending",
+        "status": "initial sample photographed and reviewed; patch application replaces optional isolated drill",
         "steps": [
           "Verwende vorhandenen Reststoff, möglichst einen wenig dehnbaren Stoff, und deine eingerichtete Nähmaschine. Zeichne auf zwei übereinanderliegenden Stofflagen eine L-Linie (zwei jeweils etwa 5 cm lange Schenkel) und eine sanfte S-Kurve (etwa 10–15 cm lang).",
           "Nähe die L-Linie mit dem Geradstich langsam. Halte an der Ecke mit der Nadel im Stoff an, hebe bei stillstehender Maschine den Nähfuss, drehe den Stoff um 90 Grad, senke den Nähfuss und nähe weiter. Sichere Anfang und Ende mit wenigen deckungsgleichen Rückwärtsstichen.",
@@ -183,12 +184,24 @@
             "Sew each slowly and attempt to stop precisely at endpoint, reducing pressure before the endpoint and guiding without pulling.",
             "Report whether stopping became more controllable; photo optional."
           ],
-          "status": "awaiting learner attempt"
+          "status": "replaced by applied patch exercise at learner preference; not performed"
         },
         "reflectionQuestions": [
           "Did you turn the corner with needle in fabric and presser foot lifted?",
           "Does the machine accelerate suddenly, or is it possible to sew slowly with the pedal?"
         ]
+      },
+      {
+        "number": 2,
+        "title": "Applied corner and curve practice — patch application",
+        "status": "awaiting learner attempt",
+        "steps": [
+          "Schneide aus vorhandenem Reststoff einen kleinen Patch mit geraden Kanten, mindestens einer rechtwinkligen und einer abgerundeten Ecke. Verwende Reststoff als Untergrund (kein wertvolles Kleidungsstück).",
+          "Fixiere den Patch gegen Verrutschen. Nähe langsam mit Geradstich ca. 3–5 mm innerhalb der Patchkante um seine Form herum. Halte vor Ecken an, pivotieren bei Nadel im Stoff und stillstehender Maschine; führe die Kurven sanft und sichere die Nahtenden. Entferne Stecknadeln vor dem Nähfuss, falls verwendet.",
+          "Fotografiere Vorder- und Rückseite. Beurteile die Kontrolle der Geschwindigkeit, Abstand zur Patchkante, Ecken, Kurven und Nahtenden. Die isolierte Zusatzübung entfällt; die Patch-Anwendung übernimmt ihren Zweck."
+        ],
+        "observations": [],
+        "feedback": null
       }
     ],
     "deferredObjectives": [],
@@ -201,16 +214,16 @@
       "durationClass": "Kurz",
       "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
       "steps": [
-        "Verwende vorhandenen Reststoff, möglichst einen wenig dehnbaren Stoff, und deine eingerichtete Nähmaschine. Zeichne auf zwei übereinanderliegenden Stofflagen eine L-Linie (zwei jeweils etwa 5 cm lange Schenkel) und eine sanfte S-Kurve (etwa 10–15 cm lang).",
-        "Nähe die L-Linie mit dem Geradstich langsam. Halte an der Ecke mit der Nadel im Stoff an, hebe bei stillstehender Maschine den Nähfuss, drehe den Stoff um 90 Grad, senke den Nähfuss und nähe weiter. Sichere Anfang und Ende mit wenigen deckungsgleichen Rückwärtsstichen.",
-        "Nähe die S-Kurve langsam und führe den Stoff sanft entlang der Linie. Bei Bedarf anhalten und mit Nadel im Stoff die Richtung in kleinen Schritten korrigieren. Nicht am Stoff ziehen.",
-        "Fotografiere beide Linien und die Rückseite. Vergleiche Linienführung, Ecke, Kurve und Nahtenden und beschreibe, was schwieriger war."
+        "Bereits durchgeführt: L-Ecke und Kurvennaht auf Reststoff üben und fotografieren; aus dem ersten Stichbild und dem berichteten Pedalproblem lernen.",
+        "Schneide aus vorhandenem Reststoff einen kleinen Patch mit geraden Kanten, mindestens einer rechtwinkligen und einer abgerundeten Ecke. Verwende Reststoff als Untergrund (kein wertvolles Kleidungsstück).",
+        "Fixiere den Patch gegen Verrutschen. Nähe langsam mit Geradstich ca. 3–5 mm innerhalb der Patchkante um seine Form herum. Halte vor Ecken an, pivotieren bei Nadel im Stoff und stillstehender Maschine; führe die Kurven sanft und sichere die Nahtenden. Entferne Stecknadeln vor dem Nähfuss, falls verwendet.",
+        "Fotografiere Vorder- und Rückseite. Beurteile die Kontrolle der Geschwindigkeit, Abstand zur Patchkante, Ecken, Kurven und Nahtenden. Die isolierte Zusatzübung entfällt; die Patch-Anwendung übernimmt ihren Zweck."
       ],
-      "rationale": "Direkte praktische Weiterentwicklung nach Geradstich und Nahtkontrolle. Neue Steuerungstechniken (Pivotieren und Führen an Kurven) mit kurzer Wiederaufnahme der Stichsicherung; keine Änderung der Fadenspannung und keine fertige Kleidung erforderlich. Andere Wiederholungen bleiben eingeplant."
+      "rationale": "Projektbasierter praktischer Einstieg in Pivoting, Kurvenführung und Pedalkontrolle. Erste isolierte L-/Kurvenprobe bereits dokumentiert; anschließend direkt als Patch-Applikation anwenden. Neue Techniken möglichst an kleinen realen Anwendungen lernen; isolierte Übungen nur bei Bedarf. Andere Wiederholungen bleiben eingeplant."
     },
     "obsidianNote": {
       "path": "fshin/construction/Sewing Machine Curves and Corners.md",
-      "status": "initial sample observations and mini exercise committed in private note; local sync not verified"
+      "status": "sample feedback and application alternative committed to private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -493,6 +506,10 @@
     {
       "date": "2026-12-29",
       "event": "Reviewed Objective 21 photo sample, saw right angle and curved seam; learner reported speed control difficulty. Added brief controlled stop practice and reflection questions, without starting another objective."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Learner expressed preference for applying patches and learning through real projects rather than isolated line drills. Adopted project-based practical learning with isolated drills only when useful; replaced remaining Objective 21 micro-exercise with patch application on scrap, retained first sample and all review plans."
     }
   ],
   "completedObjectives": [
