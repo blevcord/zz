@@ -131,104 +131,63 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "awaiting_completion_confirmation",
+    "status": "active",
     "configuredObjective": {
-      "id": "production-knowledge-020-sewing-machine-lockstitch-tension",
-      "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
+      "id": "production-knowledge-021-sewing-curves-and-corners",
+      "title": "Sewing Machine Basics: Curves & Corners",
       "skill": "Production Knowledge",
       "status": "published practical objective in next-objective.json; local website state not verified",
-      "expectedSessions": 19
+      "expectedSessions": 20
     },
     "lastReportedStudy": {
-      "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
-      "type": "short practical sewing machine foundational practice",
-      "status": "practical sample and reflection reviewed; awaiting completion and next selection",
+      "title": "Sewing Machine Basics: Curves & Corners",
+      "type": "short practical sewing machine fabric control",
+      "status": "practical sample awaiting documentation",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
       "mode": "practical",
       "durationClass": "Kurz",
       "area": "sewing machine",
-      "learningFocus": "auto",
-      "correction": "learner corrected accidental theoretical selection before doing any theoretical round"
+      "learningFocus": "auto"
     },
-    "continuationPoint": "Await learner confirmation of Objective 20 and next mode/duration/optional area/focus. Confirm provisional review entry and include practicalSessions when archiving instead of dropping practical evidence.",
+    "continuationPoint": "Objective 21 — await photographs and learner observations of L-corner and S-curve stitching. Give feedback on accuracy, pivot point, curves, stitch consistency and ends; ask concise practical checks as needed, finalize note, assess, schedule review, and request confirmation and next selection.",
     "rounds": [],
+    "practicalSessions": [
+      {
+        "number": 1,
+        "title": "Corner pivoting and curve control",
+        "status": "awaiting learner work and documentation",
+        "steps": [
+          "Verwende vorhandenen Reststoff, möglichst einen wenig dehnbaren Stoff, und deine eingerichtete Nähmaschine. Zeichne auf zwei übereinanderliegenden Stofflagen eine L-Linie (zwei jeweils etwa 5 cm lange Schenkel) und eine sanfte S-Kurve (etwa 10–15 cm lang).",
+          "Nähe die L-Linie mit dem Geradstich langsam. Halte an der Ecke mit der Nadel im Stoff an, hebe bei stillstehender Maschine den Nähfuss, drehe den Stoff um 90 Grad, senke den Nähfuss und nähe weiter. Sichere Anfang und Ende mit wenigen deckungsgleichen Rückwärtsstichen.",
+          "Nähe die S-Kurve langsam und führe den Stoff sanft entlang der Linie. Bei Bedarf anhalten und mit Nadel im Stoff die Richtung in kleinen Schritten korrigieren. Nicht am Stoff ziehen.",
+          "Fotografiere beide Linien und die Rückseite. Vergleiche Linienführung, Ecke, Kurve und Nahtenden und beschreibe, was schwieriger war."
+        ],
+        "observations": [],
+        "feedback": null
+      }
+    ],
     "deferredObjectives": [],
     "objective": {
-      "id": "production-knowledge-020-sewing-machine-lockstitch-tension",
-      "expectedSessions": 19,
+      "id": "production-knowledge-021-sewing-curves-and-corners",
+      "expectedSessions": 20,
       "skill": "Production Knowledge",
-      "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
+      "title": "Sewing Machine Basics: Curves & Corners",
       "practical": true,
       "durationClass": "Kurz",
       "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
       "steps": [
-        "Verwende Reststoff, vorhandenes Garn und deine bereits eingerichtete Nähmaschine. Markiere zwei etwa 10 cm lange gerade Linien auf zwei übereinanderliegenden geeigneten Stoffresten.",
-        "Nähe eine langsame gerade Probenaht auf der ersten Linie. Sichere Anfang und Ende mit wenigen Rückwärtsstichen, sofern die Maschine diese Funktion hat; nicht am Stoff ziehen.",
-        "Lege zwei Reststoffkanten bündig rechts auf rechts. Nähe eine zweite Naht mit ca. 1 cm Nahtzugabe und gesicherten Enden. Nutze eine passende Markierung als Orientierung.",
-        "Kontrolliere Ober- und Unterseite: gerade Linien, gleichmässige Stiche, keine losen Schlaufen; klappe die zweite Naht auf und beurteile die Verbindung. Fotografiere die Probe von beiden Seiten und beschreibe Schwierigkeiten."
+        "Verwende vorhandenen Reststoff, möglichst einen wenig dehnbaren Stoff, und deine eingerichtete Nähmaschine. Zeichne auf zwei übereinanderliegenden Stofflagen eine L-Linie (zwei jeweils etwa 5 cm lange Schenkel) und eine sanfte S-Kurve (etwa 10–15 cm lang).",
+        "Nähe die L-Linie mit dem Geradstich langsam. Halte an der Ecke mit der Nadel im Stoff an, hebe bei stillstehender Maschine den Nähfuss, drehe den Stoff um 90 Grad, senke den Nähfuss und nähe weiter. Sichere Anfang und Ende mit wenigen deckungsgleichen Rückwärtsstichen.",
+        "Nähe die S-Kurve langsam und führe den Stoff sanft entlang der Linie. Bei Bedarf anhalten und mit Nadel im Stoff die Richtung in kleinen Schritten korrigieren. Nicht am Stoff ziehen.",
+        "Fotografiere beide Linien und die Rückseite. Vergleiche Linienführung, Ecke, Kurve und Nahtenden und beschreibe, was schwieriger war."
       ],
-      "rationale": "Praktischer Einstieg in Geradstich, Nahtkontrolle und Stichsicherung; verbindet das aktuelle Maschinenlernen mit früherem Fadenspannungswissen und dem frisch erlernten Nahtzugabenprinzip. Keine fertige Kleidung erforderlich. Nicht an einer unbekannten Maschine auf Verdacht die Spannung verstellen."
+      "rationale": "Direkte praktische Weiterentwicklung nach Geradstich und Nahtkontrolle. Neue Steuerungstechniken (Pivotieren und Führen an Kurven) mit kurzer Wiederaufnahme der Stichsicherung; keine Änderung der Fadenspannung und keine fertige Kleidung erforderlich. Andere Wiederholungen bleiben eingeplant."
     },
     "obsidianNote": {
-      "path": "fshin/construction/Sewing Machine Lockstitch and Thread Tension.md",
-      "status": "finalized practical knowledge note committed to private vault; local sync not verified"
-    },
-    "practicalSessions": [
-      {
-        "number": 1,
-        "title": "Straight stitch and seam control",
-        "status": "sample and final reflection reviewed",
-        "steps": [
-          "Verwende Reststoff, vorhandenes Garn und deine bereits eingerichtete Nähmaschine. Markiere zwei etwa 10 cm lange gerade Linien auf zwei übereinanderliegenden geeigneten Stoffresten.",
-          "Nähe eine langsame gerade Probenaht auf der ersten Linie. Sichere Anfang und Ende mit wenigen Rückwärtsstichen, sofern die Maschine diese Funktion hat; nicht am Stoff ziehen.",
-          "Lege zwei Reststoffkanten bündig rechts auf rechts. Nähe eine zweite Naht mit ca. 1 cm Nahtzugabe und gesicherten Enden. Nutze eine passende Markierung als Orientierung.",
-          "Kontrolliere Ober- und Unterseite: gerade Linien, gleichmässige Stiche, keine losen Schlaufen; klappe die zweite Naht auf und beurteile die Verbindung. Fotografiere die Probe von beiden Seiten und beschreibe Schwierigkeiten."
-        ],
-        "observations": [
-          "Four photos show a two-layer sewn fabric sample from multiple viewpoints and an opened seam with visible allowances.",
-          "Mostly straight seam and reasonably consistent stitch spacing; slightly drifting line.",
-          "Denser, slightly offset stitching near both ends suggests backtacking but method and strength not independently verified.",
-          "Contrasting light and dark threads; no major visible thread nests. Precise thread balance and allowance measurements cannot be confirmed from photos.",
-          "At least a joined sample is shown; the number of separate practice seams cannot be established solely from photos.",
-          "Learner reported backtacking both ends, approximately 1 cm allowance and holding seam under gentle pull; not independent measurements."
-        ],
-        "feedback": [
-          "Guide fabric at a consistent distance from the edge; measure allowance at several locations.",
-          "Use a few reverse stitches overlapping the same stitch line; avoid unnecessary long backtacking.",
-          "Check both sides and gently test the seam connection and ends; avoid speculative tension adjustments."
-        ],
-        "reflectionQuestions": [
-          "Hast du sowohl am Anfang als auch am Ende rückwärts genäht?",
-          "Wie breit ist die Nahtzugabe ungefähr an Anfang, Mitte und Ende?",
-          "Wenn du die beiden Stoffstücke vorsichtig auseinanderziehst, hält die Naht oder zeigen sich lose Schlaufen bzw. öffnet sie sich?"
-        ],
-        "reflectionAnswers": [
-          "Confirmed backtacking at both beginning and end.",
-          "Confirmed approximately 1 cm allowance at beginning, middle and end.",
-          "Confirmed seam holds on gentle pull."
-        ]
-      }
-    ],
-    "assessment": {
-      "recommendedRating": 4,
-      "ratingLabel": "Selbstständig geschafft",
-      "ratingScale": "Creative OS website option index, zero-based",
-      "status": "recommendation only; learner has not confirmed rating or completion",
-      "strengths": [
-        "Functional joined seam visually demonstrated and learner confirmed gentle pull test",
-        "Applied approximately 1 cm seam allowance and backtacked both ends per learner report",
-        "Mostly straight consistent stitches on first machine practice"
-      ],
-      "review": [
-        "Maintain consistent seam allowance and slow guided stitching",
-        "Short backtacking with overlapping stitch lines",
-        "Check both sides, test thread balance and identify loop symptoms in later practice"
-      ],
-      "limitations": [
-        "Exact seam allowance, optimal tension and separate sample count not independently verified"
-      ]
+      "path": "fshin/construction/Sewing Machine Curves and Corners.md",
+      "status": "initial practical note created in private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -503,6 +462,10 @@
     {
       "date": "2026-12-29",
       "event": "Objective 20 reflection confirmed reverse stitches at both ends, approximate 1 cm allowance and adequate seam performance on gentle pull. Recommended rating 4, finalized note and scheduled provisional review 2027-01-05 to 2027-01-12. Partial application of Objective 19 recorded without resetting its review."
+    },
+    {
+      "date": "2026-12-29",
+      "event": "Learner confirmed Objective 20 rating 4, archived practical evidence and confirmed review window. Learner chose practical short sewing machine work with auto focus. Published Objective 21 on curves and corners, preserving earlier review queue and using backtacking reinforcement."
     }
   ],
   "completedObjectives": [
@@ -1681,6 +1644,91 @@
         "status": "finalized knowledge note committed to private vault; local sync not verified"
       },
       "nextPreferredMode": "practical"
+    },
+    {
+      "objective": {
+        "id": "production-knowledge-020-sewing-machine-lockstitch-tension",
+        "expectedSessions": 19,
+        "skill": "Production Knowledge",
+        "title": "Sewing Machine Basics: Straight Stitch & Seam Control",
+        "practical": true,
+        "durationClass": "Kurz",
+        "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
+        "steps": [
+          "Verwende Reststoff, vorhandenes Garn und deine bereits eingerichtete Nähmaschine. Markiere zwei etwa 10 cm lange gerade Linien auf zwei übereinanderliegenden geeigneten Stoffresten.",
+          "Nähe eine langsame gerade Probenaht auf der ersten Linie. Sichere Anfang und Ende mit wenigen Rückwärtsstichen, sofern die Maschine diese Funktion hat; nicht am Stoff ziehen.",
+          "Lege zwei Reststoffkanten bündig rechts auf rechts. Nähe eine zweite Naht mit ca. 1 cm Nahtzugabe und gesicherten Enden. Nutze eine passende Markierung als Orientierung.",
+          "Kontrolliere Ober- und Unterseite: gerade Linien, gleichmässige Stiche, keine losen Schlaufen; klappe die zweite Naht auf und beurteile die Verbindung. Fotografiere die Probe von beiden Seiten und beschreibe Schwierigkeiten."
+        ],
+        "rationale": "Praktischer Einstieg in Geradstich, Nahtkontrolle und Stichsicherung; verbindet das aktuelle Maschinenlernen mit früherem Fadenspannungswissen und dem frisch erlernten Nahtzugabenprinzip. Keine fertige Kleidung erforderlich. Nicht an einer unbekannten Maschine auf Verdacht die Spannung verstellen."
+      },
+      "number": 20,
+      "completedAt": "2026-12-29",
+      "rating": 4,
+      "ratingLabel": "Selbstständig geschafft",
+      "rounds": [],
+      "practicalSessions": [
+        {
+          "number": 1,
+          "title": "Straight stitch and seam control",
+          "status": "sample and final reflection reviewed",
+          "steps": [
+            "Verwende Reststoff, vorhandenes Garn und deine bereits eingerichtete Nähmaschine. Markiere zwei etwa 10 cm lange gerade Linien auf zwei übereinanderliegenden geeigneten Stoffresten.",
+            "Nähe eine langsame gerade Probenaht auf der ersten Linie. Sichere Anfang und Ende mit wenigen Rückwärtsstichen, sofern die Maschine diese Funktion hat; nicht am Stoff ziehen.",
+            "Lege zwei Reststoffkanten bündig rechts auf rechts. Nähe eine zweite Naht mit ca. 1 cm Nahtzugabe und gesicherten Enden. Nutze eine passende Markierung als Orientierung.",
+            "Kontrolliere Ober- und Unterseite: gerade Linien, gleichmässige Stiche, keine losen Schlaufen; klappe die zweite Naht auf und beurteile die Verbindung. Fotografiere die Probe von beiden Seiten und beschreibe Schwierigkeiten."
+          ],
+          "observations": [
+            "Four photos show a two-layer sewn fabric sample from multiple viewpoints and an opened seam with visible allowances.",
+            "Mostly straight seam and reasonably consistent stitch spacing; slightly drifting line.",
+            "Denser, slightly offset stitching near both ends suggests backtacking but method and strength not independently verified.",
+            "Contrasting light and dark threads; no major visible thread nests. Precise thread balance and allowance measurements cannot be confirmed from photos.",
+            "At least a joined sample is shown; the number of separate practice seams cannot be established solely from photos.",
+            "Learner reported backtacking both ends, approximately 1 cm allowance and holding seam under gentle pull; not independent measurements."
+          ],
+          "feedback": [
+            "Guide fabric at a consistent distance from the edge; measure allowance at several locations.",
+            "Use a few reverse stitches overlapping the same stitch line; avoid unnecessary long backtacking.",
+            "Check both sides and gently test the seam connection and ends; avoid speculative tension adjustments."
+          ],
+          "reflectionQuestions": [
+            "Hast du sowohl am Anfang als auch am Ende rückwärts genäht?",
+            "Wie breit ist die Nahtzugabe ungefähr an Anfang, Mitte und Ende?",
+            "Wenn du die beiden Stoffstücke vorsichtig auseinanderziehst, hält die Naht oder zeigen sich lose Schlaufen bzw. öffnet sie sich?"
+          ],
+          "reflectionAnswers": [
+            "Confirmed backtacking at both beginning and end.",
+            "Confirmed approximately 1 cm allowance at beginning, middle and end.",
+            "Confirmed seam holds on gentle pull."
+          ]
+        }
+      ],
+      "assessment": {
+        "recommendedRating": 4,
+        "ratingLabel": "Selbstständig geschafft",
+        "ratingScale": "Creative OS website option index, zero-based",
+        "status": "confirmed by learner",
+        "strengths": [
+          "Functional joined seam visually demonstrated and learner confirmed gentle pull test",
+          "Applied approximately 1 cm seam allowance and backtacked both ends per learner report",
+          "Mostly straight consistent stitches on first machine practice"
+        ],
+        "review": [
+          "Maintain consistent seam allowance and slow guided stitching",
+          "Short backtacking with overlapping stitch lines",
+          "Check both sides, test thread balance and identify loop symptoms in later practice"
+        ],
+        "limitations": [
+          "Exact seam allowance, optimal tension and separate sample count not independently verified"
+        ],
+        "confirmedRating": 4,
+        "confirmedAt": "2026-12-29"
+      },
+      "obsidianNote": {
+        "path": "fshin/construction/Sewing Machine Lockstitch and Thread Tension.md",
+        "status": "finalized practical knowledge note committed to private vault; local sync not verified"
+      },
+      "nextPreferredMode": "practical"
     }
   ],
   "reviewSchedule": {
@@ -1889,7 +1937,7 @@
         "objectiveNumber": 20,
         "topic": "Sewing Machine Basics: Straight Stitch & Seam Control",
         "initialRating": 4,
-        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialRatingStatus": "confirmed",
         "initialStudyAt": "2026-12-29",
         "lastReviewedAt": null,
         "reviewCount": 0,
@@ -1903,7 +1951,7 @@
           "Short backtacking with overlapping stitch lines",
           "Check both sides, test thread balance and identify loop symptoms in later practice"
         ],
-        "status": "pending completion confirmation"
+        "status": "pending"
       }
     ]
   }
