@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "CLO 3D: From Pattern to Garment",
       "type": "short theoretical digital fashion foundations",
-      "status": "first prior knowledge round awaiting answers",
+      "status": "prior knowledge reviewed; application round awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -158,17 +158,39 @@
         "scope": "today only"
       }
     },
-    "continuationPoint": "Await the four answers to Objective 23 round 1. Evaluate 2D pattern vs simulated 3D garment, seam pairings, physical fabric behaviour vs appearance, and limits of virtual fit. Explain misconceptions and ask a short application round. Document progress in checkpoint and the private note; no software needed today.",
+    "continuationPoint": "Await round 2 answers on correcting physical stiffness versus texture, possible crossed or wrong sleeve seam connections, and altering shoulder width via 2D pattern rather than scaling mesh. Evaluate concept understanding, finalize note and spaced review if sufficient; no practical software skill verified.",
     "rounds": [
       {
         "number": 1,
         "title": "Prior Knowledge — Digital Patterns, Sewing and Simulation",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Was ist deiner Meinung nach der Unterschied zwischen dem 2D- und dem 3D-Arbeitsbereich in CLO?",
           "Du hast alle vier Schnittteile eines einfachen T-Shirts erstellt (Vorderteil, Rückenteil und zwei Ärmel). Was musst du dem Programm noch mitteilen, damit daraus ein zusammenhängendes Kleidungsstück entsteht?",
           "Du verwendest exakt dasselbe Schnittmuster zweimal, einmal mit schwerem Denim und einmal mit dünnem Chiffon. Warum könnten die beiden Kleidungsstücke in CLO völlig unterschiedlich aussehen?",
           "Wenn ein Kleidungsstück perfekt auf dem digitalen Avatar sitzt, bedeutet das automatisch, dass es auch in der Realität perfekt passen wird? Warum?"
+        ],
+        "answers": [
+          "2D is mockup-like and pattern; 3D shows garment on model or standalone viewable from all sides.",
+          "Where the seams are.",
+          "Denim is stiffer than chiffon; simulation accounts for it.",
+          "No, because my size differs from the avatar unless it can be adjusted."
+        ],
+        "feedback": [
+          "Correct basic distinction; 2D is actual measurable pattern geometry, not just a graphic mockup.",
+          "Correct; specify matching edge pairs and direction.",
+          "Correct physical stiffness comparison; weight and stretch also influence drape.",
+          "Correct; avatar measurements can be adjusted, but real fabric, movement and construction can still differ."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Application — physical properties, sewing orientation and pattern edits",
+        "status": "awaiting answers",
+        "questions": [
+          "Die Jacke sieht optisch wie schweres Leder aus, fällt aber viel zu weich zusammen. Was würdest du verändern?",
+          "Beim Simulieren verdreht sich einer der Ärmel komplett. Was könnte bei der digitalen Konstruktion falsch gelaufen sein?",
+          "Dir gefällt die Jacke, aber du möchtest die Schultern verbreitern. Weshalb wäre es sinnvoller, die tatsächlichen Schnittteile anzupassen, statt einfach das fertige 3D-Objekt breiter zu skalieren?"
         ],
         "answers": [],
         "feedback": null
@@ -194,7 +216,7 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/CLO 3D - From Pattern to Garment.md",
-      "status": "initial note created in private vault; local sync not verified"
+      "status": "Round 1 and concepts documented, Round 2 added; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -513,6 +535,10 @@
     {
       "date": "2026-12-30",
       "event": "Learner confirmed Objective 22 rating 3; retention review recorded under Objective 16 without changing its initial rating. Selected Objective 23 short theoretical CLO 3D new topic. Published assignment, created initial vault note, asked four prior knowledge questions."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Objective 23 prior knowledge reviewed; learner correctly recognizes basic 2D/3D distinction, seam requirement, material stiffness and avatar fit limitation. Explained exact edge pairing, physical vs visual material properties, and 2D geometry. Asked 3 application questions."
     }
   ],
   "completedObjectives": [
