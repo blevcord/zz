@@ -132,7 +132,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "awaiting_completion_confirmation",
     "configuredObjective": {
       "id": "production-knowledge-024-clean-seams-and-edge-finishing",
       "title": "Clean Seams & Edge Finishing",
@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Clean Seams & Edge Finishing",
       "type": "short theoretical construction foundations",
-      "status": "Round 1 reviewed and concept explanations given; application round awaiting answers",
+      "status": "both theory rounds evaluated; rating recommendation pending confirmation",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -159,7 +159,7 @@
         "scope": "today only"
       }
     },
-    "continuationPoint": "Evaluate round 2: wrong sides together for intentionally external seam allowances; straight stitch joins but does not finish raw edges; combine RST and turn for hidden side seams with separately visible topstitch near zipper. Clarify next step and rate based on independent recall vs supported transfer; practical technique not yet verified.",
+    "continuationPoint": "Await learner confirmation of Objective 24 rating and next theoretical objective duration, optional area/focus or end for today. Suggest future practical project-based review but do not change today's theory-only preference or force practical mode.",
     "rounds": [
       {
         "number": 1,
@@ -187,14 +187,22 @@
       {
         "number": 2,
         "title": "Application — exposed vs concealed construction, edge finish and topstitching",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Du möchtest bei einer Tasche absichtlich die Nahtzugaben aussen zeigen. Welche Stoffseiten würdest du aufeinanderlegen?",
           "Warum reicht eine normale gerade Verbindungsnaht nicht unbedingt aus, um einen stark ausfransenden Stoff dauerhaft sauber zu verarbeiten?",
           "Wie könntest du bei deinem Moneybag die seitlichen Verbindungsnähte verstecken, aber trotzdem eine sichtbare dekorative Steppnaht entlang des Reissverschlusses erzeugen?"
         ],
-        "answers": [],
-        "feedback": null
+        "answers": [
+          "Wrong sides together.",
+          "A clean seam does not necessarily protect against fraying.",
+          "Does not know."
+        ],
+        "feedback": [
+          "Correct for external allowances on a simple seam.",
+          "Correct distinction; edge finishing separate from joining.",
+          "Not yet understood; explained topstitch at zipper from outside then join sides right sides together and turn through open zipper for a simple unlined pouch."
+        ]
       }
     ],
     "practicalSessions": [],
@@ -217,7 +225,26 @@
     },
     "obsidianNote": {
       "path": "fshin/construction/Clean Seams and Edge Finishing.md",
-      "status": "Round 1 feedback and Round 2 questions committed; local sync not verified"
+      "status": "Final learning note and provisional assessment committed; local sync not verified"
+    },
+    "assessment": {
+      "recommendedRating": 2,
+      "ratingLabel": "Mit viel Hilfe geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "recommendation only; learner has not confirmed rating or completion",
+      "strengths": [
+        "After explanation correctly identified wrong sides together for exposed allowances",
+        "Distinguished clean joining seam from fray protection after explanation"
+      ],
+      "review": [
+        "Right sides together vs wrong sides together, imagine/open/turn simple seam or pouch",
+        "Distinguish joining seam, raw edge finishing and backtacking",
+        "Combine concealed seams and intentional visible topstitching on a small pouch or scrap project; zipper order if available"
+      ],
+      "limitations": [
+        "Initial RST orientation was reversed; pouch turning and visible topstitch combination not independently explained",
+        "No practical construction performed or verified"
+      ]
     }
   },
   "recoveredProgress": [
@@ -322,6 +349,10 @@
     {
       "topic": "CLO 3D pattern edits, digital sewing, physical vs visual fabric properties, virtual fitting; later practical garment simulation",
       "priority": "review later"
+    },
+    {
+      "topic": "Concealed vs exposed seam construction, edge finishing and visible topstitching; project-based pouch application",
+      "priority": "review soon"
     }
   ],
   "limitations": [
@@ -556,6 +587,10 @@
     {
       "date": "2026-12-30",
       "event": "Objective 24 round 1 diagnosed reversed RST orientation, missing understanding of turning pouch, confusion between fraying and seam quality, and unknown topstitching function. Explained concepts and posed three application questions; no practical work required."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Objective 24 round 2: wrong sides together for exposed seams and separate edge finishing understood after explanation; combination of concealed side seam and zipper topstitch could not be explained. Recommended 2 pending confirmation; review Dec 31–Jan 2, preferably project-based when learner chooses practical. Final note committed."
     }
   ],
   "completedObjectives": [
@@ -2417,6 +2452,27 @@
           "Later practical small original garment simulation if software available"
         ],
         "status": "pending"
+      },
+      {
+        "id": "objective-24",
+        "objectiveNumber": 24,
+        "topic": "Clean Seams & Edge Finishing",
+        "initialRating": 2,
+        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialStudyAt": "2026-12-30",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2026-12-31",
+          "to": "2027-01-02"
+        },
+        "focus": [
+          "Right sides together vs wrong sides together, imagine/open/turn simple seam or pouch",
+          "Distinguish joining seam, raw edge finishing and backtacking",
+          "Combine concealed seams and intentional visible topstitching on a small pouch or scrap project; zipper order if available"
+        ],
+        "status": "pending completion confirmation"
       }
     ]
   }
