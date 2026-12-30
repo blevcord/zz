@@ -132,25 +132,26 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "awaiting_completion_confirmation",
+    "status": "active",
     "configuredObjective": {
-      "id": "digital-fashion-023-clo3d-pattern-to-garment",
-      "title": "CLO 3D: From Pattern to Garment",
-      "skill": "Digital Fashion / CLO 3D",
+      "id": "production-knowledge-024-clean-seams-and-edge-finishing",
+      "title": "Clean Seams & Edge Finishing",
+      "skill": "Production Knowledge / Construction",
       "status": "published theoretical objective in next-objective.json; local website state not verified",
-      "expectedSessions": 22
+      "expectedSessions": 23
     },
     "lastReportedStudy": {
-      "title": "CLO 3D: From Pattern to Garment",
-      "type": "short theoretical digital fashion foundations",
-      "status": "two theoretical rounds assessed; rating recommendation pending confirmation",
+      "title": "Clean Seams & Edge Finishing",
+      "type": "short theoretical construction foundations",
+      "status": "prior knowledge round awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
       "mode": "theoretical",
       "durationClass": "Kurz",
-      "area": "CLO 3D",
+      "area": "auto",
       "learningFocus": "new topic",
+      "selectedArea": "construction",
       "selectedLearningType": "new topic",
       "sessionPreference": {
         "date": "2026-12-30",
@@ -158,92 +159,43 @@
         "scope": "today only"
       }
     },
-    "continuationPoint": "Await learner confirmation of Objective 23 rating and selection of next theoretical objective duration, optional area and learning focus or end for today. Do not publish next before confirmation.",
+    "continuationPoint": "Await Objective 24 round 1 answers; assess right sides together for concealed plain seam, turning pouch right side out via opening, raw cut edges vs seam finish, and functional/decorative topstitching. Explain terminology with changed examples (including seam finishes, and French or flat-felled seam if useful). Ask concise transfer round. Update private note and checkpoint.",
     "rounds": [
       {
         "number": 1,
-        "title": "Prior Knowledge — Digital Patterns, Sewing and Simulation",
-        "status": "answered and reviewed",
+        "title": "Prior Knowledge — Clean Seams & Edge Finishing",
+        "status": "awaiting answers",
         "questions": [
-          "Was ist deiner Meinung nach der Unterschied zwischen dem 2D- und dem 3D-Arbeitsbereich in CLO?",
-          "Du hast alle vier Schnittteile eines einfachen T-Shirts erstellt (Vorderteil, Rückenteil und zwei Ärmel). Was musst du dem Programm noch mitteilen, damit daraus ein zusammenhängendes Kleidungsstück entsteht?",
-          "Du verwendest exakt dasselbe Schnittmuster zweimal, einmal mit schwerem Denim und einmal mit dünnem Chiffon. Warum könnten die beiden Kleidungsstücke in CLO völlig unterschiedlich aussehen?",
-          "Wenn ein Kleidungsstück perfekt auf dem digitalen Avatar sitzt, bedeutet das automatisch, dass es auch in der Realität perfekt passen wird? Warum?"
+          "Was bedeutet es, zwei Stoffteile right sides together zu vernähen?",
+          "Du möchtest eine kleine Patchwork-Tasche herstellen, bei der die Verbindungsnähte aussen nicht sichtbar sind. Wie würdest du die Stoffteile aufeinanderlegen und was würdest du nach dem Nähen machen?",
+          "Warum könnte eine Naht trotz sauberer Optik von aussen innen noch ausfransen?",
+          "Warum besitzen viele Jeans absichtlich sichtbare Nähte entlang der Taschen und anderer Kanten? Sind diese rein dekorativ oder könnten sie zusätzlich eine Funktion erfüllen?"
         ],
-        "answers": [
-          "2D is mockup-like and pattern; 3D shows garment on model or standalone viewable from all sides.",
-          "Where the seams are.",
-          "Denim is stiffer than chiffon; simulation accounts for it.",
-          "No, because my size differs from the avatar unless it can be adjusted."
-        ],
-        "feedback": [
-          "Correct basic distinction; 2D is actual measurable pattern geometry, not just a graphic mockup.",
-          "Correct; specify matching edge pairs and direction.",
-          "Correct physical stiffness comparison; weight and stretch also influence drape.",
-          "Correct; avatar measurements can be adjusted, but real fabric, movement and construction can still differ."
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Application — physical properties, sewing orientation and pattern edits",
-        "status": "answered and reviewed",
-        "questions": [
-          "Die Jacke sieht optisch wie schweres Leder aus, fällt aber viel zu weich zusammen. Was würdest du verändern?",
-          "Beim Simulieren verdreht sich einer der Ärmel komplett. Was könnte bei der digitalen Konstruktion falsch gelaufen sein?",
-          "Dir gefällt die Jacke, aber du möchtest die Schultern verbreitern. Weshalb wäre es sinnvoller, die tatsächlichen Schnittteile anzupassen, statt einfach das fertige 3D-Objekt breiter zu skalieren?"
-        ],
-        "answers": [
-          "Change the physical properties to leather, not just the appearance.",
-          "Either a bug or the patterns were sewn incorrectly digitally.",
-          "Otherwise one could forget to change the actual pattern when making the garment in reality."
-        ],
-        "feedback": [
-          "Correct: appropriate physical properties, not visual texture alone, determine simulated material behaviour.",
-          "Correct potential construction issue; inspect sewing pairings and directions first before assuming a bug.",
-          "Correct: modifying the actual pattern records the construction change for physical production; targeted changes and resimulation allow controlled proportions/fit."
-        ]
+        "answers": [],
+        "feedback": null
       }
     ],
     "practicalSessions": [],
     "deferredObjectives": [],
     "objective": {
-      "id": "digital-fashion-023-clo3d-pattern-to-garment",
-      "expectedSessions": 22,
-      "skill": "Digital Fashion / CLO 3D",
-      "title": "CLO 3D: From Pattern to Garment",
+      "id": "production-knowledge-024-clean-seams-and-edge-finishing",
+      "expectedSessions": 23,
+      "skill": "Production Knowledge / Construction",
+      "title": "Clean Seams & Edge Finishing",
       "practical": false,
       "durationClass": "Kurz",
       "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
       "steps": [
-        "Erkläre aus deinem Vorwissen den Unterschied zwischen 2D-Schnittteilen und einem simulierten 3D-Kleidungsstück.",
-        "Beschreibe, wie digitale Nahtzuordnungen ein T-Shirt aus mehreren Schnittteilen entstehen lassen.",
-        "Vergleiche Stoffverhalten von identischen Schnittmustern mit verschiedenen physikalischen Materialien und beurteile Grenzen der digitalen Passform.",
-        "Besprich deine Antworten und übertrage die Grundlagen auf ein zweites Kleidungsbeispiel."
+        "Unterscheide typische Stoffvorder- und Rückseiten sowie das Prinzip right sides together.",
+        "Erkläre, wie sich die Nahtzugaben einer kleinen Patchwork-Tasche nach innen verlagern lassen.",
+        "Unterscheide saubere Aussenoptik, Versäuberung offener Schnittkanten und sichtbare Topstitching-Nähte.",
+        "Besprich deine Antworten und beurteile Nahtverarbeitungen für unterschiedliche Stoffe bzw. Designs."
       ],
-      "rationale": "Theoretischer Einstieg in CLO 3D als neues Thema; vorhandene Kenntnisse aus Pattern Making, Textiles und Construction auf digitale Schnittentwicklung übertragen. Keine Software erforderlich."
+      "rationale": "Neues theoretisches Thema nach den ersten Nähmaschinen- und Patchwork-Grundlagen. Bewusst zwischen sichtbarer und verdeckter Konstruktion sowie dekorativer und funktionaler Verarbeitung entscheiden. Keine Materialien nötig."
     },
     "obsidianNote": {
-      "path": "fshin/pattern making/CLO 3D - From Pattern to Garment.md",
-      "status": "Final learning note and provisional assessment committed; local sync not verified"
-    },
-    "assessment": {
-      "recommendedRating": 4,
-      "ratingLabel": "Selbstständig geschafft",
-      "ratingScale": "Creative OS website option index, zero-based",
-      "status": "recommendation only; learner has not confirmed rating or completion",
-      "strengths": [
-        "Recognized 2D patterns, 3D garments, sewing assignments, differing physical material properties and avatar fit limitations",
-        "Correct transfer to three jacket scenarios: physical properties vs visual appearance, possible wrong seam pairings, and need to edit physical pattern geometry"
-      ],
-      "review": [
-        "2D pattern geometry vs simulated 3D garment; targeted pattern edits",
-        "Correct seam edge pairings, sewing directions and troubleshooting twisted pieces",
-        "Visual versus physical material properties and limitations of virtual fitting",
-        "Later practical small original garment simulation if software available"
-      ],
-      "limitations": [
-        "No practical CLO operation, garment simulation or real fit test performed"
-      ]
+      "path": "fshin/construction/Clean Seams and Edge Finishing.md",
+      "status": "initial note created in private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -574,6 +526,10 @@
     {
       "date": "2026-12-30",
       "event": "Objective 23 application answers reviewed. Learner independently applied conceptual foundations; no practical CLO operation verified. Recommended rating 4 pending confirmation, provisional review Jan 6–13, note finalized."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Learner confirmed Objective 23 rating 4. Selected Objective 24 short theoretical, area auto, new topic. Chose construction: clean seams and edge finishing, relevant to project-based sewing. Published and created private note; first prior knowledge questions awaiting answers."
     }
   ],
   "completedObjectives": [
@@ -2066,6 +2022,99 @@
         "status": "finalized and confirmed in private vault; local sync not verified"
       },
       "nextPreferredMode": "theoretical"
+    },
+    {
+      "objective": {
+        "id": "digital-fashion-023-clo3d-pattern-to-garment",
+        "expectedSessions": 22,
+        "skill": "Digital Fashion / CLO 3D",
+        "title": "CLO 3D: From Pattern to Garment",
+        "practical": false,
+        "durationClass": "Kurz",
+        "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
+        "steps": [
+          "Erkläre aus deinem Vorwissen den Unterschied zwischen 2D-Schnittteilen und einem simulierten 3D-Kleidungsstück.",
+          "Beschreibe, wie digitale Nahtzuordnungen ein T-Shirt aus mehreren Schnittteilen entstehen lassen.",
+          "Vergleiche Stoffverhalten von identischen Schnittmustern mit verschiedenen physikalischen Materialien und beurteile Grenzen der digitalen Passform.",
+          "Besprich deine Antworten und übertrage die Grundlagen auf ein zweites Kleidungsbeispiel."
+        ],
+        "rationale": "Theoretischer Einstieg in CLO 3D als neues Thema; vorhandene Kenntnisse aus Pattern Making, Textiles und Construction auf digitale Schnittentwicklung übertragen. Keine Software erforderlich."
+      },
+      "number": 23,
+      "completedAt": "2026-12-30",
+      "rating": 4,
+      "ratingLabel": "Selbstständig geschafft",
+      "rounds": [
+        {
+          "number": 1,
+          "title": "Prior Knowledge — Digital Patterns, Sewing and Simulation",
+          "status": "answered and reviewed",
+          "questions": [
+            "Was ist deiner Meinung nach der Unterschied zwischen dem 2D- und dem 3D-Arbeitsbereich in CLO?",
+            "Du hast alle vier Schnittteile eines einfachen T-Shirts erstellt (Vorderteil, Rückenteil und zwei Ärmel). Was musst du dem Programm noch mitteilen, damit daraus ein zusammenhängendes Kleidungsstück entsteht?",
+            "Du verwendest exakt dasselbe Schnittmuster zweimal, einmal mit schwerem Denim und einmal mit dünnem Chiffon. Warum könnten die beiden Kleidungsstücke in CLO völlig unterschiedlich aussehen?",
+            "Wenn ein Kleidungsstück perfekt auf dem digitalen Avatar sitzt, bedeutet das automatisch, dass es auch in der Realität perfekt passen wird? Warum?"
+          ],
+          "answers": [
+            "2D is mockup-like and pattern; 3D shows garment on model or standalone viewable from all sides.",
+            "Where the seams are.",
+            "Denim is stiffer than chiffon; simulation accounts for it.",
+            "No, because my size differs from the avatar unless it can be adjusted."
+          ],
+          "feedback": [
+            "Correct basic distinction; 2D is actual measurable pattern geometry, not just a graphic mockup.",
+            "Correct; specify matching edge pairs and direction.",
+            "Correct physical stiffness comparison; weight and stretch also influence drape.",
+            "Correct; avatar measurements can be adjusted, but real fabric, movement and construction can still differ."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Application — physical properties, sewing orientation and pattern edits",
+          "status": "answered and reviewed",
+          "questions": [
+            "Die Jacke sieht optisch wie schweres Leder aus, fällt aber viel zu weich zusammen. Was würdest du verändern?",
+            "Beim Simulieren verdreht sich einer der Ärmel komplett. Was könnte bei der digitalen Konstruktion falsch gelaufen sein?",
+            "Dir gefällt die Jacke, aber du möchtest die Schultern verbreitern. Weshalb wäre es sinnvoller, die tatsächlichen Schnittteile anzupassen, statt einfach das fertige 3D-Objekt breiter zu skalieren?"
+          ],
+          "answers": [
+            "Change the physical properties to leather, not just the appearance.",
+            "Either a bug or the patterns were sewn incorrectly digitally.",
+            "Otherwise one could forget to change the actual pattern when making the garment in reality."
+          ],
+          "feedback": [
+            "Correct: appropriate physical properties, not visual texture alone, determine simulated material behaviour.",
+            "Correct potential construction issue; inspect sewing pairings and directions first before assuming a bug.",
+            "Correct: modifying the actual pattern records the construction change for physical production; targeted changes and resimulation allow controlled proportions/fit."
+          ]
+        }
+      ],
+      "assessment": {
+        "recommendedRating": 4,
+        "ratingLabel": "Selbstständig geschafft",
+        "ratingScale": "Creative OS website option index, zero-based",
+        "status": "confirmed by learner",
+        "strengths": [
+          "Recognized 2D patterns, 3D garments, sewing assignments, differing physical material properties and avatar fit limitations",
+          "Correct transfer to three jacket scenarios: physical properties vs visual appearance, possible wrong seam pairings, and need to edit physical pattern geometry"
+        ],
+        "review": [
+          "2D pattern geometry vs simulated 3D garment; targeted pattern edits",
+          "Correct seam edge pairings, sewing directions and troubleshooting twisted pieces",
+          "Visual versus physical material properties and limitations of virtual fitting",
+          "Later practical small original garment simulation if software available"
+        ],
+        "limitations": [
+          "No practical CLO operation, garment simulation or real fit test performed"
+        ],
+        "confirmedRating": 4,
+        "confirmedAt": "2026-12-30"
+      },
+      "obsidianNote": {
+        "path": "fshin/pattern making/CLO 3D - From Pattern to Garment.md",
+        "status": "finalized and confirmed in private vault; local sync not verified"
+      },
+      "nextPreferredMode": "theoretical"
     }
   ],
   "reviewSchedule": {
@@ -2326,7 +2375,7 @@
         "objectiveNumber": 23,
         "topic": "CLO 3D: From Pattern to Garment",
         "initialRating": 4,
-        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialRatingStatus": "confirmed",
         "initialStudyAt": "2026-12-30",
         "lastReviewedAt": null,
         "reviewCount": 0,
@@ -2341,7 +2390,7 @@
           "Visual versus physical material properties and limitations of virtual fitting",
           "Later practical small original garment simulation if software available"
         ],
-        "status": "pending completion confirmation"
+        "status": "pending"
       }
     ]
   }
