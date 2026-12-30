@@ -132,123 +132,69 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "awaiting_completion_confirmation",
+    "status": "active",
     "configuredObjective": {
-      "id": "pattern-making-022-grainline-bias-applied-review",
-      "title": "Grainline & Bias: Applied Pattern Making",
-      "skill": "Pattern Making",
+      "id": "digital-fashion-023-clo3d-pattern-to-garment",
+      "title": "CLO 3D: From Pattern to Garment",
+      "skill": "Digital Fashion / CLO 3D",
       "status": "published theoretical objective in next-objective.json; local website state not verified",
-      "expectedSessions": 21
+      "expectedSessions": 22
     },
     "lastReportedStudy": {
-      "title": "Grainline & Bias: Applied Pattern Making",
-      "type": "short theoretical pattern making review",
-      "status": "two theoretical rounds reviewed and assessed; rating recommendation pending confirmation",
+      "title": "CLO 3D: From Pattern to Garment",
+      "type": "short theoretical digital fashion foundations",
+      "status": "first prior knowledge round awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
       "mode": "theoretical",
       "durationClass": "Kurz",
-      "area": "pattern making",
-      "learningFocus": "auto",
-      "selectedLearningType": "review",
+      "area": "CLO 3D",
+      "learningFocus": "new topic",
+      "selectedLearningType": "new topic",
       "sessionPreference": {
         "date": "2026-12-30",
         "mode": "theoretical",
         "scope": "today only"
       }
     },
-    "continuationPoint": "Await learner confirmation of Objective 22 rating and next mode/duration/optional area/focus or stop today; theoretical only today. Original Objective 16 next review scheduled 2–6 Jan 2027; do not duplicate schedule entry for same topic.",
+    "continuationPoint": "Await the four answers to Objective 23 round 1. Evaluate 2D pattern vs simulated 3D garment, seam pairings, physical fabric behaviour vs appearance, and limits of virtual fit. Explain misconceptions and ask a short application round. Document progress in checkpoint and the private note; no software needed today.",
     "rounds": [
       {
         "number": 1,
-        "title": "Active Recall — Grainline & Bias applied to pattern making",
-        "status": "answered and reviewed",
+        "title": "Prior Knowledge — Digital Patterns, Sewing and Simulation",
+        "status": "awaiting answers",
         "questions": [
-          "Wie nennt man die Stoffrichtungen A, B und C auf Englisch? (A parallel zur Webkante, B quer dazu, C diagonal bei 45 Grad.)",
-          "Warum lässt sich gewebter Stoff in Richtung C meistens stärker verformen, obwohl die einzelnen Fäden nicht elastisch sind?",
-          "Du möchtest eine Straight-Leg-Jeans entwerfen, deren Hosenbeine ihre Form möglichst gut behalten. In welcher Richtung würdest du den Schnitt auf dem Stoff platzieren und warum?",
-          "Was könnte passieren, wenn du das linke Hosenbein im geraden Fadenlauf und das rechte diagonal zuschneidest?"
+          "Was ist deiner Meinung nach der Unterschied zwischen dem 2D- und dem 3D-Arbeitsbereich in CLO?",
+          "Du hast alle vier Schnittteile eines einfachen T-Shirts erstellt (Vorderteil, Rückenteil und zwei Ärmel). Was musst du dem Programm noch mitteilen, damit daraus ein zusammenhängendes Kleidungsstück entsteht?",
+          "Du verwendest exakt dasselbe Schnittmuster zweimal, einmal mit schwerem Denim und einmal mit dünnem Chiffon. Warum könnten die beiden Kleidungsstücke in CLO völlig unterschiedlich aussehen?",
+          "Wenn ein Kleidungsstück perfekt auf dem digitalen Avatar sitzt, bedeutet das automatisch, dass es auch in der Realität perfekt passen wird? Warum?"
         ],
-        "answers": [
-          "A weft, B warp, C bias.",
-          "The angle of the threads changes when pulled.",
-          "Would cut straight; unsure of the exact term (straight cut).",
-          "One leg drapes differently from the other."
-        ],
-        "feedback": [
-          "Warp and weft reversed; bias correct. A is warp or lengthwise/straight grain, B weft or crossgrain.",
-          "Correct: the woven structure deforms through angle changes.",
-          "Correct direction for a conventional stable jeans leg; term straight grain.",
-          "Correct transfer: mismatched grain may yield differing drape, deformation and asymmetry."
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Application — bias cut, grainline alignment and stretch",
-        "status": "answered and reviewed",
-        "questions": [
-          "Du möchtest aus einem nicht elastischen gewebten Stoff ein Kleid herstellen, das sich möglichst fliessend an den Körper anschmiegt. Welche Schnittrichtung wäre dafür interessant?",
-          "Die beiden Enden der Grainline-Markierung auf deinem Schnittmuster sind 12 cm und 15 cm von der Webkante entfernt. Was musst du korrigieren, wenn du im geraden Fadenlauf zuschneiden möchtest?",
-          "Warum ist Bias trotz seiner erhöhten Dehnbarkeit nicht automatisch dasselbe wie Stretchstoff?"
-        ],
-        "answers": [
-          "Bias.",
-          "Make both grainline ends the same distance from the selvedge, either 15 or 12 cm.",
-          "Because it is a cut and not a fabric."
-        ],
-        "feedback": [
-          "Correct application to fluid body-skimming garment.",
-          "Correct: equal perpendicular distances make the grainline parallel to selvedge when straight grain is intended.",
-          "Correct distinction in principle; bias is a direction, bias cut a cutting method, stretch a material property. Diagonal structural deformation does not necessarily provide elastic recovery."
-        ]
+        "answers": [],
+        "feedback": null
       }
     ],
     "practicalSessions": [],
     "deferredObjectives": [],
     "objective": {
-      "id": "pattern-making-022-grainline-bias-applied-review",
-      "expectedSessions": 21,
-      "skill": "Pattern Making",
-      "title": "Grainline & Bias: Applied Pattern Making",
+      "id": "digital-fashion-023-clo3d-pattern-to-garment",
+      "expectedSessions": 22,
+      "skill": "Digital Fashion / CLO 3D",
+      "title": "CLO 3D: From Pattern to Garment",
       "practical": false,
       "durationClass": "Kurz",
       "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
       "steps": [
-        "Rufe ohne Nachschlagen die drei Fadenrichtungen (längs, quer und diagonal) und das Prinzip der diagonalen Verformbarkeit ab.",
-        "Beurteile, wie die Ausrichtung von Schnittteilen den Fall, die Formstabilität und die Symmetrie einer Straight-Leg-Jeans beeinflusst.",
-        "Besprich deine Antworten, kläre Wissenslücken und beantworte eine kurze Transferfrage mit einem neuen Beispiel."
+        "Erkläre aus deinem Vorwissen den Unterschied zwischen 2D-Schnittteilen und einem simulierten 3D-Kleidungsstück.",
+        "Beschreibe, wie digitale Nahtzuordnungen ein T-Shirt aus mehreren Schnittteilen entstehen lassen.",
+        "Vergleiche Stoffverhalten von identischen Schnittmustern mit verschiedenen physikalischen Materialien und beurteile Grenzen der digitalen Passform.",
+        "Besprich deine Antworten und übertrage die Grundlagen auf ein zweites Kleidungsbeispiel."
       ],
-      "rationale": "Fällige Wiederholung von Objective 16 (Grainline & Bias, ursprüngliche Bewertung: Mit viel Hilfe geschafft) innerhalb des gewählten Bereichs Pattern Making. Beurteilung durch aktives Abrufen und neue Anwendungsbeispiele, keine Materialien notwendig."
+      "rationale": "Theoretischer Einstieg in CLO 3D als neues Thema; vorhandene Kenntnisse aus Pattern Making, Textiles und Construction auf digitale Schnittentwicklung übertragen. Keine Software erforderlich."
     },
-    "reviewOf": [
-      "objective-16"
-    ],
     "obsidianNote": {
-      "path": "fshin/pattern making/Grainline and Bias Applied Review.md",
-      "status": "Final learning note and provisional assessment committed; local sync not verified"
-    },
-    "assessment": {
-      "recommendedRating": 3,
-      "ratingLabel": "Mit wenig Hilfe geschafft",
-      "ratingScale": "Creative OS website option index, zero-based",
-      "status": "recommendation only; learner has not confirmed rating or completion",
-      "strengths": [
-        "Independent recall of bias and diagonal angle-change explanation",
-        "Correct applied grain direction and asymmetrical drape reasoning",
-        "Correct alignment of grainline and body-skimming bias cut after feedback",
-        "Distinguished cut and fabric property in principle"
-      ],
-      "review": [
-        "Recall warp, weft and selvedge without diagram labels; straight grain terminology",
-        "True bias (45-degree direction) vs bias cut; deformation vs elastic recovery",
-        "Align actual pattern grainline parallel to selvedge, compare fabric drape where practical"
-      ],
-      "limitations": [
-        "Warp and weft reversed in initial recall; straight grain terminology unsure",
-        "Second round followed explanation, not delayed independent recall",
-        "No practical fabric test performed"
-      ]
+      "path": "fshin/pattern making/CLO 3D - From Pattern to Garment.md",
+      "status": "initial note created in private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -563,6 +509,10 @@
     {
       "date": "2026-12-30",
       "event": "Objective 22 application round assessed; stronger conceptual retention than initial Objective 16, terminology remains weak. Recommended rating 3, not yet confirmed. Updated original topic review record and scheduled 2–6 Jan 2027; initial rating unchanged. Final note committed."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Learner confirmed Objective 22 rating 3; retention review recorded under Objective 16 without changing its initial rating. Selected Objective 23 short theoretical CLO 3D new topic. Published assignment, created initial vault note, asked four prior knowledge questions."
     }
   ],
   "completedObjectives": [
@@ -1957,6 +1907,104 @@
         "status": "finalized and confirmed in private vault; local sync not verified"
       },
       "nextPreferredMode": "theoretical"
+    },
+    {
+      "objective": {
+        "id": "pattern-making-022-grainline-bias-applied-review",
+        "expectedSessions": 21,
+        "skill": "Pattern Making",
+        "title": "Grainline & Bias: Applied Pattern Making",
+        "practical": false,
+        "durationClass": "Kurz",
+        "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
+        "steps": [
+          "Rufe ohne Nachschlagen die drei Fadenrichtungen (längs, quer und diagonal) und das Prinzip der diagonalen Verformbarkeit ab.",
+          "Beurteile, wie die Ausrichtung von Schnittteilen den Fall, die Formstabilität und die Symmetrie einer Straight-Leg-Jeans beeinflusst.",
+          "Besprich deine Antworten, kläre Wissenslücken und beantworte eine kurze Transferfrage mit einem neuen Beispiel."
+        ],
+        "rationale": "Fällige Wiederholung von Objective 16 (Grainline & Bias, ursprüngliche Bewertung: Mit viel Hilfe geschafft) innerhalb des gewählten Bereichs Pattern Making. Beurteilung durch aktives Abrufen und neue Anwendungsbeispiele, keine Materialien notwendig."
+      },
+      "number": 22,
+      "completedAt": "2026-12-30",
+      "rating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "rounds": [
+        {
+          "number": 1,
+          "title": "Active Recall — Grainline & Bias applied to pattern making",
+          "status": "answered and reviewed",
+          "questions": [
+            "Wie nennt man die Stoffrichtungen A, B und C auf Englisch? (A parallel zur Webkante, B quer dazu, C diagonal bei 45 Grad.)",
+            "Warum lässt sich gewebter Stoff in Richtung C meistens stärker verformen, obwohl die einzelnen Fäden nicht elastisch sind?",
+            "Du möchtest eine Straight-Leg-Jeans entwerfen, deren Hosenbeine ihre Form möglichst gut behalten. In welcher Richtung würdest du den Schnitt auf dem Stoff platzieren und warum?",
+            "Was könnte passieren, wenn du das linke Hosenbein im geraden Fadenlauf und das rechte diagonal zuschneidest?"
+          ],
+          "answers": [
+            "A weft, B warp, C bias.",
+            "The angle of the threads changes when pulled.",
+            "Would cut straight; unsure of the exact term (straight cut).",
+            "One leg drapes differently from the other."
+          ],
+          "feedback": [
+            "Warp and weft reversed; bias correct. A is warp or lengthwise/straight grain, B weft or crossgrain.",
+            "Correct: the woven structure deforms through angle changes.",
+            "Correct direction for a conventional stable jeans leg; term straight grain.",
+            "Correct transfer: mismatched grain may yield differing drape, deformation and asymmetry."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Application — bias cut, grainline alignment and stretch",
+          "status": "answered and reviewed",
+          "questions": [
+            "Du möchtest aus einem nicht elastischen gewebten Stoff ein Kleid herstellen, das sich möglichst fliessend an den Körper anschmiegt. Welche Schnittrichtung wäre dafür interessant?",
+            "Die beiden Enden der Grainline-Markierung auf deinem Schnittmuster sind 12 cm und 15 cm von der Webkante entfernt. Was musst du korrigieren, wenn du im geraden Fadenlauf zuschneiden möchtest?",
+            "Warum ist Bias trotz seiner erhöhten Dehnbarkeit nicht automatisch dasselbe wie Stretchstoff?"
+          ],
+          "answers": [
+            "Bias.",
+            "Make both grainline ends the same distance from the selvedge, either 15 or 12 cm.",
+            "Because it is a cut and not a fabric."
+          ],
+          "feedback": [
+            "Correct application to fluid body-skimming garment.",
+            "Correct: equal perpendicular distances make the grainline parallel to selvedge when straight grain is intended.",
+            "Correct distinction in principle; bias is a direction, bias cut a cutting method, stretch a material property. Diagonal structural deformation does not necessarily provide elastic recovery."
+          ]
+        }
+      ],
+      "reviewOf": [
+        "objective-16"
+      ],
+      "assessment": {
+        "recommendedRating": 3,
+        "ratingLabel": "Mit wenig Hilfe geschafft",
+        "ratingScale": "Creative OS website option index, zero-based",
+        "status": "confirmed by learner",
+        "strengths": [
+          "Independent recall of bias and diagonal angle-change explanation",
+          "Correct applied grain direction and asymmetrical drape reasoning",
+          "Correct alignment of grainline and body-skimming bias cut after feedback",
+          "Distinguished cut and fabric property in principle"
+        ],
+        "review": [
+          "Recall warp, weft and selvedge without diagram labels; straight grain terminology",
+          "True bias (45-degree direction) vs bias cut; deformation vs elastic recovery",
+          "Align actual pattern grainline parallel to selvedge, compare fabric drape where practical"
+        ],
+        "limitations": [
+          "Warp and weft reversed in initial recall; straight grain terminology unsure",
+          "Second round followed explanation, not delayed independent recall",
+          "No practical fabric test performed"
+        ],
+        "confirmedRating": 3,
+        "confirmedAt": "2026-12-30"
+      },
+      "obsidianNote": {
+        "path": "fshin/pattern making/Grainline and Bias Applied Review.md",
+        "status": "finalized and confirmed in private vault; local sync not verified"
+      },
+      "nextPreferredMode": "theoretical"
     }
   ],
   "reviewSchedule": {
@@ -2016,9 +2064,11 @@
           "reviewObjectiveNumber": 22,
           "result": "improved but partial independent retention; correct application after feedback",
           "recommendedRating": 3,
-          "ratingStatus": "provisional pending Objective 22 confirmation",
+          "ratingStatus": "confirmed",
           "independentRecall": "Warp and weft reversed; bias, thread-angle mechanism, stable grain and mismatched drape understood.",
-          "supportedApplication": "Correct bias cut and grainline alignment; distinguished cut from fabric property; elastic recovery clarified."
+          "supportedApplication": "Correct bias cut and grainline alignment; distinguished cut from fabric property; elastic recovery clarified.",
+          "confirmedRating": 3,
+          "confirmedAt": "2026-12-30"
         },
         "nextTargetWindow": {
           "from": "2027-01-02",
