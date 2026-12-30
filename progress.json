@@ -132,120 +132,30 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "awaiting_completion_confirmation",
+    "status": "paused",
     "configuredObjective": {
       "id": "production-knowledge-024-clean-seams-and-edge-finishing",
       "title": "Clean Seams & Edge Finishing",
       "skill": "Production Knowledge / Construction",
-      "status": "published theoretical objective in next-objective.json; local website state not verified",
+      "status": "last completed objective remains published; no new objective published; local website state not verified",
       "expectedSessions": 23
     },
     "lastReportedStudy": {
       "title": "Clean Seams & Edge Finishing",
       "type": "short theoretical construction foundations",
-      "status": "both theory rounds evaluated; rating recommendation pending confirmation",
+      "status": "Objective 24 completed, rating confirmed; session ended",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
-      "mode": "theoretical",
-      "durationClass": "Kurz",
-      "area": "auto",
-      "learningFocus": "new topic",
-      "selectedArea": "construction",
-      "selectedLearningType": "new topic",
-      "sessionPreference": {
-        "date": "2026-12-30",
-        "mode": "theoretical",
-        "scope": "today only"
-      }
+      "mode": "end for today"
     },
-    "continuationPoint": "Await learner confirmation of Objective 24 rating and next theoretical objective duration, optional area/focus or end for today. Suggest future practical project-based review but do not change today's theory-only preference or force practical mode.",
-    "rounds": [
-      {
-        "number": 1,
-        "title": "Prior Knowledge — Clean Seams & Edge Finishing",
-        "status": "answered and reviewed",
-        "questions": [
-          "Was bedeutet es, zwei Stoffteile right sides together zu vernähen?",
-          "Du möchtest eine kleine Patchwork-Tasche herstellen, bei der die Verbindungsnähte aussen nicht sichtbar sind. Wie würdest du die Stoffteile aufeinanderlegen und was würdest du nach dem Nähen machen?",
-          "Warum könnte eine Naht trotz sauberer Optik von aussen innen noch ausfransen?",
-          "Warum besitzen viele Jeans absichtlich sichtbare Nähte entlang der Taschen und anderer Kanten? Sind diese rein dekorativ oder könnten sie zusätzlich eine Funktion erfüllen?"
-        ],
-        "answers": [
-          "Thinks wrong/unwanted sides are placed together.",
-          "Does not know and cannot visualize turning construction.",
-          "Thinks the seam may not be secured or tension was incorrect.",
-          "Thinks visible seams have a function but does not know which."
-        ],
-        "feedback": [
-          "Reversed: right sides together means intended exterior sides face one another.",
-          "For a simple pouch join right sides together, leave opening, turn right side out; seam allowances then lie inside.",
-          "Even sound seams have raw edges that may fray; edge finishing is separate from backtacking and tension.",
-          "Topstitching can be decorative and secure/fix seam allowances, edges or potentially reinforce stressed regions."
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Application — exposed vs concealed construction, edge finish and topstitching",
-        "status": "answered and reviewed",
-        "questions": [
-          "Du möchtest bei einer Tasche absichtlich die Nahtzugaben aussen zeigen. Welche Stoffseiten würdest du aufeinanderlegen?",
-          "Warum reicht eine normale gerade Verbindungsnaht nicht unbedingt aus, um einen stark ausfransenden Stoff dauerhaft sauber zu verarbeiten?",
-          "Wie könntest du bei deinem Moneybag die seitlichen Verbindungsnähte verstecken, aber trotzdem eine sichtbare dekorative Steppnaht entlang des Reissverschlusses erzeugen?"
-        ],
-        "answers": [
-          "Wrong sides together.",
-          "A clean seam does not necessarily protect against fraying.",
-          "Does not know."
-        ],
-        "feedback": [
-          "Correct for external allowances on a simple seam.",
-          "Correct distinction; edge finishing separate from joining.",
-          "Not yet understood; explained topstitch at zipper from outside then join sides right sides together and turn through open zipper for a simple unlined pouch."
-        ]
-      }
-    ],
+    "continuationPoint": "Objective 25 not started. On next session ask preferred mode, duration, optional area and learning focus. Consider scheduled reviews and project-based seam construction when appropriate. No active objective until selection.",
+    "rounds": [],
     "practicalSessions": [],
     "deferredObjectives": [],
-    "objective": {
-      "id": "production-knowledge-024-clean-seams-and-edge-finishing",
-      "expectedSessions": 23,
-      "skill": "Production Knowledge / Construction",
-      "title": "Clean Seams & Edge Finishing",
-      "practical": false,
-      "durationClass": "Kurz",
-      "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
-      "steps": [
-        "Unterscheide typische Stoffvorder- und Rückseiten sowie das Prinzip right sides together.",
-        "Erkläre, wie sich die Nahtzugaben einer kleinen Patchwork-Tasche nach innen verlagern lassen.",
-        "Unterscheide saubere Aussenoptik, Versäuberung offener Schnittkanten und sichtbare Topstitching-Nähte.",
-        "Besprich deine Antworten und beurteile Nahtverarbeitungen für unterschiedliche Stoffe bzw. Designs."
-      ],
-      "rationale": "Neues theoretisches Thema nach den ersten Nähmaschinen- und Patchwork-Grundlagen. Bewusst zwischen sichtbarer und verdeckter Konstruktion sowie dekorativer und funktionaler Verarbeitung entscheiden. Keine Materialien nötig."
-    },
-    "obsidianNote": {
-      "path": "fshin/construction/Clean Seams and Edge Finishing.md",
-      "status": "Final learning note and provisional assessment committed; local sync not verified"
-    },
-    "assessment": {
-      "recommendedRating": 2,
-      "ratingLabel": "Mit viel Hilfe geschafft",
-      "ratingScale": "Creative OS website option index, zero-based",
-      "status": "recommendation only; learner has not confirmed rating or completion",
-      "strengths": [
-        "After explanation correctly identified wrong sides together for exposed allowances",
-        "Distinguished clean joining seam from fray protection after explanation"
-      ],
-      "review": [
-        "Right sides together vs wrong sides together, imagine/open/turn simple seam or pouch",
-        "Distinguish joining seam, raw edge finishing and backtacking",
-        "Combine concealed seams and intentional visible topstitching on a small pouch or scrap project; zipper order if available"
-      ],
-      "limitations": [
-        "Initial RST orientation was reversed; pouch turning and visible topstitch combination not independently explained",
-        "No practical construction performed or verified"
-      ]
-    }
+    "objective": null,
+    "lastCompletedObjectiveNumber": 24,
+    "nextObjectiveNumber": 25
   },
   "recoveredProgress": [
     {
@@ -591,6 +501,10 @@
     {
       "date": "2026-12-30",
       "event": "Objective 24 round 2: wrong sides together for exposed seams and separate edge finishing understood after explanation; combination of concealed side seam and zipper topstitch could not be explained. Recommended 2 pending confirmation; review Dec 31–Jan 2, preferably project-based when learner chooses practical. Final note committed."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Objective 24 rating 2 confirmed. Review schedule confirmed; learning session paused. Objective 25 not published."
     }
   ],
   "completedObjectives": [
@@ -2176,6 +2090,99 @@
         "status": "finalized and confirmed in private vault; local sync not verified"
       },
       "nextPreferredMode": "theoretical"
+    },
+    {
+      "objective": {
+        "id": "production-knowledge-024-clean-seams-and-edge-finishing",
+        "expectedSessions": 23,
+        "skill": "Production Knowledge / Construction",
+        "title": "Clean Seams & Edge Finishing",
+        "practical": false,
+        "durationClass": "Kurz",
+        "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
+        "steps": [
+          "Unterscheide typische Stoffvorder- und Rückseiten sowie das Prinzip right sides together.",
+          "Erkläre, wie sich die Nahtzugaben einer kleinen Patchwork-Tasche nach innen verlagern lassen.",
+          "Unterscheide saubere Aussenoptik, Versäuberung offener Schnittkanten und sichtbare Topstitching-Nähte.",
+          "Besprich deine Antworten und beurteile Nahtverarbeitungen für unterschiedliche Stoffe bzw. Designs."
+        ],
+        "rationale": "Neues theoretisches Thema nach den ersten Nähmaschinen- und Patchwork-Grundlagen. Bewusst zwischen sichtbarer und verdeckter Konstruktion sowie dekorativer und funktionaler Verarbeitung entscheiden. Keine Materialien nötig."
+      },
+      "number": 24,
+      "completedAt": "2026-12-30",
+      "rating": 2,
+      "ratingLabel": "Mit viel Hilfe geschafft",
+      "rounds": [
+        {
+          "number": 1,
+          "title": "Prior Knowledge — Clean Seams & Edge Finishing",
+          "status": "answered and reviewed",
+          "questions": [
+            "Was bedeutet es, zwei Stoffteile right sides together zu vernähen?",
+            "Du möchtest eine kleine Patchwork-Tasche herstellen, bei der die Verbindungsnähte aussen nicht sichtbar sind. Wie würdest du die Stoffteile aufeinanderlegen und was würdest du nach dem Nähen machen?",
+            "Warum könnte eine Naht trotz sauberer Optik von aussen innen noch ausfransen?",
+            "Warum besitzen viele Jeans absichtlich sichtbare Nähte entlang der Taschen und anderer Kanten? Sind diese rein dekorativ oder könnten sie zusätzlich eine Funktion erfüllen?"
+          ],
+          "answers": [
+            "Thinks wrong/unwanted sides are placed together.",
+            "Does not know and cannot visualize turning construction.",
+            "Thinks the seam may not be secured or tension was incorrect.",
+            "Thinks visible seams have a function but does not know which."
+          ],
+          "feedback": [
+            "Reversed: right sides together means intended exterior sides face one another.",
+            "For a simple pouch join right sides together, leave opening, turn right side out; seam allowances then lie inside.",
+            "Even sound seams have raw edges that may fray; edge finishing is separate from backtacking and tension.",
+            "Topstitching can be decorative and secure/fix seam allowances, edges or potentially reinforce stressed regions."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Application — exposed vs concealed construction, edge finish and topstitching",
+          "status": "answered and reviewed",
+          "questions": [
+            "Du möchtest bei einer Tasche absichtlich die Nahtzugaben aussen zeigen. Welche Stoffseiten würdest du aufeinanderlegen?",
+            "Warum reicht eine normale gerade Verbindungsnaht nicht unbedingt aus, um einen stark ausfransenden Stoff dauerhaft sauber zu verarbeiten?",
+            "Wie könntest du bei deinem Moneybag die seitlichen Verbindungsnähte verstecken, aber trotzdem eine sichtbare dekorative Steppnaht entlang des Reissverschlusses erzeugen?"
+          ],
+          "answers": [
+            "Wrong sides together.",
+            "A clean seam does not necessarily protect against fraying.",
+            "Does not know."
+          ],
+          "feedback": [
+            "Correct for external allowances on a simple seam.",
+            "Correct distinction; edge finishing separate from joining.",
+            "Not yet understood; explained topstitch at zipper from outside then join sides right sides together and turn through open zipper for a simple unlined pouch."
+          ]
+        }
+      ],
+      "assessment": {
+        "recommendedRating": 2,
+        "ratingLabel": "Mit viel Hilfe geschafft",
+        "ratingScale": "Creative OS website option index, zero-based",
+        "status": "confirmed by learner",
+        "strengths": [
+          "After explanation correctly identified wrong sides together for exposed allowances",
+          "Distinguished clean joining seam from fray protection after explanation"
+        ],
+        "review": [
+          "Right sides together vs wrong sides together, imagine/open/turn simple seam or pouch",
+          "Distinguish joining seam, raw edge finishing and backtacking",
+          "Combine concealed seams and intentional visible topstitching on a small pouch or scrap project; zipper order if available"
+        ],
+        "limitations": [
+          "Initial RST orientation was reversed; pouch turning and visible topstitch combination not independently explained",
+          "No practical construction performed or verified"
+        ],
+        "confirmedRating": 2,
+        "confirmedAt": "2026-12-30"
+      },
+      "obsidianNote": {
+        "path": "fshin/construction/Clean Seams and Edge Finishing.md",
+        "status": "finalized and confirmed in private vault; local sync not verified"
+      },
+      "nextPreferredMode": "end for today"
     }
   ],
   "reviewSchedule": {
@@ -2458,7 +2465,7 @@
         "objectiveNumber": 24,
         "topic": "Clean Seams & Edge Finishing",
         "initialRating": 2,
-        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialRatingStatus": "confirmed",
         "initialStudyAt": "2026-12-30",
         "lastReviewedAt": null,
         "reviewCount": 0,
@@ -2472,7 +2479,7 @@
           "Distinguish joining seam, raw edge finishing and backtacking",
           "Combine concealed seams and intentional visible topstitching on a small pouch or scrap project; zipper order if available"
         ],
-        "status": "pending completion confirmation"
+        "status": "pending"
       }
     ]
   }
