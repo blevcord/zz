@@ -132,7 +132,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "awaiting_completion_confirmation",
     "configuredObjective": {
       "id": "pattern-making-022-grainline-bias-applied-review",
       "title": "Grainline & Bias: Applied Pattern Making",
@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Grainline & Bias: Applied Pattern Making",
       "type": "short theoretical pattern making review",
-      "status": "first active recall round reviewed; application round awaiting answers",
+      "status": "two theoretical rounds reviewed and assessed; rating recommendation pending confirmation",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -158,7 +158,7 @@
         "scope": "today only"
       }
     },
-    "continuationPoint": "Evaluate round 2 answers (body-skimming bias cut, parallel alignment by same distance to selvedge, structure deformation vs stretch behaviour). Assess independent and supported retention separately; if sufficient, finalize Objective 22 note, update original objective-16 review result and adaptive target window without changing initial rating; recommend new rating pending confirmation. Today theoretical only.",
+    "continuationPoint": "Await learner confirmation of Objective 22 rating and next mode/duration/optional area/focus or stop today; theoretical only today. Original Objective 16 next review scheduled 2–6 Jan 2027; do not duplicate schedule entry for same topic.",
     "rounds": [
       {
         "number": 1,
@@ -186,14 +186,22 @@
       {
         "number": 2,
         "title": "Application — bias cut, grainline alignment and stretch",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Du möchtest aus einem nicht elastischen gewebten Stoff ein Kleid herstellen, das sich möglichst fliessend an den Körper anschmiegt. Welche Schnittrichtung wäre dafür interessant?",
           "Die beiden Enden der Grainline-Markierung auf deinem Schnittmuster sind 12 cm und 15 cm von der Webkante entfernt. Was musst du korrigieren, wenn du im geraden Fadenlauf zuschneiden möchtest?",
           "Warum ist Bias trotz seiner erhöhten Dehnbarkeit nicht automatisch dasselbe wie Stretchstoff?"
         ],
-        "answers": [],
-        "feedback": null
+        "answers": [
+          "Bias.",
+          "Make both grainline ends the same distance from the selvedge, either 15 or 12 cm.",
+          "Because it is a cut and not a fabric."
+        ],
+        "feedback": [
+          "Correct application to fluid body-skimming garment.",
+          "Correct: equal perpendicular distances make the grainline parallel to selvedge when straight grain is intended.",
+          "Correct distinction in principle; bias is a direction, bias cut a cutting method, stretch a material property. Diagonal structural deformation does not necessarily provide elastic recovery."
+        ]
       }
     ],
     "practicalSessions": [],
@@ -218,7 +226,29 @@
     ],
     "obsidianNote": {
       "path": "fshin/pattern making/Grainline and Bias Applied Review.md",
-      "status": "Round 1 feedback and Round 2 written in private vault; local sync not verified"
+      "status": "Final learning note and provisional assessment committed; local sync not verified"
+    },
+    "assessment": {
+      "recommendedRating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "recommendation only; learner has not confirmed rating or completion",
+      "strengths": [
+        "Independent recall of bias and diagonal angle-change explanation",
+        "Correct applied grain direction and asymmetrical drape reasoning",
+        "Correct alignment of grainline and body-skimming bias cut after feedback",
+        "Distinguished cut and fabric property in principle"
+      ],
+      "review": [
+        "Recall warp, weft and selvedge without diagram labels; straight grain terminology",
+        "True bias (45-degree direction) vs bias cut; deformation vs elastic recovery",
+        "Align actual pattern grainline parallel to selvedge, compare fabric drape where practical"
+      ],
+      "limitations": [
+        "Warp and weft reversed in initial recall; straight grain terminology unsure",
+        "Second round followed explanation, not delayed independent recall",
+        "No practical fabric test performed"
+      ]
     }
   },
   "recoveredProgress": [
@@ -529,6 +559,10 @@
     {
       "date": "2026-12-30",
       "event": "Objective 22 round 1: learner reversed warp/weft but correctly recalled bias, angle change, straight cut stability and different leg drape. Clarified terminology and asked three new application questions. Retention assessment in progress."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Objective 22 application round assessed; stronger conceptual retention than initial Objective 16, terminology remains weak. Recommended rating 3, not yet confirmed. Updated original topic review record and scheduled 2–6 Jan 2027; initial rating unchanged. Final note committed."
     }
   ],
   "completedObjectives": [
@@ -1976,19 +2010,26 @@
         "topic": "Understanding Grainline & Bias",
         "initialRating": 2,
         "initialStudyAt": "2026-12-27",
-        "lastReviewedAt": null,
-        "reviewCount": 0,
-        "lastResult": null,
+        "lastReviewedAt": "2026-12-30",
+        "reviewCount": 1,
+        "lastResult": {
+          "reviewObjectiveNumber": 22,
+          "result": "improved but partial independent retention; correct application after feedback",
+          "recommendedRating": 3,
+          "ratingStatus": "provisional pending Objective 22 confirmation",
+          "independentRecall": "Warp and weft reversed; bias, thread-angle mechanism, stable grain and mismatched drape understood.",
+          "supportedApplication": "Correct bias cut and grainline alignment; distinguished cut from fabric property; elastic recovery clarified."
+        },
         "nextTargetWindow": {
-          "from": "2026-12-28",
-          "to": "2026-12-30"
+          "from": "2027-01-02",
+          "to": "2027-01-06"
         },
         "focus": [
-          "True bias (45-degree direction) versus bias cut (cutting method)",
-          "Independent example of grain direction and garment behaviour",
-          "Repeat textile directions and compare actual fabric samples when practical"
+          "Recall warp, weft and selvedge without diagram labels; straight grain terminology",
+          "True bias (45-degree direction) vs bias cut; deformation vs elastic recovery",
+          "Align actual pattern grainline parallel to selvedge, compare fabric drape where practical"
         ],
-        "status": "in progress — review Objective 22; assessment pending"
+        "status": "pending"
       },
       {
         "id": "objective-17",
