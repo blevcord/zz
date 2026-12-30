@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "purpose": "Portable Creative OS learning checkpoint. Read this file and next-objective.json before continuing in any new chat.",
   "workflow": {
     "activeObjectivesMax": 1,
@@ -143,17 +143,36 @@
     "lastReportedStudy": {
       "title": "Sewing Machine Basics: Curves & Corners",
       "type": "short practical sewing machine fabric control",
-      "status": "practical patch attempt interrupted by needle breakage; troubleshooting pending",
+      "status": "initial L and curved sample reviewed; theoretical final reflection substituted for additional patch work today",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
       "mode": "practical",
       "durationClass": "Kurz",
       "area": "sewing machine",
-      "learningFocus": "auto"
+      "learningFocus": "auto",
+      "sessionPreference": {
+        "date": "2026-12-30",
+        "mode": "theoretical",
+        "scope": "today only"
+      }
     },
-    "continuationPoint": "Before resuming Objective 21, clarify when needle broke, fabric and layers, machine model and replacement needle compatibility; ensure broken fragments located and machine safe. Then resume the patch application when ready. No objective completion claimed.",
-    "rounds": [],
+    "continuationPoint": "Review the four theoretical reflection answers. Evaluate Objective 21 based on initial practical photos and demonstrated knowledge; do not count the additional patch application as independently verified. Move remaining patch application into scheduled future practical reinforcement, finalize note, recommend rating and offer next theoretical objective with duration/focus selection. Today 2026-12-30 only theory by learner choice.",
+    "rounds": [
+      {
+        "number": 1,
+        "title": "Theoretische Abschlussreflexion — Kurven, Ecken und Patch-Anwendung",
+        "status": "awaiting answers",
+        "questions": [
+          "Warum lässt man beim Drehen an einer 90°-Ecke die Nadel im Stoff stecken?",
+          "Wie kannst du eine enge Kurve kontrolliert nähen, wenn dir die Maschine zu schnell wird?",
+          "Warum sollte man beim Nähen den Stoff nur führen und nicht daran ziehen?",
+          "Worin unterscheidet sich eine Naht, die einen Patch auf einem Stoff befestigt, von einer Verbindungsnaht zwischen zwei Stoffteilen?"
+        ],
+        "answers": [],
+        "feedback": null
+      }
+    ],
     "practicalSessions": [
       {
         "number": 1,
@@ -194,7 +213,7 @@
       {
         "number": 2,
         "title": "Applied corner and curve practice — patch application",
-        "status": "paused; reported needle break during initial patchwork attempt",
+        "status": "deferred for later practical reinforcement; not independently assessed",
         "steps": [
           "Schneide aus vorhandenem Reststoff einen kleinen Patch mit geraden Kanten, mindestens einer rechtwinkligen und einer abgerundeten Ecke. Verwende Reststoff als Untergrund (kein wertvolles Kleidungsstück).",
           "Fixiere den Patch gegen Verrutschen. Nähe langsam mit Geradstich ca. 3–5 mm innerhalb der Patchkante um seine Form herum. Halte vor Ecken an, pivotieren bei Nadel im Stoff und stillstehender Maschine; führe die Kurven sanft und sichere die Nahtenden. Entferne Stecknadeln vor dem Nähfuss, falls verwendet.",
@@ -518,6 +537,10 @@
     {
       "date": "2026-12-29",
       "event": "Learner reported needle break when starting patchwork; paused practical application and recorded troubleshooting steps. No completion or cause inferred."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Learner requested only theoretical study for today. Adapted remaining Objective 21 scope to short theoretical reflection after the already reviewed physical L and curve sample; deferred additional patch practice rather than marking it completed. Asked four questions."
     }
   ],
   "completedObjectives": [
