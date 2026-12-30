@@ -1,15 +1,16 @@
 {
-  "id": "pattern-making-022-grainline-bias-applied-review",
-  "expectedSessions": 21,
-  "skill": "Pattern Making",
-  "title": "Grainline & Bias: Applied Pattern Making",
+  "id": "digital-fashion-023-clo3d-pattern-to-garment",
+  "expectedSessions": 22,
+  "skill": "Digital Fashion / CLO 3D",
+  "title": "CLO 3D: From Pattern to Garment",
   "practical": false,
   "durationClass": "Kurz",
   "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
   "steps": [
-    "Rufe ohne Nachschlagen die drei Fadenrichtungen (längs, quer und diagonal) und das Prinzip der diagonalen Verformbarkeit ab.",
-    "Beurteile, wie die Ausrichtung von Schnittteilen den Fall, die Formstabilität und die Symmetrie einer Straight-Leg-Jeans beeinflusst.",
-    "Besprich deine Antworten, kläre Wissenslücken und beantworte eine kurze Transferfrage mit einem neuen Beispiel."
+    "Erkläre aus deinem Vorwissen den Unterschied zwischen 2D-Schnittteilen und einem simulierten 3D-Kleidungsstück.",
+    "Beschreibe, wie digitale Nahtzuordnungen ein T-Shirt aus mehreren Schnittteilen entstehen lassen.",
+    "Vergleiche Stoffverhalten von identischen Schnittmustern mit verschiedenen physikalischen Materialien und beurteile Grenzen der digitalen Passform.",
+    "Besprich deine Antworten und übertrage die Grundlagen auf ein zweites Kleidungsbeispiel."
   ],
-  "rationale": "Fällige Wiederholung von Objective 16 (Grainline & Bias, ursprüngliche Bewertung: Mit viel Hilfe geschafft) innerhalb des gewählten Bereichs Pattern Making. Beurteilung durch aktives Abrufen und neue Anwendungsbeispiele, keine Materialien notwendig."
+  "rationale": "Theoretischer Einstieg in CLO 3D als neues Thema; vorhandene Kenntnisse aus Pattern Making, Textiles und Construction auf digitale Schnittentwicklung übertragen. Keine Software erforderlich."
 }
