@@ -132,154 +132,71 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "awaiting_completion_confirmation",
+    "status": "active",
     "configuredObjective": {
-      "id": "production-knowledge-021-sewing-curves-and-corners",
-      "title": "Sewing Machine Basics: Curves & Corners",
-      "skill": "Production Knowledge",
-      "status": "published practical objective in next-objective.json; local website state not verified",
-      "expectedSessions": 20
+      "id": "pattern-making-022-grainline-bias-applied-review",
+      "title": "Grainline & Bias: Applied Pattern Making",
+      "skill": "Pattern Making",
+      "status": "published theoretical objective in next-objective.json; local website state not verified",
+      "expectedSessions": 21
     },
     "lastReportedStudy": {
-      "title": "Sewing Machine Basics: Curves & Corners",
-      "type": "short practical sewing machine fabric control",
-      "status": "first practical sample and theory reflection reviewed; patch transfer deferred",
+      "title": "Grainline & Bias: Applied Pattern Making",
+      "type": "short theoretical pattern making review",
+      "status": "first active recall round awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
-      "mode": "practical",
+      "mode": "theoretical",
       "durationClass": "Kurz",
-      "area": "sewing machine",
+      "area": "pattern making",
       "learningFocus": "auto",
+      "selectedLearningType": "review",
       "sessionPreference": {
         "date": "2026-12-30",
         "mode": "theoretical",
         "scope": "today only"
       }
     },
-    "continuationPoint": "Await learner confirmation of Objective 21 rating and next theoretical objective duration, optional area and learning focus, or stop for today. Today theoretical only. Do not publish next objective without selection.",
+    "continuationPoint": "Await answers to Objective 22 round 1; evaluate independent recall of grain directions, diagonal deformation, stable straight grain orientation for jeans and mismatched grain orientation effects. Give precise feedback and a targeted new transfer round. Update private note and public checkpoint; evaluate retention for objective-16 separately from original rating and adapt review schedule after meaningful retrieval. Do not advance without confirmed rating and next selection.",
     "rounds": [
       {
         "number": 1,
-        "title": "Theoretische Abschlussreflexion — Kurven, Ecken und Patch-Anwendung",
-        "status": "answered and reviewed",
+        "title": "Active Recall — Grainline & Bias applied to pattern making",
+        "status": "awaiting answers",
         "questions": [
-          "Warum lässt man beim Drehen an einer 90°-Ecke die Nadel im Stoff stecken?",
-          "Wie kannst du eine enge Kurve kontrolliert nähen, wenn dir die Maschine zu schnell wird?",
-          "Warum sollte man beim Nähen den Stoff nur führen und nicht daran ziehen?",
-          "Worin unterscheidet sich eine Naht, die einen Patch auf einem Stoff befestigt, von einer Verbindungsnaht zwischen zwei Stoffteilen?"
+          "Wie nennt man die Stoffrichtungen A, B und C auf Englisch? (A parallel zur Webkante, B quer dazu, C diagonal bei 45 Grad.)",
+          "Warum lässt sich gewebter Stoff in Richtung C meistens stärker verformen, obwohl die einzelnen Fäden nicht elastisch sind?",
+          "Du möchtest eine Straight-Leg-Jeans entwerfen, deren Hosenbeine ihre Form möglichst gut behalten. In welcher Richtung würdest du den Schnitt auf dem Stoff platzieren und warum?",
+          "Was könnte passieren, wenn du das linke Hosenbein im geraden Fadenlauf und das rechte diagonal zuschneidest?"
         ],
-        "answers": [
-          "Understands needle fixes the pivot and prevents slipping at the angle; did not perform this technique.",
-          "Stop and continue in controlled steps.",
-          "Pulling can cause thread breakage.",
-          "Thinks there is little difference between patch application and joining seam."
-        ],
-        "feedback": [
-          "Correct theoretical purpose of pivoting; technique not yet demonstrated.",
-          "Correct basic approach; reduce speed or stop and resume in small increments.",
-          "Partial: pulling also risks distortion and needle bending or breakage; allow machine feed to move material.",
-          "Partial: related sewing technique, different construction (patch on base material vs joining separate fabric pieces)."
-        ]
+        "answers": [],
+        "feedback": null
       }
     ],
-    "practicalSessions": [
-      {
-        "number": 1,
-        "title": "Corner pivoting and curve control",
-        "status": "initial sample photographed and reviewed; patch application replaces optional isolated drill",
-        "steps": [
-          "Verwende vorhandenen Reststoff, möglichst einen wenig dehnbaren Stoff, und deine eingerichtete Nähmaschine. Zeichne auf zwei übereinanderliegenden Stofflagen eine L-Linie (zwei jeweils etwa 5 cm lange Schenkel) und eine sanfte S-Kurve (etwa 10–15 cm lang).",
-          "Nähe die L-Linie mit dem Geradstich langsam. Halte an der Ecke mit der Nadel im Stoff an, hebe bei stillstehender Maschine den Nähfuss, drehe den Stoff um 90 Grad, senke den Nähfuss und nähe weiter. Sichere Anfang und Ende mit wenigen deckungsgleichen Rückwärtsstichen.",
-          "Nähe die S-Kurve langsam und führe den Stoff sanft entlang der Linie. Bei Bedarf anhalten und mit Nadel im Stoff die Richtung in kleinen Schritten korrigieren. Nicht am Stoff ziehen.",
-          "Fotografiere beide Linien und die Rückseite. Vergleiche Linienführung, Ecke, Kurve und Nahtenden und beschreibe, was schwieriger war."
-        ],
-        "observations": [
-          "Two photos show a roughly right-angled L seam and a curved seam; the L is relatively successful, with slight waviness in straight portions.",
-          "Curve changes direction but precise tracking of original marked line is not verifiable.",
-          "Loose thread loops near seam ends, cause not established from photos.",
-          "Learner reported difficulty judging sewing speed.",
-          "Learner explicitly reported not using needle-down pivoting at corner; theoretical purpose now understood."
-        ],
-        "feedback": [
-          "A clear corner is visible; confirm pivoting technique rather than assuming the exact operation.",
-          "Practice short controlled sewing segments and stop at known endpoints, release pedal before precision points, guide without pulling.",
-          "Inspect loose thread loops; do not assume tension is the cause or change settings speculatively."
-        ],
-        "microExercise": {
-          "title": "Pedal and stop control",
-          "duration": "about 5 minutes",
-          "steps": [
-            "Mark three straight lines approximately 3 cm long with endpoints on scrap fabric.",
-            "Sew each slowly and attempt to stop precisely at endpoint, reducing pressure before the endpoint and guiding without pulling.",
-            "Report whether stopping became more controllable; photo optional."
-          ],
-          "status": "replaced by applied patch exercise at learner preference; not performed"
-        },
-        "reflectionQuestions": [
-          "Did you turn the corner with needle in fabric and presser foot lifted?",
-          "Does the machine accelerate suddenly, or is it possible to sew slowly with the pedal?"
-        ]
-      },
-      {
-        "number": 2,
-        "title": "Applied corner and curve practice — patch application",
-        "status": "deferred for later practical reinforcement; not independently assessed",
-        "steps": [
-          "Schneide aus vorhandenem Reststoff einen kleinen Patch mit geraden Kanten, mindestens einer rechtwinkligen und einer abgerundeten Ecke. Verwende Reststoff als Untergrund (kein wertvolles Kleidungsstück).",
-          "Fixiere den Patch gegen Verrutschen. Nähe langsam mit Geradstich ca. 3–5 mm innerhalb der Patchkante um seine Form herum. Halte vor Ecken an, pivotieren bei Nadel im Stoff und stillstehender Maschine; führe die Kurven sanft und sichere die Nahtenden. Entferne Stecknadeln vor dem Nähfuss, falls verwendet.",
-          "Fotografiere Vorder- und Rückseite. Beurteile die Kontrolle der Geschwindigkeit, Abstand zur Patchkante, Ecken, Kurven und Nahtenden. Die isolierte Zusatzübung entfällt; die Patch-Anwendung übernimmt ihren Zweck."
-        ],
-        "observations": [
-          "Learner reported machine needle broke when beginning patchwork. Fabric thickness, needle system, break circumstances and machine condition not yet established."
-        ],
-        "feedback": [
-          "Disconnect machine power, locate broken needle fragments; do not resume if a fragment may be in the machine. Replace with compatible needle only after clarifying circumstances. No definitive cause diagnosed."
-        ]
-      }
-    ],
+    "practicalSessions": [],
     "deferredObjectives": [],
     "objective": {
-      "id": "production-knowledge-021-sewing-curves-and-corners",
-      "expectedSessions": 20,
-      "skill": "Production Knowledge",
-      "title": "Sewing Machine Basics: Curves & Corners",
-      "practical": true,
+      "id": "pattern-making-022-grainline-bias-applied-review",
+      "expectedSessions": 21,
+      "skill": "Pattern Making",
+      "title": "Grainline & Bias: Applied Pattern Making",
+      "practical": false,
       "durationClass": "Kurz",
       "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
       "steps": [
-        "Bereits durchgeführt: L-Ecke und Kurvennaht auf Reststoff üben und fotografieren; aus dem ersten Stichbild und dem berichteten Pedalproblem lernen.",
-        "Schneide aus vorhandenem Reststoff einen kleinen Patch mit geraden Kanten, mindestens einer rechtwinkligen und einer abgerundeten Ecke. Verwende Reststoff als Untergrund (kein wertvolles Kleidungsstück).",
-        "Fixiere den Patch gegen Verrutschen. Nähe langsam mit Geradstich ca. 3–5 mm innerhalb der Patchkante um seine Form herum. Halte vor Ecken an, pivotieren bei Nadel im Stoff und stillstehender Maschine; führe die Kurven sanft und sichere die Nahtenden. Entferne Stecknadeln vor dem Nähfuss, falls verwendet.",
-        "Fotografiere Vorder- und Rückseite. Beurteile die Kontrolle der Geschwindigkeit, Abstand zur Patchkante, Ecken, Kurven und Nahtenden. Die isolierte Zusatzübung entfällt; die Patch-Anwendung übernimmt ihren Zweck."
+        "Rufe ohne Nachschlagen die drei Fadenrichtungen (längs, quer und diagonal) und das Prinzip der diagonalen Verformbarkeit ab.",
+        "Beurteile, wie die Ausrichtung von Schnittteilen den Fall, die Formstabilität und die Symmetrie einer Straight-Leg-Jeans beeinflusst.",
+        "Besprich deine Antworten, kläre Wissenslücken und beantworte eine kurze Transferfrage mit einem neuen Beispiel."
       ],
-      "rationale": "Projektbasierter praktischer Einstieg in Pivoting, Kurvenführung und Pedalkontrolle. Erste isolierte L-/Kurvenprobe bereits dokumentiert; anschließend direkt als Patch-Applikation anwenden. Neue Techniken möglichst an kleinen realen Anwendungen lernen; isolierte Übungen nur bei Bedarf. Andere Wiederholungen bleiben eingeplant."
+      "rationale": "Fällige Wiederholung von Objective 16 (Grainline & Bias, ursprüngliche Bewertung: Mit viel Hilfe geschafft) innerhalb des gewählten Bereichs Pattern Making. Beurteilung durch aktives Abrufen und neue Anwendungsbeispiele, keine Materialien notwendig."
     },
+    "reviewOf": [
+      "objective-16"
+    ],
     "obsidianNote": {
-      "path": "fshin/construction/Sewing Machine Curves and Corners.md",
-      "status": "Reflection and recommendation committed; rating pending; local sync not verified"
-    },
-    "assessment": {
-      "recommendedRating": 3,
-      "ratingLabel": "Mit wenig Hilfe geschafft",
-      "ratingScale": "Creative OS website option index, zero-based",
-      "status": "recommendation only; learner has not confirmed rating or completion",
-      "strengths": [
-        "Produced recognizable L corner and curved seam",
-        "Understands purpose of needle-down pivot and stopping for control"
-      ],
-      "review": [
-        "Pedal control and controlled stops",
-        "Pivoting with needle in fabric at a sharp corner; curve control in small steps",
-        "Patch application with rounded and sharp corners on scrap; project-based review",
-        "Inspect thread loops and practise backtacking"
-      ],
-      "limitations": [
-        "Needle-down pivoting was not performed in reported sample",
-        "Precise pedal control and stitch quality remain developing",
-        "Patch application was not independently assessed",
-        "Needle breakage cause not established"
-      ]
+      "path": "fshin/pattern making/Grainline and Bias Applied Review.md",
+      "status": "initial note created in private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -582,6 +499,10 @@
     {
       "date": "2026-12-30",
       "event": "Reviewed Objective 21 theoretical reflection and earlier photo evidence. Learner understands pivot but did not use needle-down pivoting; further patch application not verified. Recommended rating 3 pending confirmation; practice review scheduled provisionally for 2–6 Jan 2027, Obsidian note updated."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Learner confirmed Objective 21 rating 3. Selected Objective 22 theoretical, short, pattern making, auto focus. Due review of Objective 16 selected, published and initial private note created. First active recall round awaiting answers."
     }
   ],
   "completedObjectives": [
@@ -1845,6 +1766,137 @@
         "status": "finalized practical knowledge note committed to private vault; local sync not verified"
       },
       "nextPreferredMode": "practical"
+    },
+    {
+      "objective": {
+        "id": "production-knowledge-021-sewing-curves-and-corners",
+        "expectedSessions": 20,
+        "skill": "Production Knowledge",
+        "title": "Sewing Machine Basics: Curves & Corners",
+        "practical": true,
+        "durationClass": "Kurz",
+        "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
+        "steps": [
+          "Bereits durchgeführt: L-Ecke und Kurvennaht auf Reststoff üben und fotografieren; aus dem ersten Stichbild und dem berichteten Pedalproblem lernen.",
+          "Schneide aus vorhandenem Reststoff einen kleinen Patch mit geraden Kanten, mindestens einer rechtwinkligen und einer abgerundeten Ecke. Verwende Reststoff als Untergrund (kein wertvolles Kleidungsstück).",
+          "Fixiere den Patch gegen Verrutschen. Nähe langsam mit Geradstich ca. 3–5 mm innerhalb der Patchkante um seine Form herum. Halte vor Ecken an, pivotieren bei Nadel im Stoff und stillstehender Maschine; führe die Kurven sanft und sichere die Nahtenden. Entferne Stecknadeln vor dem Nähfuss, falls verwendet.",
+          "Fotografiere Vorder- und Rückseite. Beurteile die Kontrolle der Geschwindigkeit, Abstand zur Patchkante, Ecken, Kurven und Nahtenden. Die isolierte Zusatzübung entfällt; die Patch-Anwendung übernimmt ihren Zweck."
+        ],
+        "rationale": "Projektbasierter praktischer Einstieg in Pivoting, Kurvenführung und Pedalkontrolle. Erste isolierte L-/Kurvenprobe bereits dokumentiert; anschließend direkt als Patch-Applikation anwenden. Neue Techniken möglichst an kleinen realen Anwendungen lernen; isolierte Übungen nur bei Bedarf. Andere Wiederholungen bleiben eingeplant."
+      },
+      "number": 21,
+      "completedAt": "2026-12-30",
+      "rating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "rounds": [
+        {
+          "number": 1,
+          "title": "Theoretische Abschlussreflexion — Kurven, Ecken und Patch-Anwendung",
+          "status": "answered and reviewed",
+          "questions": [
+            "Warum lässt man beim Drehen an einer 90°-Ecke die Nadel im Stoff stecken?",
+            "Wie kannst du eine enge Kurve kontrolliert nähen, wenn dir die Maschine zu schnell wird?",
+            "Warum sollte man beim Nähen den Stoff nur führen und nicht daran ziehen?",
+            "Worin unterscheidet sich eine Naht, die einen Patch auf einem Stoff befestigt, von einer Verbindungsnaht zwischen zwei Stoffteilen?"
+          ],
+          "answers": [
+            "Understands needle fixes the pivot and prevents slipping at the angle; did not perform this technique.",
+            "Stop and continue in controlled steps.",
+            "Pulling can cause thread breakage.",
+            "Thinks there is little difference between patch application and joining seam."
+          ],
+          "feedback": [
+            "Correct theoretical purpose of pivoting; technique not yet demonstrated.",
+            "Correct basic approach; reduce speed or stop and resume in small increments.",
+            "Partial: pulling also risks distortion and needle bending or breakage; allow machine feed to move material.",
+            "Partial: related sewing technique, different construction (patch on base material vs joining separate fabric pieces)."
+          ]
+        }
+      ],
+      "practicalSessions": [
+        {
+          "number": 1,
+          "title": "Corner pivoting and curve control",
+          "status": "initial sample photographed and reviewed; patch application replaces optional isolated drill",
+          "steps": [
+            "Verwende vorhandenen Reststoff, möglichst einen wenig dehnbaren Stoff, und deine eingerichtete Nähmaschine. Zeichne auf zwei übereinanderliegenden Stofflagen eine L-Linie (zwei jeweils etwa 5 cm lange Schenkel) und eine sanfte S-Kurve (etwa 10–15 cm lang).",
+            "Nähe die L-Linie mit dem Geradstich langsam. Halte an der Ecke mit der Nadel im Stoff an, hebe bei stillstehender Maschine den Nähfuss, drehe den Stoff um 90 Grad, senke den Nähfuss und nähe weiter. Sichere Anfang und Ende mit wenigen deckungsgleichen Rückwärtsstichen.",
+            "Nähe die S-Kurve langsam und führe den Stoff sanft entlang der Linie. Bei Bedarf anhalten und mit Nadel im Stoff die Richtung in kleinen Schritten korrigieren. Nicht am Stoff ziehen.",
+            "Fotografiere beide Linien und die Rückseite. Vergleiche Linienführung, Ecke, Kurve und Nahtenden und beschreibe, was schwieriger war."
+          ],
+          "observations": [
+            "Two photos show a roughly right-angled L seam and a curved seam; the L is relatively successful, with slight waviness in straight portions.",
+            "Curve changes direction but precise tracking of original marked line is not verifiable.",
+            "Loose thread loops near seam ends, cause not established from photos.",
+            "Learner reported difficulty judging sewing speed.",
+            "Learner explicitly reported not using needle-down pivoting at corner; theoretical purpose now understood."
+          ],
+          "feedback": [
+            "A clear corner is visible; confirm pivoting technique rather than assuming the exact operation.",
+            "Practice short controlled sewing segments and stop at known endpoints, release pedal before precision points, guide without pulling.",
+            "Inspect loose thread loops; do not assume tension is the cause or change settings speculatively."
+          ],
+          "microExercise": {
+            "title": "Pedal and stop control",
+            "duration": "about 5 minutes",
+            "steps": [
+              "Mark three straight lines approximately 3 cm long with endpoints on scrap fabric.",
+              "Sew each slowly and attempt to stop precisely at endpoint, reducing pressure before the endpoint and guiding without pulling.",
+              "Report whether stopping became more controllable; photo optional."
+            ],
+            "status": "replaced by applied patch exercise at learner preference; not performed"
+          },
+          "reflectionQuestions": [
+            "Did you turn the corner with needle in fabric and presser foot lifted?",
+            "Does the machine accelerate suddenly, or is it possible to sew slowly with the pedal?"
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Applied corner and curve practice — patch application",
+          "status": "deferred for later practical reinforcement; not independently assessed",
+          "steps": [
+            "Schneide aus vorhandenem Reststoff einen kleinen Patch mit geraden Kanten, mindestens einer rechtwinkligen und einer abgerundeten Ecke. Verwende Reststoff als Untergrund (kein wertvolles Kleidungsstück).",
+            "Fixiere den Patch gegen Verrutschen. Nähe langsam mit Geradstich ca. 3–5 mm innerhalb der Patchkante um seine Form herum. Halte vor Ecken an, pivotieren bei Nadel im Stoff und stillstehender Maschine; führe die Kurven sanft und sichere die Nahtenden. Entferne Stecknadeln vor dem Nähfuss, falls verwendet.",
+            "Fotografiere Vorder- und Rückseite. Beurteile die Kontrolle der Geschwindigkeit, Abstand zur Patchkante, Ecken, Kurven und Nahtenden. Die isolierte Zusatzübung entfällt; die Patch-Anwendung übernimmt ihren Zweck."
+          ],
+          "observations": [
+            "Learner reported machine needle broke when beginning patchwork. Fabric thickness, needle system, break circumstances and machine condition not yet established."
+          ],
+          "feedback": [
+            "Disconnect machine power, locate broken needle fragments; do not resume if a fragment may be in the machine. Replace with compatible needle only after clarifying circumstances. No definitive cause diagnosed."
+          ]
+        }
+      ],
+      "assessment": {
+        "recommendedRating": 3,
+        "ratingLabel": "Mit wenig Hilfe geschafft",
+        "ratingScale": "Creative OS website option index, zero-based",
+        "status": "confirmed by learner",
+        "strengths": [
+          "Produced recognizable L corner and curved seam",
+          "Understands purpose of needle-down pivot and stopping for control"
+        ],
+        "review": [
+          "Pedal control and controlled stops",
+          "Pivoting with needle in fabric at a sharp corner; curve control in small steps",
+          "Patch application with rounded and sharp corners on scrap; project-based review",
+          "Inspect thread loops and practise backtacking"
+        ],
+        "limitations": [
+          "Needle-down pivoting was not performed in reported sample",
+          "Precise pedal control and stitch quality remain developing",
+          "Patch application was not independently assessed",
+          "Needle breakage cause not established"
+        ],
+        "confirmedRating": 3,
+        "confirmedAt": "2026-12-30"
+      },
+      "obsidianNote": {
+        "path": "fshin/construction/Sewing Machine Curves and Corners.md",
+        "status": "finalized and confirmed in private vault; local sync not verified"
+      },
+      "nextPreferredMode": "theoretical"
     }
   ],
   "reviewSchedule": {
@@ -1910,7 +1962,7 @@
           "Independent example of grain direction and garment behaviour",
           "Repeat textile directions and compare actual fabric samples when practical"
         ],
-        "status": "pending"
+        "status": "in progress — review Objective 22; assessment pending"
       },
       {
         "id": "objective-17",
@@ -2074,7 +2126,7 @@
         "objectiveNumber": 21,
         "topic": "Sewing Machine Basics: Curves & Corners",
         "initialRating": 3,
-        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialRatingStatus": "confirmed",
         "initialStudyAt": "2026-12-30",
         "lastReviewedAt": null,
         "reviewCount": 0,
@@ -2089,7 +2141,7 @@
           "Patch application with rounded and sharp corners on scrap; project-based review",
           "Inspect thread loops and practise backtacking"
         ],
-        "status": "pending completion confirmation"
+        "status": "pending"
       }
     ]
   }
