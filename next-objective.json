@@ -1,16 +1,15 @@
 {
-  "id": "production-knowledge-021-sewing-curves-and-corners",
-  "expectedSessions": 20,
-  "skill": "Production Knowledge",
-  "title": "Sewing Machine Basics: Curves & Corners",
-  "practical": true,
+  "id": "pattern-making-022-grainline-bias-applied-review",
+  "expectedSessions": 21,
+  "skill": "Pattern Making",
+  "title": "Grainline & Bias: Applied Pattern Making",
+  "practical": false,
   "durationClass": "Kurz",
   "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
   "steps": [
-    "Bereits durchgeführt: L-Ecke und Kurvennaht auf Reststoff üben und fotografieren; aus dem ersten Stichbild und dem berichteten Pedalproblem lernen.",
-    "Schneide aus vorhandenem Reststoff einen kleinen Patch mit geraden Kanten, mindestens einer rechtwinkligen und einer abgerundeten Ecke. Verwende Reststoff als Untergrund (kein wertvolles Kleidungsstück).",
-    "Fixiere den Patch gegen Verrutschen. Nähe langsam mit Geradstich ca. 3–5 mm innerhalb der Patchkante um seine Form herum. Halte vor Ecken an, pivotieren bei Nadel im Stoff und stillstehender Maschine; führe die Kurven sanft und sichere die Nahtenden. Entferne Stecknadeln vor dem Nähfuss, falls verwendet.",
-    "Fotografiere Vorder- und Rückseite. Beurteile die Kontrolle der Geschwindigkeit, Abstand zur Patchkante, Ecken, Kurven und Nahtenden. Die isolierte Zusatzübung entfällt; die Patch-Anwendung übernimmt ihren Zweck."
+    "Rufe ohne Nachschlagen die drei Fadenrichtungen (längs, quer und diagonal) und das Prinzip der diagonalen Verformbarkeit ab.",
+    "Beurteile, wie die Ausrichtung von Schnittteilen den Fall, die Formstabilität und die Symmetrie einer Straight-Leg-Jeans beeinflusst.",
+    "Besprich deine Antworten, kläre Wissenslücken und beantworte eine kurze Transferfrage mit einem neuen Beispiel."
   ],
-  "rationale": "Projektbasierter praktischer Einstieg in Pivoting, Kurvenführung und Pedalkontrolle. Erste isolierte L-/Kurvenprobe bereits dokumentiert; anschließend direkt als Patch-Applikation anwenden. Neue Techniken möglichst an kleinen realen Anwendungen lernen; isolierte Übungen nur bei Bedarf. Andere Wiederholungen bleiben eingeplant."
+  "rationale": "Fällige Wiederholung von Objective 16 (Grainline & Bias, ursprüngliche Bewertung: Mit viel Hilfe geschafft) innerhalb des gewählten Bereichs Pattern Making. Beurteilung durch aktives Abrufen und neue Anwendungsbeispiele, keine Materialien notwendig."
 }
