@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Clean Seams & Edge Finishing",
       "type": "short theoretical construction foundations",
-      "status": "prior knowledge round awaiting answers",
+      "status": "Round 1 reviewed and concept explanations given; application round awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -159,17 +159,39 @@
         "scope": "today only"
       }
     },
-    "continuationPoint": "Await Objective 24 round 1 answers; assess right sides together for concealed plain seam, turning pouch right side out via opening, raw cut edges vs seam finish, and functional/decorative topstitching. Explain terminology with changed examples (including seam finishes, and French or flat-felled seam if useful). Ask concise transfer round. Update private note and checkpoint.",
+    "continuationPoint": "Evaluate round 2: wrong sides together for intentionally external seam allowances; straight stitch joins but does not finish raw edges; combine RST and turn for hidden side seams with separately visible topstitch near zipper. Clarify next step and rate based on independent recall vs supported transfer; practical technique not yet verified.",
     "rounds": [
       {
         "number": 1,
         "title": "Prior Knowledge — Clean Seams & Edge Finishing",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Was bedeutet es, zwei Stoffteile right sides together zu vernähen?",
           "Du möchtest eine kleine Patchwork-Tasche herstellen, bei der die Verbindungsnähte aussen nicht sichtbar sind. Wie würdest du die Stoffteile aufeinanderlegen und was würdest du nach dem Nähen machen?",
           "Warum könnte eine Naht trotz sauberer Optik von aussen innen noch ausfransen?",
           "Warum besitzen viele Jeans absichtlich sichtbare Nähte entlang der Taschen und anderer Kanten? Sind diese rein dekorativ oder könnten sie zusätzlich eine Funktion erfüllen?"
+        ],
+        "answers": [
+          "Thinks wrong/unwanted sides are placed together.",
+          "Does not know and cannot visualize turning construction.",
+          "Thinks the seam may not be secured or tension was incorrect.",
+          "Thinks visible seams have a function but does not know which."
+        ],
+        "feedback": [
+          "Reversed: right sides together means intended exterior sides face one another.",
+          "For a simple pouch join right sides together, leave opening, turn right side out; seam allowances then lie inside.",
+          "Even sound seams have raw edges that may fray; edge finishing is separate from backtacking and tension.",
+          "Topstitching can be decorative and secure/fix seam allowances, edges or potentially reinforce stressed regions."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Application — exposed vs concealed construction, edge finish and topstitching",
+        "status": "awaiting answers",
+        "questions": [
+          "Du möchtest bei einer Tasche absichtlich die Nahtzugaben aussen zeigen. Welche Stoffseiten würdest du aufeinanderlegen?",
+          "Warum reicht eine normale gerade Verbindungsnaht nicht unbedingt aus, um einen stark ausfransenden Stoff dauerhaft sauber zu verarbeiten?",
+          "Wie könntest du bei deinem Moneybag die seitlichen Verbindungsnähte verstecken, aber trotzdem eine sichtbare dekorative Steppnaht entlang des Reissverschlusses erzeugen?"
         ],
         "answers": [],
         "feedback": null
@@ -195,7 +217,7 @@
     },
     "obsidianNote": {
       "path": "fshin/construction/Clean Seams and Edge Finishing.md",
-      "status": "initial note created in private vault; local sync not verified"
+      "status": "Round 1 feedback and Round 2 questions committed; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -530,6 +552,10 @@
     {
       "date": "2026-12-30",
       "event": "Learner confirmed Objective 23 rating 4. Selected Objective 24 short theoretical, area auto, new topic. Chose construction: clean seams and edge finishing, relevant to project-based sewing. Published and created private note; first prior knowledge questions awaiting answers."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Objective 24 round 1 diagnosed reversed RST orientation, missing understanding of turning pouch, confusion between fraying and seam quality, and unknown topstitching function. Explained concepts and posed three application questions; no practical work required."
     }
   ],
   "completedObjectives": [
