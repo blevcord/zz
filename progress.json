@@ -132,7 +132,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "awaiting_completion_confirmation",
     "configuredObjective": {
       "id": "production-knowledge-021-sewing-curves-and-corners",
       "title": "Sewing Machine Basics: Curves & Corners",
@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Sewing Machine Basics: Curves & Corners",
       "type": "short practical sewing machine fabric control",
-      "status": "initial L and curved sample reviewed; theoretical final reflection substituted for additional patch work today",
+      "status": "first practical sample and theory reflection reviewed; patch transfer deferred",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -157,20 +157,30 @@
         "scope": "today only"
       }
     },
-    "continuationPoint": "Review the four theoretical reflection answers. Evaluate Objective 21 based on initial practical photos and demonstrated knowledge; do not count the additional patch application as independently verified. Move remaining patch application into scheduled future practical reinforcement, finalize note, recommend rating and offer next theoretical objective with duration/focus selection. Today 2026-12-30 only theory by learner choice.",
+    "continuationPoint": "Await learner confirmation of Objective 21 rating and next theoretical objective duration, optional area and learning focus, or stop for today. Today theoretical only. Do not publish next objective without selection.",
     "rounds": [
       {
         "number": 1,
         "title": "Theoretische Abschlussreflexion — Kurven, Ecken und Patch-Anwendung",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Warum lässt man beim Drehen an einer 90°-Ecke die Nadel im Stoff stecken?",
           "Wie kannst du eine enge Kurve kontrolliert nähen, wenn dir die Maschine zu schnell wird?",
           "Warum sollte man beim Nähen den Stoff nur führen und nicht daran ziehen?",
           "Worin unterscheidet sich eine Naht, die einen Patch auf einem Stoff befestigt, von einer Verbindungsnaht zwischen zwei Stoffteilen?"
         ],
-        "answers": [],
-        "feedback": null
+        "answers": [
+          "Understands needle fixes the pivot and prevents slipping at the angle; did not perform this technique.",
+          "Stop and continue in controlled steps.",
+          "Pulling can cause thread breakage.",
+          "Thinks there is little difference between patch application and joining seam."
+        ],
+        "feedback": [
+          "Correct theoretical purpose of pivoting; technique not yet demonstrated.",
+          "Correct basic approach; reduce speed or stop and resume in small increments.",
+          "Partial: pulling also risks distortion and needle bending or breakage; allow machine feed to move material.",
+          "Partial: related sewing technique, different construction (patch on base material vs joining separate fabric pieces)."
+        ]
       }
     ],
     "practicalSessions": [
@@ -188,7 +198,8 @@
           "Two photos show a roughly right-angled L seam and a curved seam; the L is relatively successful, with slight waviness in straight portions.",
           "Curve changes direction but precise tracking of original marked line is not verifiable.",
           "Loose thread loops near seam ends, cause not established from photos.",
-          "Learner reported difficulty judging sewing speed."
+          "Learner reported difficulty judging sewing speed.",
+          "Learner explicitly reported not using needle-down pivoting at corner; theoretical purpose now understood."
         ],
         "feedback": [
           "A clear corner is visible; confirm pivoting technique rather than assuming the exact operation.",
@@ -246,7 +257,29 @@
     },
     "obsidianNote": {
       "path": "fshin/construction/Sewing Machine Curves and Corners.md",
-      "status": "needle breakage and troubleshooting note committed; local sync not verified"
+      "status": "Reflection and recommendation committed; rating pending; local sync not verified"
+    },
+    "assessment": {
+      "recommendedRating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "recommendation only; learner has not confirmed rating or completion",
+      "strengths": [
+        "Produced recognizable L corner and curved seam",
+        "Understands purpose of needle-down pivot and stopping for control"
+      ],
+      "review": [
+        "Pedal control and controlled stops",
+        "Pivoting with needle in fabric at a sharp corner; curve control in small steps",
+        "Patch application with rounded and sharp corners on scrap; project-based review",
+        "Inspect thread loops and practise backtacking"
+      ],
+      "limitations": [
+        "Needle-down pivoting was not performed in reported sample",
+        "Precise pedal control and stitch quality remain developing",
+        "Patch application was not independently assessed",
+        "Needle breakage cause not established"
+      ]
     }
   },
   "recoveredProgress": [
@@ -342,6 +375,10 @@
     },
     {
       "topic": "Machine sewing: straight seam and constant allowance, short overlapping backtack, stitch balance and tension diagnosis",
+      "priority": "review later"
+    },
+    {
+      "topic": "Machine corner pivoting, curves and pedal control applied to a patchwork project; seam ends",
       "priority": "review later"
     }
   ],
@@ -541,6 +578,10 @@
     {
       "date": "2026-12-30",
       "event": "Learner requested only theoretical study for today. Adapted remaining Objective 21 scope to short theoretical reflection after the already reviewed physical L and curve sample; deferred additional patch practice rather than marking it completed. Asked four questions."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Reviewed Objective 21 theoretical reflection and earlier photo evidence. Learner understands pivot but did not use needle-down pivoting; further patch application not verified. Recommended rating 3 pending confirmation; practice review scheduled provisionally for 2–6 Jan 2027, Obsidian note updated."
     }
   ],
   "completedObjectives": [
@@ -1808,7 +1849,7 @@
   ],
   "reviewSchedule": {
     "version": 1,
-    "updatedAt": "2026-12-29",
+    "updatedAt": "2026-12-30",
     "note": "Target windows are flexible learning-planning guidance only. Older incomplete history is represented by recovered topics and legacy reviewQueue; expand as further past material becomes known.",
     "entries": [
       {
@@ -2027,6 +2068,28 @@
           "Check both sides, test thread balance and identify loop symptoms in later practice"
         ],
         "status": "pending"
+      },
+      {
+        "id": "objective-21",
+        "objectiveNumber": 21,
+        "topic": "Sewing Machine Basics: Curves & Corners",
+        "initialRating": 3,
+        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialStudyAt": "2026-12-30",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2027-01-02",
+          "to": "2027-01-06"
+        },
+        "focus": [
+          "Pedal control and controlled stops",
+          "Pivoting with needle in fabric at a sharp corner; curve control in small steps",
+          "Patch application with rounded and sharp corners on scrap; project-based review",
+          "Inspect thread loops and practise backtacking"
+        ],
+        "status": "pending completion confirmation"
       }
     ]
   }
