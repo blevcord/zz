@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Grainline & Bias: Applied Pattern Making",
       "type": "short theoretical pattern making review",
-      "status": "first active recall round awaiting answers",
+      "status": "first active recall round reviewed; application round awaiting answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -158,17 +158,39 @@
         "scope": "today only"
       }
     },
-    "continuationPoint": "Await answers to Objective 22 round 1; evaluate independent recall of grain directions, diagonal deformation, stable straight grain orientation for jeans and mismatched grain orientation effects. Give precise feedback and a targeted new transfer round. Update private note and public checkpoint; evaluate retention for objective-16 separately from original rating and adapt review schedule after meaningful retrieval. Do not advance without confirmed rating and next selection.",
+    "continuationPoint": "Evaluate round 2 answers (body-skimming bias cut, parallel alignment by same distance to selvedge, structure deformation vs stretch behaviour). Assess independent and supported retention separately; if sufficient, finalize Objective 22 note, update original objective-16 review result and adaptive target window without changing initial rating; recommend new rating pending confirmation. Today theoretical only.",
     "rounds": [
       {
         "number": 1,
         "title": "Active Recall — Grainline & Bias applied to pattern making",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Wie nennt man die Stoffrichtungen A, B und C auf Englisch? (A parallel zur Webkante, B quer dazu, C diagonal bei 45 Grad.)",
           "Warum lässt sich gewebter Stoff in Richtung C meistens stärker verformen, obwohl die einzelnen Fäden nicht elastisch sind?",
           "Du möchtest eine Straight-Leg-Jeans entwerfen, deren Hosenbeine ihre Form möglichst gut behalten. In welcher Richtung würdest du den Schnitt auf dem Stoff platzieren und warum?",
           "Was könnte passieren, wenn du das linke Hosenbein im geraden Fadenlauf und das rechte diagonal zuschneidest?"
+        ],
+        "answers": [
+          "A weft, B warp, C bias.",
+          "The angle of the threads changes when pulled.",
+          "Would cut straight; unsure of the exact term (straight cut).",
+          "One leg drapes differently from the other."
+        ],
+        "feedback": [
+          "Warp and weft reversed; bias correct. A is warp or lengthwise/straight grain, B weft or crossgrain.",
+          "Correct: the woven structure deforms through angle changes.",
+          "Correct direction for a conventional stable jeans leg; term straight grain.",
+          "Correct transfer: mismatched grain may yield differing drape, deformation and asymmetry."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Application — bias cut, grainline alignment and stretch",
+        "status": "awaiting answers",
+        "questions": [
+          "Du möchtest aus einem nicht elastischen gewebten Stoff ein Kleid herstellen, das sich möglichst fliessend an den Körper anschmiegt. Welche Schnittrichtung wäre dafür interessant?",
+          "Die beiden Enden der Grainline-Markierung auf deinem Schnittmuster sind 12 cm und 15 cm von der Webkante entfernt. Was musst du korrigieren, wenn du im geraden Fadenlauf zuschneiden möchtest?",
+          "Warum ist Bias trotz seiner erhöhten Dehnbarkeit nicht automatisch dasselbe wie Stretchstoff?"
         ],
         "answers": [],
         "feedback": null
@@ -196,7 +218,7 @@
     ],
     "obsidianNote": {
       "path": "fshin/pattern making/Grainline and Bias Applied Review.md",
-      "status": "initial note created in private vault; local sync not verified"
+      "status": "Round 1 feedback and Round 2 written in private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -503,6 +525,10 @@
     {
       "date": "2026-12-30",
       "event": "Learner confirmed Objective 21 rating 3. Selected Objective 22 theoretical, short, pattern making, auto focus. Due review of Objective 16 selected, published and initial private note created. First active recall round awaiting answers."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Objective 22 round 1: learner reversed warp/weft but correctly recalled bias, angle change, straight cut stability and different leg drape. Clarified terminology and asked three new application questions. Retention assessment in progress."
     }
   ],
   "completedObjectives": [
