@@ -132,7 +132,7 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "awaiting_completion_confirmation",
     "configuredObjective": {
       "id": "digital-fashion-023-clo3d-pattern-to-garment",
       "title": "CLO 3D: From Pattern to Garment",
@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "CLO 3D: From Pattern to Garment",
       "type": "short theoretical digital fashion foundations",
-      "status": "prior knowledge reviewed; application round awaiting answers",
+      "status": "two theoretical rounds assessed; rating recommendation pending confirmation",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -158,7 +158,7 @@
         "scope": "today only"
       }
     },
-    "continuationPoint": "Await round 2 answers on correcting physical stiffness versus texture, possible crossed or wrong sleeve seam connections, and altering shoulder width via 2D pattern rather than scaling mesh. Evaluate concept understanding, finalize note and spaced review if sufficient; no practical software skill verified.",
+    "continuationPoint": "Await learner confirmation of Objective 23 rating and selection of next theoretical objective duration, optional area and learning focus or end for today. Do not publish next before confirmation.",
     "rounds": [
       {
         "number": 1,
@@ -186,14 +186,22 @@
       {
         "number": 2,
         "title": "Application — physical properties, sewing orientation and pattern edits",
-        "status": "awaiting answers",
+        "status": "answered and reviewed",
         "questions": [
           "Die Jacke sieht optisch wie schweres Leder aus, fällt aber viel zu weich zusammen. Was würdest du verändern?",
           "Beim Simulieren verdreht sich einer der Ärmel komplett. Was könnte bei der digitalen Konstruktion falsch gelaufen sein?",
           "Dir gefällt die Jacke, aber du möchtest die Schultern verbreitern. Weshalb wäre es sinnvoller, die tatsächlichen Schnittteile anzupassen, statt einfach das fertige 3D-Objekt breiter zu skalieren?"
         ],
-        "answers": [],
-        "feedback": null
+        "answers": [
+          "Change the physical properties to leather, not just the appearance.",
+          "Either a bug or the patterns were sewn incorrectly digitally.",
+          "Otherwise one could forget to change the actual pattern when making the garment in reality."
+        ],
+        "feedback": [
+          "Correct: appropriate physical properties, not visual texture alone, determine simulated material behaviour.",
+          "Correct potential construction issue; inspect sewing pairings and directions first before assuming a bug.",
+          "Correct: modifying the actual pattern records the construction change for physical production; targeted changes and resimulation allow controlled proportions/fit."
+        ]
       }
     ],
     "practicalSessions": [],
@@ -216,7 +224,26 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/CLO 3D - From Pattern to Garment.md",
-      "status": "Round 1 and concepts documented, Round 2 added; local sync not verified"
+      "status": "Final learning note and provisional assessment committed; local sync not verified"
+    },
+    "assessment": {
+      "recommendedRating": 4,
+      "ratingLabel": "Selbstständig geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "recommendation only; learner has not confirmed rating or completion",
+      "strengths": [
+        "Recognized 2D patterns, 3D garments, sewing assignments, differing physical material properties and avatar fit limitations",
+        "Correct transfer to three jacket scenarios: physical properties vs visual appearance, possible wrong seam pairings, and need to edit physical pattern geometry"
+      ],
+      "review": [
+        "2D pattern geometry vs simulated 3D garment; targeted pattern edits",
+        "Correct seam edge pairings, sewing directions and troubleshooting twisted pieces",
+        "Visual versus physical material properties and limitations of virtual fitting",
+        "Later practical small original garment simulation if software available"
+      ],
+      "limitations": [
+        "No practical CLO operation, garment simulation or real fit test performed"
+      ]
     }
   },
   "recoveredProgress": [
@@ -316,6 +343,10 @@
     },
     {
       "topic": "Machine corner pivoting, curves and pedal control applied to a patchwork project; seam ends",
+      "priority": "review later"
+    },
+    {
+      "topic": "CLO 3D pattern edits, digital sewing, physical vs visual fabric properties, virtual fitting; later practical garment simulation",
       "priority": "review later"
     }
   ],
@@ -539,6 +570,10 @@
     {
       "date": "2026-12-30",
       "event": "Objective 23 prior knowledge reviewed; learner correctly recognizes basic 2D/3D distinction, seam requirement, material stiffness and avatar fit limitation. Explained exact edge pairing, physical vs visual material properties, and 2D geometry. Asked 3 application questions."
+    },
+    {
+      "date": "2026-12-30",
+      "event": "Objective 23 application answers reviewed. Learner independently applied conceptual foundations; no practical CLO operation verified. Recommended rating 4 pending confirmation, provisional review Jan 6–13, note finalized."
     }
   ],
   "completedObjectives": [
@@ -2285,6 +2320,28 @@
           "Inspect thread loops and practise backtacking"
         ],
         "status": "pending"
+      },
+      {
+        "id": "objective-23",
+        "objectiveNumber": 23,
+        "topic": "CLO 3D: From Pattern to Garment",
+        "initialRating": 4,
+        "initialRatingStatus": "provisional until learner confirms; update interval if changed",
+        "initialStudyAt": "2026-12-30",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2027-01-06",
+          "to": "2027-01-13"
+        },
+        "focus": [
+          "2D pattern geometry vs simulated 3D garment; targeted pattern edits",
+          "Correct seam edge pairings, sewing directions and troubleshooting twisted pieces",
+          "Visual versus physical material properties and limitations of virtual fitting",
+          "Later practical small original garment simulation if software available"
+        ],
+        "status": "pending completion confirmation"
       }
     ]
   }
