@@ -1,16 +1,16 @@
 {
-  "id": "digital-fashion-023-clo3d-pattern-to-garment",
-  "expectedSessions": 22,
-  "skill": "Digital Fashion / CLO 3D",
-  "title": "CLO 3D: From Pattern to Garment",
+  "id": "production-knowledge-024-clean-seams-and-edge-finishing",
+  "expectedSessions": 23,
+  "skill": "Production Knowledge / Construction",
+  "title": "Clean Seams & Edge Finishing",
   "practical": false,
   "durationClass": "Kurz",
   "durationEstimate": "10–30 Minuten (Orientierung, keine Deadline)",
   "steps": [
-    "Erkläre aus deinem Vorwissen den Unterschied zwischen 2D-Schnittteilen und einem simulierten 3D-Kleidungsstück.",
-    "Beschreibe, wie digitale Nahtzuordnungen ein T-Shirt aus mehreren Schnittteilen entstehen lassen.",
-    "Vergleiche Stoffverhalten von identischen Schnittmustern mit verschiedenen physikalischen Materialien und beurteile Grenzen der digitalen Passform.",
-    "Besprich deine Antworten und übertrage die Grundlagen auf ein zweites Kleidungsbeispiel."
+    "Unterscheide typische Stoffvorder- und Rückseiten sowie das Prinzip right sides together.",
+    "Erkläre, wie sich die Nahtzugaben einer kleinen Patchwork-Tasche nach innen verlagern lassen.",
+    "Unterscheide saubere Aussenoptik, Versäuberung offener Schnittkanten und sichtbare Topstitching-Nähte.",
+    "Besprich deine Antworten und beurteile Nahtverarbeitungen für unterschiedliche Stoffe bzw. Designs."
   ],
-  "rationale": "Theoretischer Einstieg in CLO 3D als neues Thema; vorhandene Kenntnisse aus Pattern Making, Textiles und Construction auf digitale Schnittentwicklung übertragen. Keine Software erforderlich."
+  "rationale": "Neues theoretisches Thema nach den ersten Nähmaschinen- und Patchwork-Grundlagen. Bewusst zwischen sichtbarer und verdeckter Konstruktion sowie dekorativer und funktionaler Verarbeitung entscheiden. Keine Materialien nötig."
 }
