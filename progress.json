@@ -128,7 +128,7 @@
       "adaptation": "After successful recall lengthen the interval progressively (roughly one to two weeks, then two to four weeks, then one to three months); after difficulty shorten it to roughly one to three days and reteach as needed. Keep later reviews even for very secure topics. No fixed minimum duration or deadlines.",
       "persistence": "Maintain reviewSchedule.entries for every completed objective and recovered learning topic and add new entries upon assessment/completion; do not drop legacy reviewQueue entries. On a resumed chat, read progress.json and follow this plan. The website is not a timer or automated scheduler; the study assistant applies this workflow when selecting and reviewing objectives."
     },
-    "practicalMethod": "Prefer project-based skill learning and tangible, appropriately scoped outcomes using available materials: e.g. patches, modifications, samples with a real application, small objects. Introduce foundations through the project. Short isolated drills are useful when troubleshooting a specific bottleneck or when necessary for safe practice, not as the default. Respect the learner's chosen duration and mode, preserve one active objective, scale complexity to capability, and use scrap/test material before valuable items."
+    "practicalMethod": "Prefer project-based skill learning and tangible, appropriately scoped outcomes using available materials: e.g. patches, modifications, samples with a real application, small objects. Introduce foundations through the project. Short isolated drills are useful when troubleshooting a specific bottleneck or when necessary for safe practice, not as the default. Respect the learner's chosen duration and mode, preserve one active objective, scale complexity to capability, and use scrap/test material before valuable items. For software guidance, describe icon appearance and location at each new tool, link each action to real-world construction when applicable, and request screenshots only for troubleshooting or meaningful milestones. Encourage saving projects after major construction steps."
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "CLO 3D: First Digital Garment",
       "type": "medium practical software project",
-      "status": "first digital garment simulated and saved under learner project name; fabric experiment instructed",
+      "status": "practical project and final reflection complete; assessment awaiting learner confirmation",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,8 +153,32 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "First simulated boxy top visually confirmed, filename visible as .zprj. Next: stop simulation, select Fabric 1 in Fabric tab → Physical Property → Preset → denim, simulate again; compare changed drape and shape, save, short reflection and recommended rating. CAD prototype is not production-validated. Continue step by step, screenshots only for problems or milestones.",
-    "rounds": [],
+    "continuationPoint": "Objective 25 fully demonstrated and final recall round answered. Recommended rating 2 (Mit viel Hilfe geschafft) because step-by-step instruction and troubleshooting were needed; awaiting learner rating confirmation and next preferred mode, duration, area and learning focus or end today. Preserve review topics; do not publish next objective before selection.",
+    "rounds": [
+      {
+        "number": 1,
+        "title": "Final reflection — first digital garment",
+        "status": "answered and reviewed",
+        "questions": [
+          "Why split the pattern edges instead of sewing entire edges?",
+          "What is Arrangement, what is Segment Sewing, and how do they differ?",
+          "How did the denim version differ from the initial fabric?",
+          "Can the digital pattern be cut and sewn as-is, or what must be considered first?"
+        ],
+        "answers": [
+          "To create openings for neck and arms.",
+          "Arrangement to place sewn material on avatar; Segment Sewing to leave openings instead of joining whole rectangles.",
+          "Denim was stiffer; the initial material had more folds.",
+          "Could be made, with markings and correct measurements for the intended person."
+        ],
+        "feedback": [
+          "Correct: split edges into sections to leave openings.",
+          "Partial: arrange individual panels before simulation; Segment Sewing defines matched seams on chosen edges, not only openings.",
+          "Correct observation of material-dependent drape.",
+          "Partial: account for seam allowances, grainline, fit/comfort/movement, finishing edges and hem; simulation does not guarantee real fit."
+        ]
+      }
+    ],
     "practicalSessions": [
       {
         "number": 1,
@@ -209,13 +233,17 @@
       {
         "number": 4,
         "title": "Fabric experiment and reflection",
-        "status": "denim physical-property experiment instructed; awaiting result",
+        "status": "fabric experiment completed; learner confirmed simulation responds",
         "steps": [
-          "Select Fabric 1, Physical Property → Preset, choose denim preset, simulate and compare drape without changing pattern. Save and describe observations."
+          "Select Fabric 1, Physical Property → Preset, choose denim preset, simulate and compare drape without changing pattern. Save and describe observations.",
+          "Preset selector unavailable in installed version; use Fabric Library (Y), add denim fabric, assign to both panels, simulate. Exit Segment Sewing with Esc and use Select/Move to gently pull and release hem during simulation."
         ],
-        "observations": [],
+        "observations": [
+          "Screenshot shows dark fabric on both panels and changed drape with more extended angular shoulders. Learner confirmed simulated cloth responds to tug/release and independently identified stiffer denim vs more folds with initial fabric. Final save prompted; local file contents not independently inspected."
+        ],
         "feedback": [
-          "Physical properties affect drape, separate from surface appearance."
+          "Physical properties affect drape, separate from surface appearance.",
+          "Stable simulated fabric need not move continuously; test by moving cloth slightly. Explain icon appearance and location for new tools, and give physical context."
         ]
       }
     ],
@@ -238,7 +266,27 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/CLO 3D - First Digital Garment.md",
-      "status": "First simulated garment and sewing/recovery documented; local sync not verified"
+      "status": "Final learning note documented in private vault; rating confirmation pending; local sync not verified"
+    },
+    "assessment": {
+      "recommendedRating": 2,
+      "ratingLabel": "Mit viel Hilfe geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "awaiting learner confirmation",
+      "strengths": [
+        "Completed first original simple digital garment from pattern through simulation and saved project named by learner; visually verified.",
+        "Applied a fabric variation, recognized material-dependent drape, and tested responsiveness.",
+        "Understood reason for split sections and neck/arm openings."
+      ],
+      "review": [
+        "CLO workflow: draft → arrange individual pieces → pair segment seams → simulate → save",
+        "Practice assigning fabric and changing physical properties; differentiate appearance and drape",
+        "Transfer from CAD pattern to physical garment: seam allowance, grainline, fit/ease, openings and edge finishing"
+      ],
+      "limitations": [
+        "Needed guided steps and troubleshooting throughout, and some conceptual explanations remained incomplete.",
+        "Simplified prototype, not validated for actual garment production; final file contents not independently inspected."
+      ]
     }
   },
   "recoveredProgress": [
