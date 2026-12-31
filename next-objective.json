@@ -1,16 +1,17 @@
 {
-  "id": "digital-fashion-025-clo3d-first-digital-garment",
-  "expectedSessions": 24,
-  "skill": "Digital Fashion / CLO 3D",
-  "title": "CLO 3D: First Digital Garment",
-  "practical": true,
+  "id": "runway-analysis-026-undercover-ss03-scab",
+  "expectedSessions": 25,
+  "skill": "Runway Analysis / Fashion History",
+  "title": "Undercover SS03 — SCAB",
+  "practical": false,
   "durationClass": "Mittel",
   "durationEstimate": "30–90 Minuten (Orientierung, keine Deadline)",
   "steps": [
-    "Lade einen Avatar aus der CLO Library, lerne die grundlegende 3D-Navigation und dokumentiere den Start.",
-    "Konstruiere Vorder- und Rückenteil eines einfachen ärmellosen boxy Tops in 2D; wähle die Proportionen eigenständig.",
-    "Platziere beide Teile am Avatar, verbinde Schulter- und Seitennähte digital, lasse Hals, Armlöcher und Saum offen und simuliere.",
-    "Experimentiere mit einer Änderung von Schnitt oder Stoffeigenschaften. Beurteile den simulierten Fall, speichere das Projekt und dokumentiere den Prototyp."
+    "Beantworte eine kurze Vorwissensrunde zu Jun Takahashi, UNDERCOVER und der SS03-Collection SCAB ohne Recherche.",
+    "Untersuche historischen Kontext, Subkulturen und Designkonzept anhand zeitgenössischer Quellen und trenne belegbare Aussagen von eigenen Interpretationen.",
+    "Analysiere den Runway im Überblick und ausgewählte Looks: Silhouetten, Proportionen, Visual Weight, Farbe, Layering, Textur, Material und Konstruktion.",
+    "Vertiefe charakteristische Techniken und Pieces, insbesondere Scab-Applikation, Patchwork und Kontraste zwischen Oberflächen. Übertrage Erkenntnisse auf eigene kreative Arbeit ohne Kopie.",
+    "Schliesse mit selbstständiger Recall-Runde, Bewertung und Wiederholungsplanung ab."
   ],
-  "rationale": "Projektbasierter praktischer Einstieg in CLO 3D nach dem theoretischen Objective 23. Neue Softwarebedienung, digitaler Schnitt, Nahtzuordnung und Simulation an einer eigenen, überschaubaren Konstruktion lernen. Kein physischer Produktionsnachweis erforderlich."
+  "rationale": "Neue vollständige Collection-Analyse mittlerer Dauer als Anschluss an Fashion History und praktische Patchwork-/Konstruktionsgrundlagen. Historische Recherche, formale Analyse und eigene gestalterische Interpretation verbinden; mehrere repräsentative Looks statt oberflächlicher Einzellook-Betrachtung."
 }
