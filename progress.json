@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "CLO 3D: First Digital Garment",
       "type": "medium practical software project",
-      "status": "first milestone awaiting avatar screenshot",
+      "status": "avatar loaded; drafting front panel instructed",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,16 +153,29 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Await screenshot or report of loaded avatar. Guide one step at a time using current CLO interface, verify each milestone, draft original boxy sleeveless top with shoulder and side seams and open neck/armholes/hem, arrange, simulate, adjust and save. No practical result yet verified.",
+    "continuationPoint": "Await first rectangle screenshot. Confirm dimensions (600 mm wide, 650 mm high; provisional) and use Add Point/Split Line to partition top edge into two shoulder segments and central neck opening and sides into arm openings and seams; refine if needed. Duplicate for back, arrange facing correct direction, sew matching segments, simulate. One step at a time.",
     "rounds": [],
     "practicalSessions": [
       {
         "number": 1,
         "title": "Load avatar and orient in CLO",
-        "status": "awaiting learner screenshot",
+        "status": "avatar loading visually verified",
         "steps": [
           "Open CLO, press Y for Library, choose Avatar, download if needed and load an avatar.",
           "Send screenshot of avatar in 3D workspace."
+        ],
+        "observations": [
+          "Screenshot shows loaded avatar in 3D and empty 2D pattern area; detailed navigation not verified."
+        ],
+        "feedback": []
+      },
+      {
+        "number": 2,
+        "title": "Draft front and back pattern pieces",
+        "status": "awaiting first rectangle screenshot",
+        "steps": [
+          "2D → Create → Rectangle, click 2D canvas to enter dimensions, width 600 mm and height 650 mm as provisional boxy front panel dimensions.",
+          "Confirm and send screenshot; then define shoulder/neck/armhole segments and construct back piece."
         ],
         "observations": [],
         "feedback": []
@@ -187,7 +200,7 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/CLO 3D - First Digital Garment.md",
-      "status": "initial note created in private vault; local sync not verified"
+      "status": "Avatar loading and rectangle instruction documented; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -542,6 +555,10 @@
     {
       "date": "2026-12-31",
       "event": "Started Objective 25 practical, medium duration, CLO 3D, new topic. Published original sleeveless top project and created initial private note. First milestone awaits avatar screenshot."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Avatar loading visually confirmed. Guided creation of provisional 600 × 650 mm front pattern rectangle; awaited screenshot. No completed garment yet."
     }
   ],
   "completedObjectives": [
