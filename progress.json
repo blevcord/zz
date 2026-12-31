@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "purpose": "Portable Creative OS learning checkpoint. Read this file and next-objective.json before continuing in any new chat.",
   "workflow": {
     "activeObjectivesMax": 1,
@@ -132,30 +132,63 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "paused",
+    "status": "active",
     "configuredObjective": {
-      "id": "production-knowledge-024-clean-seams-and-edge-finishing",
-      "title": "Clean Seams & Edge Finishing",
-      "skill": "Production Knowledge / Construction",
-      "status": "last completed objective remains published; no new objective published; local website state not verified",
-      "expectedSessions": 23
+      "id": "digital-fashion-025-clo3d-first-digital-garment",
+      "title": "CLO 3D: First Digital Garment",
+      "skill": "Digital Fashion / CLO 3D",
+      "status": "published practical objective in next-objective.json; local website state not verified",
+      "expectedSessions": 24
     },
     "lastReportedStudy": {
-      "title": "Clean Seams & Edge Finishing",
-      "type": "short theoretical construction foundations",
-      "status": "Objective 24 completed, rating confirmed; session ended",
+      "title": "CLO 3D: First Digital Garment",
+      "type": "medium practical software project",
+      "status": "first milestone awaiting avatar screenshot",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
-      "mode": "end for today"
+      "mode": "practical",
+      "durationClass": "Mittel",
+      "area": "CLO 3D",
+      "learningFocus": "new topic",
+      "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Objective 25 not started. On next session ask preferred mode, duration, optional area and learning focus. Consider scheduled reviews and project-based seam construction when appropriate. No active objective until selection.",
+    "continuationPoint": "Await screenshot or report of loaded avatar. Guide one step at a time using current CLO interface, verify each milestone, draft original boxy sleeveless top with shoulder and side seams and open neck/armholes/hem, arrange, simulate, adjust and save. No practical result yet verified.",
     "rounds": [],
-    "practicalSessions": [],
+    "practicalSessions": [
+      {
+        "number": 1,
+        "title": "Load avatar and orient in CLO",
+        "status": "awaiting learner screenshot",
+        "steps": [
+          "Open CLO, press Y for Library, choose Avatar, download if needed and load an avatar.",
+          "Send screenshot of avatar in 3D workspace."
+        ],
+        "observations": [],
+        "feedback": []
+      }
+    ],
     "deferredObjectives": [],
-    "objective": null,
-    "lastCompletedObjectiveNumber": 24,
-    "nextObjectiveNumber": 25
+    "objective": {
+      "id": "digital-fashion-025-clo3d-first-digital-garment",
+      "expectedSessions": 24,
+      "skill": "Digital Fashion / CLO 3D",
+      "title": "CLO 3D: First Digital Garment",
+      "practical": true,
+      "durationClass": "Mittel",
+      "durationEstimate": "30–90 Minuten (Orientierung, keine Deadline)",
+      "steps": [
+        "Lade einen Avatar aus der CLO Library, lerne die grundlegende 3D-Navigation und dokumentiere den Start.",
+        "Konstruiere Vorder- und Rückenteil eines einfachen ärmellosen boxy Tops in 2D; wähle die Proportionen eigenständig.",
+        "Platziere beide Teile am Avatar, verbinde Schulter- und Seitennähte digital, lasse Hals, Armlöcher und Saum offen und simuliere.",
+        "Experimentiere mit einer Änderung von Schnitt oder Stoffeigenschaften. Beurteile den simulierten Fall, speichere das Projekt und dokumentiere den Prototyp."
+      ],
+      "rationale": "Projektbasierter praktischer Einstieg in CLO 3D nach dem theoretischen Objective 23. Neue Softwarebedienung, digitaler Schnitt, Nahtzuordnung und Simulation an einer eigenen, überschaubaren Konstruktion lernen. Kein physischer Produktionsnachweis erforderlich."
+    },
+    "obsidianNote": {
+      "path": "fshin/pattern making/CLO 3D - First Digital Garment.md",
+      "status": "initial note created in private vault; local sync not verified"
+    }
   },
   "recoveredProgress": [
     {
@@ -505,6 +538,10 @@
     {
       "date": "2026-12-30",
       "event": "Objective 24 rating 2 confirmed. Review schedule confirmed; learning session paused. Objective 25 not published."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Started Objective 25 practical, medium duration, CLO 3D, new topic. Published original sleeveless top project and created initial private note. First milestone awaits avatar screenshot."
     }
   ],
   "completedObjectives": [
