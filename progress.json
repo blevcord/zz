@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "purpose": "Portable Creative OS learning checkpoint. Read this file and next-objective.json before continuing in any new chat.",
   "workflow": {
     "activeObjectivesMax": 1,
@@ -132,165 +132,67 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "paused",
+    "status": "active",
     "configuredObjective": {
-      "id": "digital-fashion-025-clo3d-first-digital-garment",
-      "title": "CLO 3D: First Digital Garment",
-      "skill": "Digital Fashion / CLO 3D",
-      "status": "completed by learner confirmation; next objective not published; local website state not verified",
-      "expectedSessions": 24
+      "id": "runway-analysis-026-undercover-ss03-scab",
+      "title": "Undercover SS03 — SCAB",
+      "skill": "Runway Analysis / Fashion History",
+      "status": "published theoretical objective in next-objective.json; local website state not verified",
+      "expectedSessions": 25
     },
     "lastReportedStudy": {
-      "title": "CLO 3D: First Digital Garment",
-      "type": "medium practical software project",
-      "status": "completed and rating confirmed; paused for today",
+      "title": "Undercover SS03 — SCAB",
+      "type": "medium theoretical collection research",
+      "status": "prior knowledge round asked; awaiting learner answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
-      "mode": "practical",
+      "mode": "theoretical",
       "durationClass": "Mittel",
-      "area": "CLO 3D",
+      "area": "runway",
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Objective 25 confirmed completed with rating 2 (Mit viel Hilfe geschafft). Paused at learner request, no Objective 26 published. Next session ask for mode, duration, optional area and focus before selecting and publishing Objective 26. Review target 2027-01-01 through 2027-01-03; flexible, not deadline. Read current progress and review queue before choosing.",
+    "continuationPoint": "Await learner's unaided answers to Round 1. Then give precise feedback and historical context based on sources, continue with selected looks from the collection and key construction details. Use firstVIEW photo gallery, period High Fashion archive and retrospective lookbook scans as references. Clearly distinguish visible observation, historical evidence and interpretation. Keep existing due reviews pending because user selected new topic.",
     "rounds": [
       {
         "number": 1,
-        "title": "Final reflection — first digital garment",
-        "status": "answered and reviewed",
+        "title": "Vorwissen — Undercover SS03 SCAB",
+        "status": "awaiting learner answers",
         "questions": [
-          "Why split the pattern edges instead of sewing entire edges?",
-          "What is Arrangement, what is Segment Sewing, and how do they differ?",
-          "How did the denim version differ from the initial fabric?",
-          "Can the digital pattern be cut and sewn as-is, or what must be considered first?"
+          "Was weisst du bereits über Jun Takahashi und Undercover?",
+          "Was bedeutet der Name SCAB und welchen Zusammenhang könnte er mit Kleidung haben?",
+          "Kennst du den historischen oder subkulturellen Hintergrund dieser Collection?",
+          "Welche Materialien oder Konstruktionstechniken verbindest du mit ihr?",
+          "Was unterscheidet für dich bewusst gestaltetes Patchwork von gewöhnlichen Reparaturen?"
         ],
-        "answers": [
-          "To create openings for neck and arms.",
-          "Arrangement to place sewn material on avatar; Segment Sewing to leave openings instead of joining whole rectangles.",
-          "Denim was stiffer; the initial material had more folds.",
-          "Could be made, with markings and correct measurements for the intended person."
-        ],
-        "feedback": [
-          "Correct: split edges into sections to leave openings.",
-          "Partial: arrange individual panels before simulation; Segment Sewing defines matched seams on chosen edges, not only openings.",
-          "Correct observation of material-dependent drape.",
-          "Partial: account for seam allowances, grainline, fit/comfort/movement, finishing edges and hem; simulation does not guarantee real fit."
-        ]
-      }
-    ],
-    "practicalSessions": [
-      {
-        "number": 1,
-        "title": "Load avatar and orient in CLO",
-        "status": "avatar loading visually verified",
-        "steps": [
-          "Open CLO, press Y for Library, choose Avatar, download if needed and load an avatar.",
-          "Send screenshot of avatar in 3D workspace."
-        ],
-        "observations": [
-          "Screenshot shows loaded avatar in 3D and empty 2D pattern area; detailed navigation not verified."
-        ],
+        "answers": [],
         "feedback": []
-      },
-      {
-        "number": 2,
-        "title": "Draft front and back pattern pieces",
-        "status": "front and back panels reported complete; 2D framing visually verified",
-        "steps": [
-          "2D → Create → Rectangle, click 2D canvas to enter provisional Width 60 cm and Height 65 cm in this installation.",
-          "Confirm and send screenshot; then define shoulder/neck/armhole segments and construct back piece.",
-          "Split top into 4 equal 15 cm segments with Uniform Split; sew outer segments later, leave middle two open for neck.",
-          "Split both sides at 25 cm from top (open armhole) and 40 cm from bottom (side seam).",
-          "Duplicate front using Transform Pattern and Ctrl+C, Ctrl+V."
-        ],
-        "observations": [
-          "First rectangle was oversized because millimetre-based numbers were entered in a centimetre-based interface. Recreated rectangle now visibly covers torso in 3D; selected total line length 250 cm is consistent with 60 × 65 cm perimeter. Individual edge lengths not yet independently checked. 2D viewport is entirely white, likely zoomed into panel.",
-          "2D rectangle framing visually verified. Learner reports side splits and copy completed; resulting segments and copy not visually verified."
-        ],
-        "feedback": [
-          "Use centimetres consistently. Reframe 2D with Transform Pattern, select panel and press F, or use Zoom Extents All from empty 2D context menu.",
-          "Split Line defines endpoints of sewn sections, not an actual cut. Physical equivalent: seam endpoint markings. Identical panels simplify first prototype; real garment fronts and backs often differ."
-        ]
-      },
-      {
-        "number": 3,
-        "title": "Arrange and digitally sew panels",
-        "status": "four sewing pairs and first simulated garment visually confirmed",
-        "steps": [
-          "Shift+F to show Arrangement Points; select front panel and assign central front torso point. Use 8 for back view, assign back panel to rear torso point. Check placement before simulation.",
-          "2D → Sewing → Segment Sewing. Pair anatomically corresponding shoulder and lower side edges, leaving openings unsewn. Check matched endpoints and lengths.",
-          "Save As Project, hide arrangement points, use CPU Normal simulation, stop after stable drape."
-        ],
-        "observations": [
-          "Initial sewing overlap/length warning, then application crash. Learner recovered project from autosave. Screenshot shows four paired seam colors and selected 40 cm to 40 cm side seam; subsequent screenshot shows white first garment draped on avatar, with boxy body, extended shoulders, simple neckline and visible vertical folds. Saved project name visible. No production validation."
-        ],
-        "feedback": [
-          "Explain actual construction relevance at every step; avoid routine screenshots; request only to resolve problems or document meaningful results.",
-          "Save after major steps, before simulation; autosave recovery is fallback. Do not assume crash cause. Virtual drape compares to initial toile fitting, with simulation limitations."
-        ]
-      },
-      {
-        "number": 4,
-        "title": "Fabric experiment and reflection",
-        "status": "fabric experiment completed; learner confirmed simulation responds",
-        "steps": [
-          "Select Fabric 1, Physical Property → Preset, choose denim preset, simulate and compare drape without changing pattern. Save and describe observations.",
-          "Preset selector unavailable in installed version; use Fabric Library (Y), add denim fabric, assign to both panels, simulate. Exit Segment Sewing with Esc and use Select/Move to gently pull and release hem during simulation."
-        ],
-        "observations": [
-          "Screenshot shows dark fabric on both panels and changed drape with more extended angular shoulders. Learner confirmed simulated cloth responds to tug/release and independently identified stiffer denim vs more folds with initial fabric. Final save prompted; local file contents not independently inspected."
-        ],
-        "feedback": [
-          "Physical properties affect drape, separate from surface appearance.",
-          "Stable simulated fabric need not move continuously; test by moving cloth slightly. Explain icon appearance and location for new tools, and give physical context."
-        ]
       }
     ],
+    "practicalSessions": [],
     "deferredObjectives": [],
     "objective": {
-      "id": "digital-fashion-025-clo3d-first-digital-garment",
-      "expectedSessions": 24,
-      "skill": "Digital Fashion / CLO 3D",
-      "title": "CLO 3D: First Digital Garment",
-      "practical": true,
+      "id": "runway-analysis-026-undercover-ss03-scab",
+      "expectedSessions": 25,
+      "skill": "Runway Analysis / Fashion History",
+      "title": "Undercover SS03 — SCAB",
+      "practical": false,
       "durationClass": "Mittel",
       "durationEstimate": "30–90 Minuten (Orientierung, keine Deadline)",
       "steps": [
-        "Lade einen Avatar aus der CLO Library, lerne die grundlegende 3D-Navigation und dokumentiere den Start.",
-        "Konstruiere Vorder- und Rückenteil eines einfachen ärmellosen boxy Tops in 2D; wähle die Proportionen eigenständig.",
-        "Platziere beide Teile am Avatar, verbinde Schulter- und Seitennähte digital, lasse Hals, Armlöcher und Saum offen und simuliere.",
-        "Experimentiere mit einer Änderung von Schnitt oder Stoffeigenschaften. Beurteile den simulierten Fall, speichere das Projekt und dokumentiere den Prototyp."
+        "Beantworte eine kurze Vorwissensrunde zu Jun Takahashi, UNDERCOVER und der SS03-Collection SCAB ohne Recherche.",
+        "Untersuche historischen Kontext, Subkulturen und Designkonzept anhand zeitgenössischer Quellen und trenne belegbare Aussagen von eigenen Interpretationen.",
+        "Analysiere den Runway im Überblick und ausgewählte Looks: Silhouetten, Proportionen, Visual Weight, Farbe, Layering, Textur, Material und Konstruktion.",
+        "Vertiefe charakteristische Techniken und Pieces, insbesondere Scab-Applikation, Patchwork und Kontraste zwischen Oberflächen. Übertrage Erkenntnisse auf eigene kreative Arbeit ohne Kopie.",
+        "Schliesse mit selbstständiger Recall-Runde, Bewertung und Wiederholungsplanung ab."
       ],
-      "rationale": "Projektbasierter praktischer Einstieg in CLO 3D nach dem theoretischen Objective 23. Neue Softwarebedienung, digitaler Schnitt, Nahtzuordnung und Simulation an einer eigenen, überschaubaren Konstruktion lernen. Kein physischer Produktionsnachweis erforderlich."
+      "rationale": "Neue vollständige Collection-Analyse mittlerer Dauer als Anschluss an Fashion History und praktische Patchwork-/Konstruktionsgrundlagen. Historische Recherche, formale Analyse und eigene gestalterische Interpretation verbinden; mehrere repräsentative Looks statt oberflächlicher Einzellook-Betrachtung."
     },
     "obsidianNote": {
-      "path": "fshin/pattern making/CLO 3D - First Digital Garment.md",
-      "status": "finalized and confirmed in private vault; local sync not verified"
-    },
-    "assessment": {
-      "recommendedRating": 2,
-      "ratingLabel": "Mit viel Hilfe geschafft",
-      "ratingScale": "Creative OS website option index, zero-based",
-      "status": "confirmed by learner",
-      "strengths": [
-        "Completed first original simple digital garment from pattern through simulation and saved project named by learner; visually verified.",
-        "Applied a fabric variation, recognized material-dependent drape, and tested responsiveness.",
-        "Understood reason for split sections and neck/arm openings."
-      ],
-      "review": [
-        "CLO workflow: draft → arrange individual pieces → pair segment seams → simulate → save",
-        "Practice assigning fabric and changing physical properties; differentiate appearance and drape",
-        "Transfer from CAD pattern to physical garment: seam allowance, grainline, fit/ease, openings and edge finishing"
-      ],
-      "limitations": [
-        "Needed guided steps and troubleshooting throughout, and some conceptual explanations remained incomplete.",
-        "Simplified prototype, not validated for actual garment production; final file contents not independently inspected."
-      ],
-      "confirmedRating": 2,
-      "confirmedAt": "2026-12-31"
-    },
-    "nextPreferredMode": "end for today"
+      "path": "fshin/runway analysis/Undercover/Undercover SS03 - SCAB.md",
+      "status": "initial note created in private vault; local sync not verified"
+    }
   },
   "recoveredProgress": [
     {
@@ -656,6 +558,10 @@
     {
       "date": "2026-12-31",
       "event": "Objective 25 completed and rating 2 confirmed; first digital garment simulation and fabric variation documented. Review target 2027-01-01–2027-01-03. Learner ended session; Objective 26 not published."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Started Objective 26 theoretical, medium, runway, new topic. Published Undercover SS03 SCAB collection analysis and created initial Obsidian note; prior knowledge round awaiting answers."
     }
   ],
   "completedObjectives": [
