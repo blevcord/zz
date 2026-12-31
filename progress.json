@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Undercover SS03 — SCAB",
       "type": "medium theoretical collection research",
-      "status": "prior knowledge round asked; awaiting learner answers",
+      "status": "Round 1 answered and historical feedback given; Round 2 overview questions awaiting learner answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,18 +153,44 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Await learner's unaided answers to Round 1. Then give precise feedback and historical context based on sources, continue with selected looks from the collection and key construction details. Use firstVIEW photo gallery, period High Fashion archive and retrospective lookbook scans as references. Clearly distinguish visible observation, historical evidence and interpretation. Keep existing due reviews pending because user selected new topic.",
+    "continuationPoint": "Runde 1 completed; await learner's Round 2 observations from firstVIEW gallery. Examine multiple silhouettes, repeated elements, visual weight and juxtaposition of damaged/elegant appearance. Then provide feedback and move to close analysis of construction and concept.",
     "rounds": [
       {
         "number": 1,
         "title": "Vorwissen — Undercover SS03 SCAB",
-        "status": "awaiting learner answers",
+        "status": "answered and feedback given",
         "questions": [
           "Was weisst du bereits über Jun Takahashi und Undercover?",
           "Was bedeutet der Name SCAB und welchen Zusammenhang könnte er mit Kleidung haben?",
           "Kennst du den historischen oder subkulturellen Hintergrund dieser Collection?",
           "Welche Materialien oder Konstruktionstechniken verbindest du mit ihr?",
           "Was unterscheidet für dich bewusst gestaltetes Patchwork von gewöhnlichen Reparaturen?"
+        ],
+        "answers": [
+          "Learner recalls a textile factory upbringing (uncertain), Paris debut around 2003 and Rei Kawakubo as inspiration.",
+          "Does not know meaning of SCAB; associates the collection with punk musicians repairing jeans with patches and possibly Indigenous textile patterns.",
+          "Connects the subcultural context to punk and patched clothing.",
+          "Identifies patching, denim and woven patterned textiles.",
+          "Attempts to distinguish repairs from intended patchwork through their extent, while noting that intentional patchwork need not be extensive."
+        ],
+        "feedback": [
+          "Undercover began in 1990; Tokyo collection debut AW94; Paris debut occurred in 2002 for SS03. Rei Kawakubo encouraged and supported Takahashi. Kiryū is a textile-producing region; growing up inside a textile factory is unverified.",
+          "SCAB means Wundkruste/Schorf. Takahashi's documented inspiration includes crust punk aesthetics and hand-stitched overlapping pieces resembling scabs.",
+          "Crust punk and DIY repair are valid context; specific cultural motif origins must be verified rather than inferred from appearance.",
+          "Knitted and woven textiles, lace, denim, hand stitching, layering and loose threads are relevant. Patterned appearance alone does not establish weave or knit construction.",
+          "The key distinction is intent (functional repair versus intentional design), not patch size or quantity. Visible mending can combine both."
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Design Language — Collection Overview",
+        "status": "awaiting learner answers",
+        "reference": "https://www.firstview.com/collection_images.php?id=5564",
+        "questions": [
+          "Welche drei wiederkehrenden Gestaltungselemente verbinden die verschiedenen Looks zu einer Collection?",
+          "Welche unterschiedlichen Silhouetten und Proportionen fallen dir auf? Beschreibe zwei konkrete Looks.",
+          "Vergleiche einen flächig gepatchten Look mit einem ruhigeren Look: Wo entsteht der Focal Point, und wie verändert sich das Visual Weight?",
+          "Wie schafft Takahashi es deiner Meinung nach, dass die Kleidung gleichzeitig beschädigt und elegant wirken kann?"
         ],
         "answers": [],
         "feedback": []
@@ -191,7 +217,7 @@
     },
     "obsidianNote": {
       "path": "fshin/runway analysis/Undercover/Undercover SS03 - SCAB.md",
-      "status": "initial note created in private vault; local sync not verified"
+      "status": "Round 1 feedback and Round 2 questions prepared for private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -562,6 +588,10 @@
     {
       "date": "2027-01-01",
       "event": "Started Objective 26 theoretical, medium, runway, new topic. Published Undercover SS03 SCAB collection analysis and created initial Obsidian note; prior knowledge round awaiting answers."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Objective 26 Round 1 completed: prior knowledge on Takahashi, Paris debut, crust punk, textiles and repair/design intention documented. Round 2 collection overview prepared."
     }
   ],
   "completedObjectives": [
