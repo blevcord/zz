@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "CLO 3D: First Digital Garment",
       "type": "medium practical software project",
-      "status": "front panel created at plausible garment scale; 2D framing still needs correction",
+      "status": "2D view corrected visually; shoulder/armhole segments and duplicated back panel reported completed; arrangement instructed",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,7 +153,7 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Front rectangle visible in 3D at plausible size, selected total line length 250 cm consistent with 60 × 65 cm perimeter. CLO uses cm; verify individual edges after reframing 2D. Select Transform Pattern, click panel and press F (Zoom to Selected), or right-click empty 2D area → Zoom Extents All. Then partition shoulders/neck and sides; duplicate back, arrange, sew, simulate.",
+    "continuationPoint": "Learner reports both 2D panels created (60 × 65 cm provisional, top split into four 15 cm segments, both sides split 25 cm top/40 cm bottom). Arrange the front and back with Shift+F (Arrangement Points), back view 8, front view 2. Await learner confirmation; next segment sewing with correct anatomical edge pairing/direction, then simulate. Screenshots only when troubleshooting or final milestones; explain physical construction relevance for each step.",
     "rounds": [],
     "practicalSessions": [
       {
@@ -172,16 +172,33 @@
       {
         "number": 2,
         "title": "Draft front and back pattern pieces",
-        "status": "first front panel created, dimensions consistent with intended perimeter; 2D framing pending",
+        "status": "front and back panels reported complete; 2D framing visually verified",
         "steps": [
           "2D → Create → Rectangle, click 2D canvas to enter provisional Width 60 cm and Height 65 cm in this installation.",
-          "Confirm and send screenshot; then define shoulder/neck/armhole segments and construct back piece."
+          "Confirm and send screenshot; then define shoulder/neck/armhole segments and construct back piece.",
+          "Split top into 4 equal 15 cm segments with Uniform Split; sew outer segments later, leave middle two open for neck.",
+          "Split both sides at 25 cm from top (open armhole) and 40 cm from bottom (side seam).",
+          "Duplicate front using Transform Pattern and Ctrl+C, Ctrl+V."
         ],
         "observations": [
-          "First rectangle was oversized because millimetre-based numbers were entered in a centimetre-based interface. Recreated rectangle now visibly covers torso in 3D; selected total line length 250 cm is consistent with 60 × 65 cm perimeter. Individual edge lengths not yet independently checked. 2D viewport is entirely white, likely zoomed into panel."
+          "First rectangle was oversized because millimetre-based numbers were entered in a centimetre-based interface. Recreated rectangle now visibly covers torso in 3D; selected total line length 250 cm is consistent with 60 × 65 cm perimeter. Individual edge lengths not yet independently checked. 2D viewport is entirely white, likely zoomed into panel.",
+          "2D rectangle framing visually verified. Learner reports side splits and copy completed; resulting segments and copy not visually verified."
         ],
         "feedback": [
-          "Use centimetres consistently. Reframe 2D with Transform Pattern, select panel and press F, or use Zoom Extents All from empty 2D context menu."
+          "Use centimetres consistently. Reframe 2D with Transform Pattern, select panel and press F, or use Zoom Extents All from empty 2D context menu.",
+          "Split Line defines endpoints of sewn sections, not an actual cut. Physical equivalent: seam endpoint markings. Identical panels simplify first prototype; real garment fronts and backs often differ."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Arrange and digitally sew panels",
+        "status": "arrangement instructed; awaiting confirmation",
+        "steps": [
+          "Shift+F to show Arrangement Points; select front panel and assign central front torso point. Use 8 for back view, assign back panel to rear torso point. Check placement before simulation."
+        ],
+        "observations": [],
+        "feedback": [
+          "Explain actual construction relevance at every step; avoid routine screenshots; request only to resolve problems or document meaningful results."
         ]
       }
     ],
@@ -204,7 +221,7 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/CLO 3D - First Digital Garment.md",
-      "status": "Avatar and initial front panel documented; local sync not verified"
+      "status": "Panels and arrangement instructions documented; local sync not verified"
     }
   },
   "recoveredProgress": [
