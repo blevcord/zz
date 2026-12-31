@@ -132,18 +132,18 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "paused",
     "configuredObjective": {
       "id": "digital-fashion-025-clo3d-first-digital-garment",
       "title": "CLO 3D: First Digital Garment",
       "skill": "Digital Fashion / CLO 3D",
-      "status": "published practical objective in next-objective.json; local website state not verified",
+      "status": "completed by learner confirmation; next objective not published; local website state not verified",
       "expectedSessions": 24
     },
     "lastReportedStudy": {
       "title": "CLO 3D: First Digital Garment",
       "type": "medium practical software project",
-      "status": "practical project and final reflection complete; assessment awaiting learner confirmation",
+      "status": "completed and rating confirmed; paused for today",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,7 +153,7 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Objective 25 fully demonstrated and final recall round answered. Recommended rating 2 (Mit viel Hilfe geschafft) because step-by-step instruction and troubleshooting were needed; awaiting learner rating confirmation and next preferred mode, duration, area and learning focus or end today. Preserve review topics; do not publish next objective before selection.",
+    "continuationPoint": "Objective 25 confirmed completed with rating 2 (Mit viel Hilfe geschafft). Paused at learner request, no Objective 26 published. Next session ask for mode, duration, optional area and focus before selecting and publishing Objective 26. Review target 2027-01-01 through 2027-01-03; flexible, not deadline. Read current progress and review queue before choosing.",
     "rounds": [
       {
         "number": 1,
@@ -266,13 +266,13 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/CLO 3D - First Digital Garment.md",
-      "status": "Final learning note documented in private vault; rating confirmation pending; local sync not verified"
+      "status": "finalized and confirmed in private vault; local sync not verified"
     },
     "assessment": {
       "recommendedRating": 2,
       "ratingLabel": "Mit viel Hilfe geschafft",
       "ratingScale": "Creative OS website option index, zero-based",
-      "status": "awaiting learner confirmation",
+      "status": "confirmed by learner",
       "strengths": [
         "Completed first original simple digital garment from pattern through simulation and saved project named by learner; visually verified.",
         "Applied a fabric variation, recognized material-dependent drape, and tested responsiveness.",
@@ -286,8 +286,11 @@
       "limitations": [
         "Needed guided steps and troubleshooting throughout, and some conceptual explanations remained incomplete.",
         "Simplified prototype, not validated for actual garment production; final file contents not independently inspected."
-      ]
-    }
+      ],
+      "confirmedRating": 2,
+      "confirmedAt": "2026-12-31"
+    },
+    "nextPreferredMode": "end for today"
   },
   "recoveredProgress": [
     {
@@ -394,6 +397,10 @@
     },
     {
       "topic": "Concealed vs exposed seam construction, edge finishing and visible topstitching; project-based pouch application",
+      "priority": "review soon"
+    },
+    {
+      "topic": "CLO 3D first garment: independent draft, placement, segment sewing and simulation; material assignment; physical pattern readiness (seam allowance, grainline, fit, finishing)",
       "priority": "review soon"
     }
   ],
@@ -645,6 +652,10 @@
     {
       "date": "2026-12-31",
       "event": "Avatar loading visually confirmed. Guided creation of provisional 600 × 650 mm front pattern rectangle; awaited screenshot. No completed garment yet."
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Objective 25 completed and rating 2 confirmed; first digital garment simulation and fabric variation documented. Review target 2027-01-01–2027-01-03. Learner ended session; Objective 26 not published."
     }
   ],
   "completedObjectives": [
@@ -2323,11 +2334,153 @@
         "status": "finalized and confirmed in private vault; local sync not verified"
       },
       "nextPreferredMode": "end for today"
+    },
+    {
+      "objective": {
+        "id": "digital-fashion-025-clo3d-first-digital-garment",
+        "expectedSessions": 24,
+        "skill": "Digital Fashion / CLO 3D",
+        "title": "CLO 3D: First Digital Garment",
+        "practical": true,
+        "durationClass": "Mittel",
+        "durationEstimate": "30–90 Minuten (Orientierung, keine Deadline)",
+        "steps": [
+          "Lade einen Avatar aus der CLO Library, lerne die grundlegende 3D-Navigation und dokumentiere den Start.",
+          "Konstruiere Vorder- und Rückenteil eines einfachen ärmellosen boxy Tops in 2D; wähle die Proportionen eigenständig.",
+          "Platziere beide Teile am Avatar, verbinde Schulter- und Seitennähte digital, lasse Hals, Armlöcher und Saum offen und simuliere.",
+          "Experimentiere mit einer Änderung von Schnitt oder Stoffeigenschaften. Beurteile den simulierten Fall, speichere das Projekt und dokumentiere den Prototyp."
+        ],
+        "rationale": "Projektbasierter praktischer Einstieg in CLO 3D nach dem theoretischen Objective 23. Neue Softwarebedienung, digitaler Schnitt, Nahtzuordnung und Simulation an einer eigenen, überschaubaren Konstruktion lernen. Kein physischer Produktionsnachweis erforderlich."
+      },
+      "number": 25,
+      "completedAt": "2026-12-31",
+      "rating": 2,
+      "ratingLabel": "Mit viel Hilfe geschafft",
+      "rounds": [
+        {
+          "number": 1,
+          "title": "Final reflection — first digital garment",
+          "status": "answered and reviewed",
+          "questions": [
+            "Why split the pattern edges instead of sewing entire edges?",
+            "What is Arrangement, what is Segment Sewing, and how do they differ?",
+            "How did the denim version differ from the initial fabric?",
+            "Can the digital pattern be cut and sewn as-is, or what must be considered first?"
+          ],
+          "answers": [
+            "To create openings for neck and arms.",
+            "Arrangement to place sewn material on avatar; Segment Sewing to leave openings instead of joining whole rectangles.",
+            "Denim was stiffer; the initial material had more folds.",
+            "Could be made, with markings and correct measurements for the intended person."
+          ],
+          "feedback": [
+            "Correct: split edges into sections to leave openings.",
+            "Partial: arrange individual panels before simulation; Segment Sewing defines matched seams on chosen edges, not only openings.",
+            "Correct observation of material-dependent drape.",
+            "Partial: account for seam allowances, grainline, fit/comfort/movement, finishing edges and hem; simulation does not guarantee real fit."
+          ]
+        }
+      ],
+      "practicalSessions": [
+        {
+          "number": 1,
+          "title": "Load avatar and orient in CLO",
+          "status": "avatar loading visually verified",
+          "steps": [
+            "Open CLO, press Y for Library, choose Avatar, download if needed and load an avatar.",
+            "Send screenshot of avatar in 3D workspace."
+          ],
+          "observations": [
+            "Screenshot shows loaded avatar in 3D and empty 2D pattern area; detailed navigation not verified."
+          ],
+          "feedback": []
+        },
+        {
+          "number": 2,
+          "title": "Draft front and back pattern pieces",
+          "status": "front and back panels reported complete; 2D framing visually verified",
+          "steps": [
+            "2D → Create → Rectangle, click 2D canvas to enter provisional Width 60 cm and Height 65 cm in this installation.",
+            "Confirm and send screenshot; then define shoulder/neck/armhole segments and construct back piece.",
+            "Split top into 4 equal 15 cm segments with Uniform Split; sew outer segments later, leave middle two open for neck.",
+            "Split both sides at 25 cm from top (open armhole) and 40 cm from bottom (side seam).",
+            "Duplicate front using Transform Pattern and Ctrl+C, Ctrl+V."
+          ],
+          "observations": [
+            "First rectangle was oversized because millimetre-based numbers were entered in a centimetre-based interface. Recreated rectangle now visibly covers torso in 3D; selected total line length 250 cm is consistent with 60 × 65 cm perimeter. Individual edge lengths not yet independently checked. 2D viewport is entirely white, likely zoomed into panel.",
+            "2D rectangle framing visually verified. Learner reports side splits and copy completed; resulting segments and copy not visually verified."
+          ],
+          "feedback": [
+            "Use centimetres consistently. Reframe 2D with Transform Pattern, select panel and press F, or use Zoom Extents All from empty 2D context menu.",
+            "Split Line defines endpoints of sewn sections, not an actual cut. Physical equivalent: seam endpoint markings. Identical panels simplify first prototype; real garment fronts and backs often differ."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Arrange and digitally sew panels",
+          "status": "four sewing pairs and first simulated garment visually confirmed",
+          "steps": [
+            "Shift+F to show Arrangement Points; select front panel and assign central front torso point. Use 8 for back view, assign back panel to rear torso point. Check placement before simulation.",
+            "2D → Sewing → Segment Sewing. Pair anatomically corresponding shoulder and lower side edges, leaving openings unsewn. Check matched endpoints and lengths.",
+            "Save As Project, hide arrangement points, use CPU Normal simulation, stop after stable drape."
+          ],
+          "observations": [
+            "Initial sewing overlap/length warning, then application crash. Learner recovered project from autosave. Screenshot shows four paired seam colors and selected 40 cm to 40 cm side seam; subsequent screenshot shows white first garment draped on avatar, with boxy body, extended shoulders, simple neckline and visible vertical folds. Saved project name visible. No production validation."
+          ],
+          "feedback": [
+            "Explain actual construction relevance at every step; avoid routine screenshots; request only to resolve problems or document meaningful results.",
+            "Save after major steps, before simulation; autosave recovery is fallback. Do not assume crash cause. Virtual drape compares to initial toile fitting, with simulation limitations."
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Fabric experiment and reflection",
+          "status": "fabric experiment completed; learner confirmed simulation responds",
+          "steps": [
+            "Select Fabric 1, Physical Property → Preset, choose denim preset, simulate and compare drape without changing pattern. Save and describe observations.",
+            "Preset selector unavailable in installed version; use Fabric Library (Y), add denim fabric, assign to both panels, simulate. Exit Segment Sewing with Esc and use Select/Move to gently pull and release hem during simulation."
+          ],
+          "observations": [
+            "Screenshot shows dark fabric on both panels and changed drape with more extended angular shoulders. Learner confirmed simulated cloth responds to tug/release and independently identified stiffer denim vs more folds with initial fabric. Final save prompted; local file contents not independently inspected."
+          ],
+          "feedback": [
+            "Physical properties affect drape, separate from surface appearance.",
+            "Stable simulated fabric need not move continuously; test by moving cloth slightly. Explain icon appearance and location for new tools, and give physical context."
+          ]
+        }
+      ],
+      "assessment": {
+        "recommendedRating": 2,
+        "ratingLabel": "Mit viel Hilfe geschafft",
+        "ratingScale": "Creative OS website option index, zero-based",
+        "status": "confirmed by learner",
+        "strengths": [
+          "Completed first original simple digital garment from pattern through simulation and saved project named by learner; visually verified.",
+          "Applied a fabric variation, recognized material-dependent drape, and tested responsiveness.",
+          "Understood reason for split sections and neck/arm openings."
+        ],
+        "review": [
+          "CLO workflow: draft → arrange individual pieces → pair segment seams → simulate → save",
+          "Practice assigning fabric and changing physical properties; differentiate appearance and drape",
+          "Transfer from CAD pattern to physical garment: seam allowance, grainline, fit/ease, openings and edge finishing"
+        ],
+        "limitations": [
+          "Needed guided steps and troubleshooting throughout, and some conceptual explanations remained incomplete.",
+          "Simplified prototype, not validated for actual garment production; final file contents not independently inspected."
+        ],
+        "confirmedRating": 2,
+        "confirmedAt": "2026-12-31"
+      },
+      "obsidianNote": {
+        "path": "fshin/pattern making/CLO 3D - First Digital Garment.md",
+        "status": "finalized and confirmed in private vault; local sync not verified"
+      },
+      "nextPreferredMode": "end for today"
     }
   ],
   "reviewSchedule": {
     "version": 1,
-    "updatedAt": "2026-12-30",
+    "updatedAt": "2026-12-31",
     "note": "Target windows are flexible learning-planning guidance only. Older incomplete history is represented by recovered topics and legacy reviewQueue; expand as further past material becomes known.",
     "entries": [
       {
@@ -2618,6 +2771,27 @@
           "Right sides together vs wrong sides together, imagine/open/turn simple seam or pouch",
           "Distinguish joining seam, raw edge finishing and backtacking",
           "Combine concealed seams and intentional visible topstitching on a small pouch or scrap project; zipper order if available"
+        ],
+        "status": "pending"
+      },
+      {
+        "id": "objective-25",
+        "objectiveNumber": 25,
+        "topic": "CLO 3D: First Digital Garment",
+        "initialRating": 2,
+        "initialRatingStatus": "confirmed",
+        "initialStudyAt": "2026-12-31",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2027-01-01",
+          "to": "2027-01-03"
+        },
+        "focus": [
+          "CLO workflow: draft → arrange individual pieces → pair segment seams → simulate → save",
+          "Practice assigning fabric and changing physical properties; differentiate appearance and drape",
+          "Transfer from CAD pattern to physical garment: seam allowance, grainline, fit/ease, openings and edge finishing"
         ],
         "status": "pending"
       }
