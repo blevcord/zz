@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "CLO 3D: First Digital Garment",
       "type": "medium practical software project",
-      "status": "avatar loaded; drafting front panel instructed",
+      "status": "front panel created at plausible garment scale; 2D framing still needs correction",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,7 +153,7 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Await first rectangle screenshot. Confirm dimensions (600 mm wide, 650 mm high; provisional) and use Add Point/Split Line to partition top edge into two shoulder segments and central neck opening and sides into arm openings and seams; refine if needed. Duplicate for back, arrange facing correct direction, sew matching segments, simulate. One step at a time.",
+    "continuationPoint": "Front rectangle visible in 3D at plausible size, selected total line length 250 cm consistent with 60 × 65 cm perimeter. CLO uses cm; verify individual edges after reframing 2D. Select Transform Pattern, click panel and press F (Zoom to Selected), or right-click empty 2D area → Zoom Extents All. Then partition shoulders/neck and sides; duplicate back, arrange, sew, simulate.",
     "rounds": [],
     "practicalSessions": [
       {
@@ -172,13 +172,17 @@
       {
         "number": 2,
         "title": "Draft front and back pattern pieces",
-        "status": "awaiting first rectangle screenshot",
+        "status": "first front panel created, dimensions consistent with intended perimeter; 2D framing pending",
         "steps": [
-          "2D → Create → Rectangle, click 2D canvas to enter dimensions, width 600 mm and height 650 mm as provisional boxy front panel dimensions.",
+          "2D → Create → Rectangle, click 2D canvas to enter provisional Width 60 cm and Height 65 cm in this installation.",
           "Confirm and send screenshot; then define shoulder/neck/armhole segments and construct back piece."
         ],
-        "observations": [],
-        "feedback": []
+        "observations": [
+          "First rectangle was oversized because millimetre-based numbers were entered in a centimetre-based interface. Recreated rectangle now visibly covers torso in 3D; selected total line length 250 cm is consistent with 60 × 65 cm perimeter. Individual edge lengths not yet independently checked. 2D viewport is entirely white, likely zoomed into panel."
+        ],
+        "feedback": [
+          "Use centimetres consistently. Reframe 2D with Transform Pattern, select panel and press F, or use Zoom Extents All from empty 2D context menu."
+        ]
       }
     ],
     "deferredObjectives": [],
@@ -200,7 +204,7 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/CLO 3D - First Digital Garment.md",
-      "status": "Avatar loading and rectangle instruction documented; local sync not verified"
+      "status": "Avatar and initial front panel documented; local sync not verified"
     }
   },
   "recoveredProgress": [
