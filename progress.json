@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "CLO 3D: First Digital Garment",
       "type": "medium practical software project",
-      "status": "2D view corrected visually; shoulder/armhole segments and duplicated back panel reported completed; arrangement instructed",
+      "status": "first digital garment simulated and saved under learner project name; fabric experiment instructed",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,7 +153,7 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Learner reports both 2D panels created (60 × 65 cm provisional, top split into four 15 cm segments, both sides split 25 cm top/40 cm bottom). Arrange the front and back with Shift+F (Arrangement Points), back view 8, front view 2. Await learner confirmation; next segment sewing with correct anatomical edge pairing/direction, then simulate. Screenshots only when troubleshooting or final milestones; explain physical construction relevance for each step.",
+    "continuationPoint": "First simulated boxy top visually confirmed, filename visible as .zprj. Next: stop simulation, select Fabric 1 in Fabric tab → Physical Property → Preset → denim, simulate again; compare changed drape and shape, save, short reflection and recommended rating. CAD prototype is not production-validated. Continue step by step, screenshots only for problems or milestones.",
     "rounds": [],
     "practicalSessions": [
       {
@@ -192,13 +192,30 @@
       {
         "number": 3,
         "title": "Arrange and digitally sew panels",
-        "status": "arrangement instructed; awaiting confirmation",
+        "status": "four sewing pairs and first simulated garment visually confirmed",
         "steps": [
-          "Shift+F to show Arrangement Points; select front panel and assign central front torso point. Use 8 for back view, assign back panel to rear torso point. Check placement before simulation."
+          "Shift+F to show Arrangement Points; select front panel and assign central front torso point. Use 8 for back view, assign back panel to rear torso point. Check placement before simulation.",
+          "2D → Sewing → Segment Sewing. Pair anatomically corresponding shoulder and lower side edges, leaving openings unsewn. Check matched endpoints and lengths.",
+          "Save As Project, hide arrangement points, use CPU Normal simulation, stop after stable drape."
+        ],
+        "observations": [
+          "Initial sewing overlap/length warning, then application crash. Learner recovered project from autosave. Screenshot shows four paired seam colors and selected 40 cm to 40 cm side seam; subsequent screenshot shows white first garment draped on avatar, with boxy body, extended shoulders, simple neckline and visible vertical folds. Saved project name visible. No production validation."
+        ],
+        "feedback": [
+          "Explain actual construction relevance at every step; avoid routine screenshots; request only to resolve problems or document meaningful results.",
+          "Save after major steps, before simulation; autosave recovery is fallback. Do not assume crash cause. Virtual drape compares to initial toile fitting, with simulation limitations."
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Fabric experiment and reflection",
+        "status": "denim physical-property experiment instructed; awaiting result",
+        "steps": [
+          "Select Fabric 1, Physical Property → Preset, choose denim preset, simulate and compare drape without changing pattern. Save and describe observations."
         ],
         "observations": [],
         "feedback": [
-          "Explain actual construction relevance at every step; avoid routine screenshots; request only to resolve problems or document meaningful results."
+          "Physical properties affect drape, separate from surface appearance."
         ]
       }
     ],
@@ -221,7 +238,7 @@
     },
     "obsidianNote": {
       "path": "fshin/pattern making/CLO 3D - First Digital Garment.md",
-      "status": "Panels and arrangement instructions documented; local sync not verified"
+      "status": "First simulated garment and sewing/recovery documented; local sync not verified"
     }
   },
   "recoveredProgress": [
