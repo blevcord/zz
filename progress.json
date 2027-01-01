@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Undercover SS03 — SCAB",
       "type": "medium theoretical collection research",
-      "status": "Round 2 collection overview answered and feedback given; Round 3 construction and transfer questions awaiting learner answers",
+      "status": "Round 3 deferred; short core recall questions awaiting answers; full collection deep dive to be continued later",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,7 +153,7 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Round 2 complete. Await learner answers to Round 3 on appliqué versus piecing, drape, detachable accessories and original patchwork application. Then give precise feedback and continue to conceptual synthesis and final recall.",
+    "continuationPoint": "Await brief unaided core recall answers to Round 4. Assess only studied content; Round 3 construction, specific-look close analysis, and creative transfer remain unfinished and should be revisited in a future SCAB objective. Do not mark completed or change next-objective.json until learner confirms rating and end.",
     "rounds": [
       {
         "number": 1,
@@ -208,7 +208,7 @@
       {
         "number": 3,
         "title": "Construction — Appliqué, fabric behaviour, modularity and transfer",
-        "status": "awaiting learner answers",
+        "status": "deferred at learner request; not assessed; revisit in later session",
         "references": [
           "https://www.myclothingarchive.net/undercover/spring-summer-2003",
           "https://akaibu.co/collections/jun-takahashi/products/undercover-ss03-scab-clip-waist-bag"
@@ -218,6 +218,20 @@
           "Stell dir leichte Spitze mit vielen dicht aufgenähten Stoffpatches vor. Was könnte sich am Fall, Gewicht und an der Beweglichkeit des Stoffes verändern?",
           "Schau dir die SCAB Clip Waist Bag an. Was unterscheidet ein abnehmbares Accessoire von fest angenähtem Schmuck, und welchen bereits gelernten Fachbegriff kannst du dafür anwenden?",
           "Wie würdest du bei deiner eigenen Patchwork-Jeans einen bewusst gestalteten Focal Point schaffen, ohne das SCAB-Design zu kopieren?"
+        ],
+        "answers": [],
+        "feedback": []
+      },
+      {
+        "number": 4,
+        "title": "Final Knowledge Check — core recall",
+        "status": "awaiting learner answers",
+        "questions": [
+          "In welchem Jahr und mit welcher Collection debütierte Jun Takahashi in Paris?",
+          "Was bedeutet SCAB und welche Subkultur inspirierte die Collection?",
+          "Welche drei wiederkehrenden Gestaltungselemente erzeugen Collection Cohesion?",
+          "Wie verbindet Takahashi Zerstörung und Eleganz?",
+          "Was unterscheidet funktionales Repair von bewusst gestaltetem Patchwork?"
         ],
         "answers": [],
         "feedback": []
@@ -244,7 +258,7 @@
     },
     "obsidianNote": {
       "path": "fshin/runway analysis/Undercover/Undercover SS03 - SCAB.md",
-      "status": "Round 2 feedback and Round 3 questions documented in private vault; local sync not verified"
+      "status": "Deferred construction round and brief recall documented; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -357,6 +371,10 @@
     {
       "topic": "CLO 3D first garment: independent draft, placement, segment sewing and simulation; material assignment; physical pattern readiness (seam allowance, grainline, fit, finishing)",
       "priority": "review soon"
+    },
+    {
+      "topic": "Undercover SS03 SCAB — revisit deferred close analysis: appliqué vs piecing, fabric behaviour and drape, clip accessories/modularity, named looks, cultural-context specificity and original design transfer",
+      "priority": "review later"
     }
   ],
   "limitations": [
@@ -623,6 +641,10 @@
     {
       "date": "2027-01-01",
       "event": "Objective 26 Round 2 completed: collection cohesion, silhouette variety, focal points and aesthetic contrast documented. Round 3 construction and creative transfer prepared."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Objective 26 construction deep dive deferred at learner request; shortened final core recall prepared. Future revisit recorded; no rating or completion yet."
     }
   ],
   "completedObjectives": [
