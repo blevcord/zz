@@ -132,18 +132,18 @@
   },
   "objectiveFile": "next-objective.json",
   "currentState": {
-    "status": "active",
+    "status": "paused",
     "configuredObjective": {
       "id": "runway-analysis-026-undercover-ss03-scab",
       "title": "Undercover SS03 — SCAB",
       "skill": "Runway Analysis / Fashion History",
-      "status": "published theoretical objective in next-objective.json; local website state not verified",
+      "status": "completed and confirmed; next-objective.json still points to Objective 26 until learner chooses a new one; local website state not verified",
       "expectedSessions": 25
     },
     "lastReportedStudy": {
       "title": "Undercover SS03 — SCAB",
       "type": "medium theoretical collection research",
-      "status": "Short core recall answered and assessed; rating confirmation pending; construction and creative transfer deferred",
+      "status": "completed at reduced introductory scope; rating 3 confirmed by learner; construction deep dive deferred",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,7 +153,7 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Short core recall assessed; recommended rating 3 for partial introductory scope. Await learner's explicit rating and end-for-today confirmation before transitioning. Preserve deferred SCAB deep dive for later; review schedule entry to be finalized on confirmation.",
+    "continuationPoint": "Objective 26 confirmed, learning paused for today. When learner returns, ask/select mode, duration, area and learning focus before publishing Objective 27. For SCAB, review window 2027-01-04–2027-01-08 (flexible) and resume deferred construction questions and concrete look comparisons later. No new objective published.",
     "rounds": [
       {
         "number": 1,
@@ -271,13 +271,13 @@
     },
     "obsidianNote": {
       "path": "fshin/runway analysis/Undercover/Undercover SS03 - SCAB.md",
-      "status": "Short recall and recommended assessment documented; deeper analysis deferred, rating confirmation pending; local sync not verified"
+      "status": "finalized and rating confirmed in private vault; deferred deep dive remains open; local sync not verified"
     },
     "assessment": {
       "recommendedRating": 3,
       "ratingLabel": "Mit wenig Hilfe geschafft",
       "ratingScale": "Creative OS website option index, zero-based",
-      "status": "awaiting learner confirmation",
+      "status": "confirmed by learner",
       "strengths": [
         "Accurately recalled Paris debut/season, crust punk inspiration, recurring design elements and repair versus design intention after feedback.",
         "Recognized contrasting rough and elegant aesthetics and multiple silhouettes."
@@ -292,8 +292,11 @@
         "Assessment covers reduced introductory scope only, not a comprehensive analysis of the full collection.",
         "Round 3 independent construction and creative transfer questions not completed; revisit deferred by learner.",
         "SCAB translation imprecise, and detailed evidence from named looks remains limited."
-      ]
-    }
+      ],
+      "confirmedRating": 3,
+      "confirmedAt": "2027-01-01"
+    },
+    "nextPreferredMode": "end for today"
   },
   "recoveredProgress": [
     {
@@ -683,6 +686,10 @@
     {
       "date": "2027-01-01",
       "event": "Objective 26 short final recall: 4 correct, 1 partially correct. Recommended rating 3 for studied introductory scope; deferred construction analysis remains unassessed. Awaiting confirmation."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Objective 26 completed at reduced introductory scope and rating 3 confirmed. SCAB review target 2027-01-04–2027-01-08; deferred deep dive recorded. Learner ended session; Objective 27 not published."
     }
   ],
   "completedObjectives": [
@@ -2503,11 +2510,159 @@
         "status": "finalized and confirmed in private vault; local sync not verified"
       },
       "nextPreferredMode": "end for today"
+    },
+    {
+      "objective": {
+        "id": "runway-analysis-026-undercover-ss03-scab",
+        "expectedSessions": 25,
+        "skill": "Runway Analysis / Fashion History",
+        "title": "Undercover SS03 — SCAB",
+        "practical": false,
+        "durationClass": "Mittel",
+        "durationEstimate": "30–90 Minuten (Orientierung, keine Deadline)",
+        "steps": [
+          "Beantworte eine kurze Vorwissensrunde zu Jun Takahashi, UNDERCOVER und der SS03-Collection SCAB ohne Recherche.",
+          "Untersuche historischen Kontext, Subkulturen und Designkonzept anhand zeitgenössischer Quellen und trenne belegbare Aussagen von eigenen Interpretationen.",
+          "Analysiere den Runway im Überblick und ausgewählte Looks: Silhouetten, Proportionen, Visual Weight, Farbe, Layering, Textur, Material und Konstruktion.",
+          "Vertiefe charakteristische Techniken und Pieces, insbesondere Scab-Applikation, Patchwork und Kontraste zwischen Oberflächen. Übertrage Erkenntnisse auf eigene kreative Arbeit ohne Kopie.",
+          "Schliesse mit selbstständiger Recall-Runde, Bewertung und Wiederholungsplanung ab."
+        ],
+        "rationale": "Neue vollständige Collection-Analyse mittlerer Dauer als Anschluss an Fashion History und praktische Patchwork-/Konstruktionsgrundlagen. Historische Recherche, formale Analyse und eigene gestalterische Interpretation verbinden; mehrere repräsentative Looks statt oberflächlicher Einzellook-Betrachtung."
+      },
+      "number": 26,
+      "completedAt": "2027-01-01",
+      "rating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "rounds": [
+        {
+          "number": 1,
+          "title": "Vorwissen — Undercover SS03 SCAB",
+          "status": "answered and feedback given",
+          "questions": [
+            "Was weisst du bereits über Jun Takahashi und Undercover?",
+            "Was bedeutet der Name SCAB und welchen Zusammenhang könnte er mit Kleidung haben?",
+            "Kennst du den historischen oder subkulturellen Hintergrund dieser Collection?",
+            "Welche Materialien oder Konstruktionstechniken verbindest du mit ihr?",
+            "Was unterscheidet für dich bewusst gestaltetes Patchwork von gewöhnlichen Reparaturen?"
+          ],
+          "answers": [
+            "Learner recalls a textile factory upbringing (uncertain), Paris debut around 2003 and Rei Kawakubo as inspiration.",
+            "Does not know meaning of SCAB; associates the collection with punk musicians repairing jeans with patches and possibly Indigenous textile patterns.",
+            "Connects the subcultural context to punk and patched clothing.",
+            "Identifies patching, denim and woven patterned textiles.",
+            "Attempts to distinguish repairs from intended patchwork through their extent, while noting that intentional patchwork need not be extensive."
+          ],
+          "feedback": [
+            "Undercover began in 1990; Tokyo collection debut AW94; Paris debut occurred in 2002 for SS03. Rei Kawakubo encouraged and supported Takahashi. Kiryū is a textile-producing region; growing up inside a textile factory is unverified.",
+            "SCAB means Wundkruste/Schorf. Takahashi's documented inspiration includes crust punk aesthetics and hand-stitched overlapping pieces resembling scabs.",
+            "Crust punk and DIY repair are valid context; specific cultural motif origins must be verified rather than inferred from appearance.",
+            "Knitted and woven textiles, lace, denim, hand stitching, layering and loose threads are relevant. Patterned appearance alone does not establish weave or knit construction.",
+            "The key distinction is intent (functional repair versus intentional design), not patch size or quantity. Visible mending can combine both."
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Design Language — Collection Overview",
+          "status": "answered and feedback given",
+          "reference": "https://www.firstview.com/collection_images.php?id=5564",
+          "questions": [
+            "Welche drei wiederkehrenden Gestaltungselemente verbinden die verschiedenen Looks zu einer Collection?",
+            "Welche unterschiedlichen Silhouetten und Proportionen fallen dir auf? Beschreibe zwei konkrete Looks.",
+            "Vergleiche einen flächig gepatchten Look mit einem ruhigeren Look: Wo entsteht der Focal Point, und wie verändert sich das Visual Weight?",
+            "Wie schafft Takahashi es deiner Meinung nach, dass die Kleidung gleichzeitig beschädigt und elegant wirken kann?"
+          ],
+          "answers": [
+            "Identifies recurring patches, contrasting colours and metal accessories.",
+            "Identifies bottom-heavy proportions as frequent, and slim and bulky silhouettes as alternatives; no specific look examples yet.",
+            "Locates focal points in accent colours, without a detailed comparison of the two looks.",
+            "Interprets the mix of loose threads, gold-coloured metal embellishments and high heels as a balance between damage and elegance."
+          ],
+          "feedback": [
+            "Correct: collection cohesion can derive from recurring details across different silhouettes.",
+            "Correct identification of proportions. Develop specificity: identify the garment construction, layering or material that produces volume in a concrete look.",
+            "Partially correct: accent colours attract attention; patch density, texture and reflective accessories also contribute to visual weight.",
+            "Good observation of aesthetic contrast. Contemporary High Fashion documentation supports coins, Balinese bells and gold/silver jewellery; actual gold plating of individual buttons is not established from photos."
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Construction — Appliqué, fabric behaviour, modularity and transfer",
+          "status": "deferred at learner request; not assessed; revisit in later session",
+          "references": [
+            "https://www.myclothingarchive.net/undercover/spring-summer-2003",
+            "https://akaibu.co/collections/jun-takahashi/products/undercover-ss03-scab-clip-waist-bag"
+          ],
+          "questions": [
+            "Was ist konstruktiv der Unterschied zwischen einem Patch, den du auf ein fertiges Kleidungsstück nähst, und einer Stofffläche, die du aus einzelnen Stoffstücken zusammennähst? Welche Variante erkennst du bei SCAB?",
+            "Stell dir leichte Spitze mit vielen dicht aufgenähten Stoffpatches vor. Was könnte sich am Fall, Gewicht und an der Beweglichkeit des Stoffes verändern?",
+            "Schau dir die SCAB Clip Waist Bag an. Was unterscheidet ein abnehmbares Accessoire von fest angenähtem Schmuck, und welchen bereits gelernten Fachbegriff kannst du dafür anwenden?",
+            "Wie würdest du bei deiner eigenen Patchwork-Jeans einen bewusst gestalteten Focal Point schaffen, ohne das SCAB-Design zu kopieren?"
+          ],
+          "answers": [],
+          "feedback": []
+        },
+        {
+          "number": 4,
+          "title": "Final Knowledge Check — core recall",
+          "status": "answered and feedback given",
+          "questions": [
+            "In welchem Jahr und mit welcher Collection debütierte Jun Takahashi in Paris?",
+            "Was bedeutet SCAB und welche Subkultur inspirierte die Collection?",
+            "Welche drei wiederkehrenden Gestaltungselemente erzeugen Collection Cohesion?",
+            "Wie verbindet Takahashi Zerstörung und Eleganz?",
+            "Was unterscheidet funktionales Repair von bewusst gestaltetem Patchwork?"
+          ],
+          "answers": [
+            "2002 with SCAB.",
+            "SCAB means crust; identifies crust punk as the inspiration.",
+            "Patches, contrasting colours, metal accessories.",
+            "High heels and other elegant high-fashion elements.",
+            "Functional repair restores function; deliberate patchwork is a design decision."
+          ],
+          "feedback": [
+            "Correct: Paris debut in 2002 for SS03 SCAB.",
+            "Partially correct: SCAB specifically means wound scab / Schorf, not simply crust. Crust punk inspiration correct.",
+            "Correct: accurately recalled three recurring design elements.",
+            "Correct basic interpretation: contrast between damaged surfaces and elegant elements; more specific garment comparisons deferred.",
+            "Correct: purpose/intention, rather than patch extent, differentiates functional repair and intentional design."
+          ],
+          "result": "4 correct, 1 partially correct; core recall only"
+        }
+      ],
+      "practicalSessions": [],
+      "assessment": {
+        "recommendedRating": 3,
+        "ratingLabel": "Mit wenig Hilfe geschafft",
+        "ratingScale": "Creative OS website option index, zero-based",
+        "status": "confirmed by learner",
+        "strengths": [
+          "Accurately recalled Paris debut/season, crust punk inspiration, recurring design elements and repair versus design intention after feedback.",
+          "Recognized contrasting rough and elegant aesthetics and multiple silhouettes."
+        ],
+        "review": [
+          "Meaning of SCAB (Schorf/Wundkruste), distinctions from crust; chronology Tokyo versus Paris debut",
+          "Specific look evidence for silhouettes, focal point and visual weight",
+          "Deferred Round 3: appliqué versus piecing, changes to fabric drape, modular clip accessories, and original creative transfer",
+          "Documented versus inferred cultural references"
+        ],
+        "limitations": [
+          "Assessment covers reduced introductory scope only, not a comprehensive analysis of the full collection.",
+          "Round 3 independent construction and creative transfer questions not completed; revisit deferred by learner.",
+          "SCAB translation imprecise, and detailed evidence from named looks remains limited."
+        ],
+        "confirmedRating": 3,
+        "confirmedAt": "2027-01-01"
+      },
+      "obsidianNote": {
+        "path": "fshin/runway analysis/Undercover/Undercover SS03 - SCAB.md",
+        "status": "finalized and rating confirmed in private vault; deferred deep dive remains open; local sync not verified"
+      },
+      "nextPreferredMode": "end for today"
     }
   ],
   "reviewSchedule": {
     "version": 1,
-    "updatedAt": "2026-12-31",
+    "updatedAt": "2027-01-01",
     "note": "Target windows are flexible learning-planning guidance only. Older incomplete history is represented by recovered topics and legacy reviewQueue; expand as further past material becomes known.",
     "entries": [
       {
@@ -2821,6 +2976,29 @@
           "Transfer from CAD pattern to physical garment: seam allowance, grainline, fit/ease, openings and edge finishing"
         ],
         "status": "pending"
+      },
+      {
+        "id": "objective-26",
+        "objectiveNumber": 26,
+        "topic": "Undercover SS03 — SCAB (introductory overview; deferred deep dive)",
+        "initialRating": 3,
+        "initialRatingStatus": "confirmed",
+        "initialStudyAt": "2027-01-01",
+        "lastReviewedAt": null,
+        "reviewCount": 0,
+        "lastResult": null,
+        "nextTargetWindow": {
+          "from": "2027-01-04",
+          "to": "2027-01-08"
+        },
+        "focus": [
+          "Meaning of SCAB (Schorf/Wundkruste), distinctions from crust; chronology Tokyo versus Paris debut",
+          "Specific look evidence for silhouettes, focal point and visual weight",
+          "Deferred Round 3: appliqué versus piecing, changes to fabric drape, modular clip accessories, and original creative transfer",
+          "Documented versus inferred cultural references"
+        ],
+        "status": "pending",
+        "note": "Rating covers shortened introductory scope; Round 3 remains unassessed and should be continued in a future review/extended objective."
       }
     ]
   }
