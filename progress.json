@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Undercover SS03 — SCAB",
       "type": "medium theoretical collection research",
-      "status": "Round 1 answered and historical feedback given; Round 2 overview questions awaiting learner answers",
+      "status": "Round 2 collection overview answered and feedback given; Round 3 construction and transfer questions awaiting learner answers",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,7 +153,7 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Runde 1 completed; await learner's Round 2 observations from firstVIEW gallery. Examine multiple silhouettes, repeated elements, visual weight and juxtaposition of damaged/elegant appearance. Then provide feedback and move to close analysis of construction and concept.",
+    "continuationPoint": "Round 2 complete. Await learner answers to Round 3 on appliqué versus piecing, drape, detachable accessories and original patchwork application. Then give precise feedback and continue to conceptual synthesis and final recall.",
     "rounds": [
       {
         "number": 1,
@@ -184,13 +184,40 @@
       {
         "number": 2,
         "title": "Design Language — Collection Overview",
-        "status": "awaiting learner answers",
+        "status": "answered and feedback given",
         "reference": "https://www.firstview.com/collection_images.php?id=5564",
         "questions": [
           "Welche drei wiederkehrenden Gestaltungselemente verbinden die verschiedenen Looks zu einer Collection?",
           "Welche unterschiedlichen Silhouetten und Proportionen fallen dir auf? Beschreibe zwei konkrete Looks.",
           "Vergleiche einen flächig gepatchten Look mit einem ruhigeren Look: Wo entsteht der Focal Point, und wie verändert sich das Visual Weight?",
           "Wie schafft Takahashi es deiner Meinung nach, dass die Kleidung gleichzeitig beschädigt und elegant wirken kann?"
+        ],
+        "answers": [
+          "Identifies recurring patches, contrasting colours and metal accessories.",
+          "Identifies bottom-heavy proportions as frequent, and slim and bulky silhouettes as alternatives; no specific look examples yet.",
+          "Locates focal points in accent colours, without a detailed comparison of the two looks.",
+          "Interprets the mix of loose threads, gold-coloured metal embellishments and high heels as a balance between damage and elegance."
+        ],
+        "feedback": [
+          "Correct: collection cohesion can derive from recurring details across different silhouettes.",
+          "Correct identification of proportions. Develop specificity: identify the garment construction, layering or material that produces volume in a concrete look.",
+          "Partially correct: accent colours attract attention; patch density, texture and reflective accessories also contribute to visual weight.",
+          "Good observation of aesthetic contrast. Contemporary High Fashion documentation supports coins, Balinese bells and gold/silver jewellery; actual gold plating of individual buttons is not established from photos."
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Construction — Appliqué, fabric behaviour, modularity and transfer",
+        "status": "awaiting learner answers",
+        "references": [
+          "https://www.myclothingarchive.net/undercover/spring-summer-2003",
+          "https://akaibu.co/collections/jun-takahashi/products/undercover-ss03-scab-clip-waist-bag"
+        ],
+        "questions": [
+          "Was ist konstruktiv der Unterschied zwischen einem Patch, den du auf ein fertiges Kleidungsstück nähst, und einer Stofffläche, die du aus einzelnen Stoffstücken zusammennähst? Welche Variante erkennst du bei SCAB?",
+          "Stell dir leichte Spitze mit vielen dicht aufgenähten Stoffpatches vor. Was könnte sich am Fall, Gewicht und an der Beweglichkeit des Stoffes verändern?",
+          "Schau dir die SCAB Clip Waist Bag an. Was unterscheidet ein abnehmbares Accessoire von fest angenähtem Schmuck, und welchen bereits gelernten Fachbegriff kannst du dafür anwenden?",
+          "Wie würdest du bei deiner eigenen Patchwork-Jeans einen bewusst gestalteten Focal Point schaffen, ohne das SCAB-Design zu kopieren?"
         ],
         "answers": [],
         "feedback": []
@@ -217,7 +244,7 @@
     },
     "obsidianNote": {
       "path": "fshin/runway analysis/Undercover/Undercover SS03 - SCAB.md",
-      "status": "Round 1 feedback and Round 2 questions prepared for private vault; local sync not verified"
+      "status": "Round 2 feedback and Round 3 questions documented in private vault; local sync not verified"
     }
   },
   "recoveredProgress": [
@@ -592,6 +619,10 @@
     {
       "date": "2027-01-01",
       "event": "Objective 26 Round 1 completed: prior knowledge on Takahashi, Paris debut, crust punk, textiles and repair/design intention documented. Round 2 collection overview prepared."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Objective 26 Round 2 completed: collection cohesion, silhouette variety, focal points and aesthetic contrast documented. Round 3 construction and creative transfer prepared."
     }
   ],
   "completedObjectives": [
