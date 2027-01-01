@@ -143,7 +143,7 @@
     "lastReportedStudy": {
       "title": "Undercover SS03 — SCAB",
       "type": "medium theoretical collection research",
-      "status": "Round 3 deferred; short core recall questions awaiting answers; full collection deep dive to be continued later",
+      "status": "Short core recall answered and assessed; rating confirmation pending; construction and creative transfer deferred",
       "relationshipToConfiguredObjective": "same as current published objective"
     },
     "learnerSelection": {
@@ -153,7 +153,7 @@
       "learningFocus": "new topic",
       "selectedLearningType": "new topic"
     },
-    "continuationPoint": "Await brief unaided core recall answers to Round 4. Assess only studied content; Round 3 construction, specific-look close analysis, and creative transfer remain unfinished and should be revisited in a future SCAB objective. Do not mark completed or change next-objective.json until learner confirms rating and end.",
+    "continuationPoint": "Short core recall assessed; recommended rating 3 for partial introductory scope. Await learner's explicit rating and end-for-today confirmation before transitioning. Preserve deferred SCAB deep dive for later; review schedule entry to be finalized on confirmation.",
     "rounds": [
       {
         "number": 1,
@@ -225,7 +225,7 @@
       {
         "number": 4,
         "title": "Final Knowledge Check — core recall",
-        "status": "awaiting learner answers",
+        "status": "answered and feedback given",
         "questions": [
           "In welchem Jahr und mit welcher Collection debütierte Jun Takahashi in Paris?",
           "Was bedeutet SCAB und welche Subkultur inspirierte die Collection?",
@@ -233,8 +233,21 @@
           "Wie verbindet Takahashi Zerstörung und Eleganz?",
           "Was unterscheidet funktionales Repair von bewusst gestaltetem Patchwork?"
         ],
-        "answers": [],
-        "feedback": []
+        "answers": [
+          "2002 with SCAB.",
+          "SCAB means crust; identifies crust punk as the inspiration.",
+          "Patches, contrasting colours, metal accessories.",
+          "High heels and other elegant high-fashion elements.",
+          "Functional repair restores function; deliberate patchwork is a design decision."
+        ],
+        "feedback": [
+          "Correct: Paris debut in 2002 for SS03 SCAB.",
+          "Partially correct: SCAB specifically means wound scab / Schorf, not simply crust. Crust punk inspiration correct.",
+          "Correct: accurately recalled three recurring design elements.",
+          "Correct basic interpretation: contrast between damaged surfaces and elegant elements; more specific garment comparisons deferred.",
+          "Correct: purpose/intention, rather than patch extent, differentiates functional repair and intentional design."
+        ],
+        "result": "4 correct, 1 partially correct; core recall only"
       }
     ],
     "practicalSessions": [],
@@ -258,7 +271,28 @@
     },
     "obsidianNote": {
       "path": "fshin/runway analysis/Undercover/Undercover SS03 - SCAB.md",
-      "status": "Deferred construction round and brief recall documented; local sync not verified"
+      "status": "Short recall and recommended assessment documented; deeper analysis deferred, rating confirmation pending; local sync not verified"
+    },
+    "assessment": {
+      "recommendedRating": 3,
+      "ratingLabel": "Mit wenig Hilfe geschafft",
+      "ratingScale": "Creative OS website option index, zero-based",
+      "status": "awaiting learner confirmation",
+      "strengths": [
+        "Accurately recalled Paris debut/season, crust punk inspiration, recurring design elements and repair versus design intention after feedback.",
+        "Recognized contrasting rough and elegant aesthetics and multiple silhouettes."
+      ],
+      "review": [
+        "Meaning of SCAB (Schorf/Wundkruste), distinctions from crust; chronology Tokyo versus Paris debut",
+        "Specific look evidence for silhouettes, focal point and visual weight",
+        "Deferred Round 3: appliqué versus piecing, changes to fabric drape, modular clip accessories, and original creative transfer",
+        "Documented versus inferred cultural references"
+      ],
+      "limitations": [
+        "Assessment covers reduced introductory scope only, not a comprehensive analysis of the full collection.",
+        "Round 3 independent construction and creative transfer questions not completed; revisit deferred by learner.",
+        "SCAB translation imprecise, and detailed evidence from named looks remains limited."
+      ]
     }
   },
   "recoveredProgress": [
@@ -645,6 +679,10 @@
     {
       "date": "2027-01-01",
       "event": "Objective 26 construction deep dive deferred at learner request; shortened final core recall prepared. Future revisit recorded; no rating or completion yet."
+    },
+    {
+      "date": "2027-01-01",
+      "event": "Objective 26 short final recall: 4 correct, 1 partially correct. Recommended rating 3 for studied introductory scope; deferred construction analysis remains unassessed. Awaiting confirmation."
     }
   ],
   "completedObjectives": [
